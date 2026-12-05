@@ -1,0 +1,128 @@
+/* Generado por scripts/dark-css.mjs: no lo edites a mano. 170 clases revisadas. */
+@layer utilities {
+  html.dark .bg-amber-400:not(.keep-light, .keep-light *) { background-color: var(--color-amber-600); }
+  html.dark .bg-amber-50:not(.keep-light, .keep-light *) { background-color: var(--color-amber-950); }
+  html.dark .bg-emerald-100:not(.keep-light, .keep-light *) { background-color: var(--color-emerald-900); }
+  html.dark .bg-emerald-50:not(.keep-light, .keep-light *) { background-color: var(--color-emerald-950); }
+  html.dark .bg-navy-50:not(.keep-light, .keep-light *) { background-color: var(--color-navy-950); }
+  html.dark .bg-navy-50\/50:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--color-navy-950) 50%, transparent); }
+  html.dark .bg-rose-100:not(.keep-light, .keep-light *) { background-color: var(--color-rose-900); }
+  html.dark .bg-rose-200\/70:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--color-rose-800) 70%, transparent); }
+  html.dark .bg-rose-400:not(.keep-light, .keep-light *) { background-color: var(--color-rose-600); }
+  html.dark .bg-rose-50:not(.keep-light, .keep-light *) { background-color: var(--color-rose-950); }
+  html.dark .bg-sky-50:not(.keep-light, .keep-light *) { background-color: var(--color-sky-950); }
+  html.dark .bg-slate-100:not(.keep-light, .keep-light *) { background-color: var(--color-slate-900); }
+  html.dark .bg-slate-100\/70:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--color-slate-900) 70%, transparent); }
+  html.dark .bg-slate-200:not(.keep-light, .keep-light *) { background-color: var(--color-slate-800); }
+  html.dark .bg-slate-50:not(.keep-light, .keep-light *) { background-color: var(--color-slate-950); }
+  html.dark .bg-slate-50\/85:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--color-slate-950) 85%, transparent); }
+  html.dark .bg-slate-50\/95:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--color-slate-950) 95%, transparent); }
+  html.dark .bg-teal-50:not(.keep-light, .keep-light *) { background-color: var(--color-teal-950); }
+  html.dark .bg-turq-400:not(.keep-light, .keep-light *) { background-color: var(--color-turq-600); }
+  html.dark .bg-turq-50:not(.keep-light, .keep-light *) { background-color: var(--color-turq-950); }
+  html.dark .bg-turq-50\/50:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--color-turq-950) 50%, transparent); }
+  html.dark .bg-white:not(.keep-light, .keep-light *) { background-color: var(--dark-surface); }
+  html.dark .bg-white\/60:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--dark-surface) 60%, transparent); }
+  html.dark .bg-white\/70:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--dark-surface) 70%, transparent); }
+  html.dark .bg-white\/80:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--dark-surface) 80%, transparent); }
+  html.dark .bg-zinc-200:not(.keep-light, .keep-light *) { background-color: var(--color-zinc-800); }
+  html.dark .border-amber-300:not(.keep-light, .keep-light *) { border-color: var(--color-amber-700); }
+  html.dark .border-emerald-300:not(.keep-light, .keep-light *) { border-color: var(--color-emerald-700); }
+  html.dark .border-emerald-400:not(.keep-light, .keep-light *) { border-color: var(--color-emerald-600); }
+  html.dark .border-rose-200:not(.keep-light, .keep-light *) { border-color: var(--color-rose-800); }
+  html.dark .border-rose-300:not(.keep-light, .keep-light *) { border-color: var(--color-rose-700); }
+  html.dark .border-slate-100:not(.keep-light, .keep-light *) { border-color: var(--color-slate-800); }
+  html.dark .border-slate-200:not(.keep-light, .keep-light *) { border-color: var(--color-slate-800); }
+  html.dark .border-slate-200\/70:not(.keep-light, .keep-light *) { border-color: color-mix(in oklab, var(--color-slate-800) 70%, transparent); }
+  html.dark .border-slate-200\/80:not(.keep-light, .keep-light *) { border-color: color-mix(in oklab, var(--color-slate-800) 80%, transparent); }
+  html.dark .border-slate-300:not(.keep-light, .keep-light *) { border-color: var(--color-slate-700); }
+  html.dark .border-turq-100:not(.keep-light, .keep-light *) { border-color: var(--color-turq-800); }
+  html.dark .border-turq-400:not(.keep-light, .keep-light *) { border-color: var(--color-turq-600); }
+  html.dark .divide-slate-100 > :not(:last-child):not(.keep-light, .keep-light *) { border-color: var(--color-slate-800); }
+  html.dark .focus\:bg-white:focus:not(.keep-light, .keep-light *) { background-color: var(--dark-surface); }
+  html.dark .focus\:ring-amber-400:focus:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-amber-600); }
+  html.dark .from-orange-100:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-orange-900); }
+  html.dark .from-rose-100:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-rose-900); }
+  html.dark .from-rose-400:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-rose-600); }
+  html.dark .from-rose-50:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-rose-950); }
+  html.dark .from-sky-100:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-sky-900); }
+  html.dark .from-turq-100:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-turq-900); }
+  html.dark .from-violet-100:not(.keep-light, .keep-light *) { --tw-gradient-from: var(--color-violet-900); }
+  html.dark .group:hover .group-hover\:text-rose-600:not(.keep-light, .keep-light *) { color: var(--color-rose-400); }
+  html.dark .hover\:bg-amber-100:hover:not(.keep-light, .keep-light *) { background-color: var(--color-amber-900); }
+  html.dark .hover\:bg-emerald-100:hover:not(.keep-light, .keep-light *) { background-color: var(--color-emerald-900); }
+  html.dark .hover\:bg-rose-100:hover:not(.keep-light, .keep-light *) { background-color: var(--color-rose-900); }
+  html.dark .hover\:bg-rose-50:hover:not(.keep-light, .keep-light *) { background-color: var(--color-rose-950); }
+  html.dark .hover\:bg-slate-100:hover:not(.keep-light, .keep-light *) { background-color: var(--color-slate-900); }
+  html.dark .hover\:bg-slate-50:hover:not(.keep-light, .keep-light *) { background-color: var(--color-slate-950); }
+  html.dark .hover\:bg-turq-100:hover:not(.keep-light, .keep-light *) { background-color: var(--color-turq-900); }
+  html.dark .hover\:bg-white:hover:not(.keep-light, .keep-light *) { background-color: var(--dark-surface); }
+  html.dark .hover\:bg-white\/70:hover:not(.keep-light, .keep-light *) { background-color: color-mix(in oklab, var(--dark-surface) 70%, transparent); }
+  html.dark .hover\:ring-rose-200:hover:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-rose-800); }
+  html.dark .hover\:ring-turq-300:hover:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-turq-700); }
+  html.dark .hover\:text-navy-900:hover:not(.keep-light, .keep-light *) { color: var(--color-navy-100); }
+  html.dark .hover\:text-rose-600:hover:not(.keep-light, .keep-light *) { color: var(--color-rose-400); }
+  html.dark .hover\:text-slate-800:hover:not(.keep-light, .keep-light *) { color: var(--color-slate-200); }
+  html.dark .hover\:text-slate-900:hover:not(.keep-light, .keep-light *) { color: var(--color-slate-100); }
+  html.dark .hover\:text-turq-700:hover:not(.keep-light, .keep-light *) { color: var(--color-turq-300); }
+  html.dark .ring-amber-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-amber-800); }
+  html.dark .ring-emerald-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-emerald-800); }
+  html.dark .ring-navy-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-navy-800); }
+  html.dark .ring-rose-100:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-rose-800); }
+  html.dark .ring-rose-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-rose-800); }
+  html.dark .ring-rose-200\/80:not(.keep-light, .keep-light *) { --tw-ring-color: color-mix(in oklab, var(--color-rose-800) 80%, transparent); }
+  html.dark .ring-rose-300:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-rose-700); }
+  html.dark .ring-sky-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-sky-800); }
+  html.dark .ring-slate-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-slate-800); }
+  html.dark .ring-slate-200\/80:not(.keep-light, .keep-light *) { --tw-ring-color: color-mix(in oklab, var(--color-slate-800) 80%, transparent); }
+  html.dark .ring-slate-300:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-slate-700); }
+  html.dark .ring-teal-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-teal-800); }
+  html.dark .ring-turq-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-turq-800); }
+  html.dark .ring-violet-200:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-violet-800); }
+  html.dark .ring-zinc-300:not(.keep-light, .keep-light *) { --tw-ring-color: var(--color-zinc-700); }
+  html.dark .text-amber-500:not(.keep-light, .keep-light *) { color: var(--color-amber-400); }
+  html.dark .text-amber-600:not(.keep-light, .keep-light *) { color: var(--color-amber-400); }
+  html.dark .text-amber-700:not(.keep-light, .keep-light *) { color: var(--color-amber-300); }
+  html.dark .text-amber-800:not(.keep-light, .keep-light *) { color: var(--color-amber-200); }
+  html.dark .text-amber-900:not(.keep-light, .keep-light *) { color: var(--color-amber-100); }
+  html.dark .text-emerald-600:not(.keep-light, .keep-light *) { color: var(--color-emerald-400); }
+  html.dark .text-emerald-700:not(.keep-light, .keep-light *) { color: var(--color-emerald-300); }
+  html.dark .text-emerald-800:not(.keep-light, .keep-light *) { color: var(--color-emerald-200); }
+  html.dark .text-navy-500:not(.keep-light, .keep-light *) { color: var(--color-navy-400); }
+  html.dark .text-navy-700:not(.keep-light, .keep-light *) { color: var(--color-navy-300); }
+  html.dark .text-navy-800:not(.keep-light, .keep-light *) { color: var(--color-navy-200); }
+  html.dark .text-navy-900:not(.keep-light, .keep-light *) { color: var(--color-navy-100); }
+  html.dark .text-rose-500:not(.keep-light, .keep-light *) { color: var(--color-rose-400); }
+  html.dark .text-rose-600:not(.keep-light, .keep-light *) { color: var(--color-rose-400); }
+  html.dark .text-rose-700:not(.keep-light, .keep-light *) { color: var(--color-rose-300); }
+  html.dark .text-rose-800:not(.keep-light, .keep-light *) { color: var(--color-rose-200); }
+  html.dark .text-rose-900:not(.keep-light, .keep-light *) { color: var(--color-rose-100); }
+  html.dark .text-sky-700:not(.keep-light, .keep-light *) { color: var(--color-sky-300); }
+  html.dark .text-sky-800:not(.keep-light, .keep-light *) { color: var(--color-sky-200); }
+  html.dark .text-sky-900:not(.keep-light, .keep-light *) { color: var(--color-sky-100); }
+  html.dark .text-slate-500:not(.keep-light, .keep-light *) { color: var(--color-slate-400); }
+  html.dark .text-slate-600:not(.keep-light, .keep-light *) { color: var(--color-slate-400); }
+  html.dark .text-slate-700:not(.keep-light, .keep-light *) { color: var(--color-slate-300); }
+  html.dark .text-slate-800:not(.keep-light, .keep-light *) { color: var(--color-slate-200); }
+  html.dark .text-slate-900:not(.keep-light, .keep-light *) { color: var(--color-slate-100); }
+  html.dark .text-teal-700:not(.keep-light, .keep-light *) { color: var(--color-teal-300); }
+  html.dark .text-turq-500:not(.keep-light, .keep-light *) { color: var(--color-turq-400); }
+  html.dark .text-turq-600:not(.keep-light, .keep-light *) { color: var(--color-turq-400); }
+  html.dark .text-turq-700:not(.keep-light, .keep-light *) { color: var(--color-turq-300); }
+  html.dark .text-turq-800:not(.keep-light, .keep-light *) { color: var(--color-turq-200); }
+  html.dark .text-turq-900:not(.keep-light, .keep-light *) { color: var(--color-turq-100); }
+  html.dark .text-violet-900:not(.keep-light, .keep-light *) { color: var(--color-violet-100); }
+  html.dark .text-zinc-600:not(.keep-light, .keep-light *) { color: var(--color-zinc-400); }
+  html.dark .to-amber-200:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-amber-800); }
+  html.dark .to-fuchsia-200:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-fuchsia-800); }
+  html.dark .to-navy-100:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-navy-900); }
+  html.dark .to-pink-200:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-pink-800); }
+  html.dark .to-turq-200:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-turq-800); }
+  html.dark .to-turq-400:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-turq-600); }
+  html.dark .to-turq-50:not(.keep-light, .keep-light *) { --tw-gradient-to: var(--color-turq-950); }
+  html.dark .via-pink-400:not(.keep-light, .keep-light *) { --tw-gradient-via: var(--color-pink-600); }
+  html.dark .via-white:not(.keep-light, .keep-light *) { --tw-gradient-via: var(--dark-surface); }
+  @media (width >= 40rem) {
+    html.dark .sm\:bg-white:not(.keep-light, .keep-light *) { background-color: var(--dark-surface); }
+  }
+}

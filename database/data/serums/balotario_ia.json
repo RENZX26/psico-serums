@@ -1,0 +1,3202 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Un establecimiento identifica factores sociales, económicos y ambientales que condicionan la salud de una comunidad. ¿Qué enfoque orienta este análisis?",
+  "alternativas": {
+   "A": "Preferencias individuales aisladas",
+   "B": "Sólo factores biológicos",
+   "C": "Únicamente la oferta hospitalaria",
+   "D": "Determinantes sociales de la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Los determinantes sociales incluyen las condiciones en que las personas nacen, crecen, viven, trabajan y envejecen.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 2,
+  "enunciado": "Una intervención busca evitar que aparezcan factores de riesgo en la población. ¿Qué nivel de prevención corresponde?",
+  "alternativas": {
+   "A": "Terciaria",
+   "B": "Secundaria",
+   "C": "Cuaternaria",
+   "D": "Primaria"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La prevención primaria actúa antes de que aparezca la enfermedad y reduce la exposición a riesgos.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 3,
+  "enunciado": "En una campaña se detecta tempranamente depresión mediante un instrumento de tamizaje. ¿Qué nivel de prevención predomina?",
+  "alternativas": {
+   "A": "Primaria",
+   "B": "Secundaria",
+   "C": "Terciaria",
+   "D": "Cuaternaria"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La prevención secundaria busca detección precoz y tratamiento oportuno.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 4,
+  "enunciado": "Una persona con trastorno mental recibe rehabilitación para recuperar funcionamiento y participación social. ¿Qué nivel de prevención se aplica?",
+  "alternativas": {
+   "A": "Primaria",
+   "B": "Primordial",
+   "C": "Secundaria",
+   "D": "Terciaria"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La prevención terciaria reduce consecuencias, discapacidad y recaídas.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 5,
+  "enunciado": "¿Qué describe mejor la epidemiología?",
+  "alternativas": {
+   "A": "Tratamiento individual de síntomas",
+   "B": "Estudio de rasgos de personalidad",
+   "C": "Distribución y determinantes de eventos de salud en poblaciones",
+   "D": "Administración exclusiva de hospitales"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La epidemiología estudia frecuencia, distribución y factores asociados a eventos de salud.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 6,
+  "enunciado": "En una población de 200 personas aparecen 20 casos nuevos durante un periodo. ¿Qué medida expresa los casos nuevos?",
+  "alternativas": {
+   "A": "Incidencia",
+   "B": "Mortalidad proporcional",
+   "C": "Prevalencia",
+   "D": "letalidad"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La incidencia cuantifica casos nuevos en una población en riesgo durante un periodo.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 7,
+  "enunciado": "En una evaluación comunitaria se cuentan todos los casos existentes de depresión en una fecha determinada. ¿Qué medida se estima?",
+  "alternativas": {
+   "A": "Riesgo relativo",
+   "B": "Prevalencia",
+   "C": "Incidencia acumulada",
+   "D": "Tasa de ataque"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La prevalencia incluye los casos existentes en un momento o periodo.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 8,
+  "enunciado": "Ante sospecha de brote, ¿con quién debe coordinarse la notificación dentro del establecimiento?",
+  "alternativas": {
+   "A": "Personal de caja",
+   "B": "Secretaría municipal",
+   "C": "Responsable de vigilancia epidemiológica",
+   "D": "Encargado de limpieza"
+  },
+  "area": "Salud pública",
+  "tema": "Vigilancia epidemiológica",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La vigilancia epidemiológica canaliza la notificación y respuesta según el flujo institucional.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 9,
+  "enunciado": "Una prueba de tamizaje detecta correctamente a la mayoría de personas que sí tienen la condición. ¿Qué propiedad describe?",
+  "alternativas": {
+   "A": "Sensibilidad",
+   "B": "Valor predictivo negativo",
+   "C": "Confiabilidad interevaluador",
+   "D": "Especificidad"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Pruebas diagnósticas",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La sensibilidad es la proporción de personas enfermas que obtienen resultado positivo.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 10,
+  "enunciado": "Una prueba identifica correctamente a quienes no presentan la condición. ¿Qué propiedad describe?",
+  "alternativas": {
+   "A": "Especificidad",
+   "B": "Validez externa",
+   "C": "Incidencia",
+   "D": "Sensibilidad"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Pruebas diagnósticas",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La especificidad es la proporción de personas sin la condición que obtienen resultado negativo.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 11,
+  "enunciado": "El valor predictivo positivo responde a la pregunta:",
+  "alternativas": {
+   "A": "¿Qué tan estable es el instrumento en el tiempo?",
+   "B": "¿Cuántos casos nuevos habrá el próximo año?",
+   "C": "¿Qué proporción de enfermos sale negativa?",
+   "D": "¿Qué probabilidad hay de tener la condición si la prueba salió positiva?"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Pruebas diagnósticas",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El VPP estima la probabilidad de enfermedad entre quienes obtuvieron un resultado positivo.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 12,
+  "enunciado": "Una campaña en colegios promueve habilidades para la vida y bienestar emocional antes de que aparezcan problemas. ¿Qué acción realiza?",
+  "alternativas": {
+   "A": "Rehabilitación",
+   "B": "Auditoría clínica",
+   "C": "Cuidados paliativos",
+   "D": "Promoción de la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La promoción fortalece capacidades y condiciones favorables para la salud.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 13,
+  "enunciado": "El personal sustenta ante el concejo municipal una ordenanza para entornos escolares saludables. ¿Qué estrategia utiliza?",
+  "alternativas": {
+   "A": "Abogacía para políticas públicas",
+   "B": "Terapia individual",
+   "C": "Contrarreferencia",
+   "D": "Vigilancia centinela"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La abogacía busca influir en decisiones y políticas que favorecen la salud.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 14,
+  "enunciado": "La comunidad participa desde el diagnóstico hasta la evaluación de un plan local. ¿Qué enfoque se evidencia?",
+  "alternativas": {
+   "A": "Intervención farmacológica",
+   "B": "Gestión centralizada sin consulta",
+   "C": "Participación comunitaria",
+   "D": "Atención exclusivamente intrahospitalaria"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La participación comunitaria incorpora a la población en decisiones y acciones.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 15,
+  "enunciado": "Un equipo analiza datos demográficos, epidemiológicos y sociales de un territorio para priorizar problemas. ¿Qué documento/proceso desarrolla?",
+  "alternativas": {
+   "A": "Análisis de situación de salud",
+   "B": "Historia clínica individual",
+   "C": "Manual de organización y funciones",
+   "D": "Consentimiento informado"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El ASIS caracteriza la situación de salud y sus determinantes para establecer prioridades.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 16,
+  "enunciado": "Una amenaza sísmica puede generar daños en una localidad. ¿Cómo se clasifica su origen?",
+  "alternativas": {
+   "A": "Antrópica",
+   "B": "Tecnológica",
+   "C": "Social",
+   "D": "Natural"
+  },
+  "area": "Salud pública",
+  "tema": "Gestión del riesgo de desastres",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Los sismos son amenazas de origen natural.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 17,
+  "enunciado": "La comunicación del profesional genera rechazo porque descalifica las costumbres locales. ¿Qué representa?",
+  "alternativas": {
+   "A": "Una estrategia de empoderamiento",
+   "B": "Una medida de rehabilitación",
+   "C": "Una referencia clínica",
+   "D": "Una barrera de comunicación intercultural"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La falta de respeto cultural dificulta la comunicación y el acceso.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 18,
+  "enunciado": "Los servicios acuerdan con la comunidad adaptar la atención a sus prácticas culturales. ¿Qué concepto se aplica?",
+  "alternativas": {
+   "A": "Medicalización",
+   "B": "Auditoría externa",
+   "C": "Pertinencia intercultural",
+   "D": "Fragmentación asistencial"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La pertinencia intercultural adecua los servicios al contexto cultural de la población.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 19,
+  "enunciado": "Una persona es enviada de un establecimiento a otro de mayor capacidad resolutiva. ¿Qué proceso se realiza?",
+  "alternativas": {
+   "A": "Referencia",
+   "B": "Contrarreferencia",
+   "C": "Alta administrativa",
+   "D": "Auditoría"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Referencia y contrarreferencia",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La referencia deriva al usuario a otro nivel o establecimiento para atención requerida.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 20,
+  "enunciado": "El establecimiento de mayor complejidad devuelve al usuario con indicaciones para continuar atención en origen. ¿Qué proceso realiza?",
+  "alternativas": {
+   "A": "Referencia",
+   "B": "Tamizaje",
+   "C": "Contrarreferencia",
+   "D": "Notificación de brote"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Referencia y contrarreferencia",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La contrarreferencia comunica resultados y continuidad del cuidado al establecimiento de origen.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 21,
+  "enunciado": "¿Cuál es el propósito central de la atención primaria de salud?",
+  "alternativas": {
+   "A": "Atender sólo enfermedades agudas",
+   "B": "Concentrar toda atención en hospitales",
+   "C": "Garantizar atención integral, accesible y equitativa con participación social",
+   "D": "Reemplazar la prevención por tratamiento"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La APS prioriza acceso, integralidad, equidad, continuidad y participación.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 22,
+  "enunciado": "Una IPRESS organiza prestaciones coordinadas para una población definida y responde por resultados sanitarios. ¿A qué corresponde?",
+  "alternativas": {
+   "A": "Seguro privado",
+   "B": "Comité de ética",
+   "C": "Red Integrada de Salud",
+   "D": "Farmacia institucional"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Las RIS articulan servicios y niveles para una población y territorio.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 23,
+  "enunciado": "¿Qué instrumento programa actividades operativas y metas físicas y financieras del año fiscal?",
+  "alternativas": {
+   "A": "Plan Operativo Institucional (POI)",
+   "B": "Historia clínica",
+   "C": "Reglamento de investigación",
+   "D": "Código de ética"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El POI organiza actividades operativas y metas institucionales.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 24,
+  "enunciado": "En FODA, los recursos internos favorables de una institución se denominan:",
+  "alternativas": {
+   "A": "Debilidades",
+   "B": "Fortalezas",
+   "C": "Amenazas",
+   "D": "Oportunidades"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Las fortalezas son condiciones internas positivas.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 25,
+  "enunciado": "En FODA, un cambio externo que podría perjudicar el logro de objetivos se denomina:",
+  "alternativas": {
+   "A": "Capacidad",
+   "B": "Fortaleza",
+   "C": "Debilidad",
+   "D": "Amenaza"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Las amenazas son factores externos desfavorables.",
+  "bloque_original": "Salud pública"
+ },
+ {
+  "n": 26,
+  "enunciado": "La institución define el propósito fundamental que explica por qué existe. ¿Qué componente estratégico formula?",
+  "alternativas": {
+   "A": "Misión",
+   "B": "Indicador",
+   "C": "Visión",
+   "D": "FODA"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La misión expresa la razón de ser y el propósito institucional.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 27,
+  "enunciado": "El equipo describe el futuro deseado de su establecimiento en cinco años. ¿Qué componente está elaborando?",
+  "alternativas": {
+   "A": "Misión",
+   "B": "POI",
+   "C": "Auditoría",
+   "D": "Visión"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La visión representa el estado futuro al que aspira la organización.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 28,
+  "enunciado": "Una entidad identifica fortalezas, oportunidades, debilidades y amenazas. ¿Qué herramienta utiliza?",
+  "alternativas": {
+   "A": "Escala de Likert",
+   "B": "Análisis FODA",
+   "C": "Matriz de consistencia",
+   "D": "Diagrama de flujo clínico"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El FODA analiza factores internos y externos.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 29,
+  "enunciado": "La programación anual debe vincular actividades con presupuesto y metas medibles. ¿Qué criterio es clave?",
+  "alternativas": {
+   "A": "Coherencia entre metas físicas y financieras",
+   "B": "Evitar seguimiento",
+   "C": "Excluir responsables",
+   "D": "Aumentar actividades sin indicadores"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La programación debe ser verificable y consistente con los recursos.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 30,
+  "enunciado": "¿Qué significa RHUS en el sector salud?",
+  "alternativas": {
+   "A": "Registro histórico de usuarios sanitarios",
+   "B": "Recursos humanos en salud",
+   "C": "Riesgo humano de urgencia sanitaria",
+   "D": "Red hospitalaria urbana sectorial"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "RHUS refiere al conjunto de trabajadores y competencias del sector salud.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 31,
+  "enunciado": "El equipo mide satisfacción y propone ajustes para mejorar la atención. ¿Qué ciclo está desarrollando?",
+  "alternativas": {
+   "A": "Mejora continua de la calidad",
+   "B": "Investigación básica",
+   "C": "Referencia externa",
+   "D": "Sanción automática"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La mejora continua usa medición, análisis, intervención y reevaluación.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 32,
+  "enunciado": "La auditoría de calidad realizada por el propio establecimiento se denomina:",
+  "alternativas": {
+   "A": "Auditoría externa",
+   "B": "Auditoría financiera privada",
+   "C": "Auditoría comunitaria",
+   "D": "Auditoría interna"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La auditoría interna es ejecutada dentro de la propia IPRESS.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 33,
+  "enunciado": "Una instancia independiente o superior evalúa la atención brindada por otra IPRESS. ¿Qué auditoría corresponde?",
+  "alternativas": {
+   "A": "Autoevaluación",
+   "B": "Supervisión informal",
+   "C": "Auditoría externa",
+   "D": "Auditoría interna"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La auditoría externa es realizada por una instancia distinta a la evaluada.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 34,
+  "enunciado": "La ausencia o minimización del daño evitable durante la atención sanitaria se relaciona con:",
+  "alternativas": {
+   "A": "Publicidad institucional",
+   "B": "Seguridad del paciente",
+   "C": "Accesibilidad geográfica",
+   "D": "Productividad económica"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La seguridad del paciente busca reducir riesgos y daños asociados a la atención.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 35,
+  "enunciado": "Un usuario informa que fue atendido sin respetar el orden de llegada y solicita revisión formal. ¿Qué canal corresponde?",
+  "alternativas": {
+   "A": "Consentimiento",
+   "B": "Sugerencia de compra",
+   "C": "Queja o reclamo según el procedimiento institucional",
+   "D": "Referencia clínica"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Las quejas/reclamos permiten expresar disconformidad y activar el procedimiento de atención al usuario.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 36,
+  "enunciado": "¿Qué función cumple la historia clínica?",
+  "alternativas": {
+   "A": "Registrar de forma ordenada la atención y evolución del usuario",
+   "B": "Reemplazar el consentimiento informado",
+   "C": "Difundir diagnósticos a la comunidad",
+   "D": "Registrar sólo datos administrativos"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Historia clínica y registros",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La historia clínica documenta la atención y es confidencial.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 37,
+  "enunciado": "¿Qué principio debe proteger la información clínica de una persona?",
+  "alternativas": {
+   "A": "Difusión comunitaria",
+   "B": "Publicidad",
+   "C": "Competencia comercial",
+   "D": "Confidencialidad"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Historia clínica y registros",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La información de salud sólo se comparte con autorización o base legal pertinente.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 38,
+  "enunciado": "La teleorientación utiliza TIC principalmente para:",
+  "alternativas": {
+   "A": "Brindar consejería y orientación en salud a distancia",
+   "B": "Sustituir toda evaluación presencial",
+   "C": "Emitir diagnósticos sin valoración",
+   "D": "Realizar siempre cirugía remota"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Telesalud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La teleorientación proporciona orientación mediante tecnologías de información y comunicación.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 39,
+  "enunciado": "Dos profesionales de salud consultan entre sí sobre el manejo de un paciente. ¿Qué modalidad es?",
+  "alternativas": {
+   "A": "Teleeducación masiva",
+   "B": "Telegestión",
+   "C": "Teleinterconsulta",
+   "D": "Telemonitoreo"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Telesalud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La teleinterconsulta facilita la interacción entre profesionales para apoyar decisiones clínicas.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 40,
+  "enunciado": "El seguimiento remoto de parámetros o evolución de un usuario mediante TIC se denomina:",
+  "alternativas": {
+   "A": "Referencia",
+   "B": "Telegestión",
+   "C": "Telemonitoreo",
+   "D": "Teleconsulta presencial"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Telesalud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "El telemonitoreo permite seguimiento a distancia según el plan de atención.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 41,
+  "enunciado": "¿Qué categoría corresponde a un establecimiento del primer nivel con médico y otros profesionales, según cartera y normativa aplicable?",
+  "alternativas": {
+   "A": "Siempre I-4",
+   "B": "Siempre I-1",
+   "C": "La categoría se determina por la cartera, recursos y norma vigente",
+   "D": "No requiere categorización"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La categoría no debe inferirse sólo por el nombre; se verifica la norma y cartera vigente.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 42,
+  "enunciado": "¿Qué busca el sistema de referencia y contrarreferencia?",
+  "alternativas": {
+   "A": "Evitar la atención especializada",
+   "B": "Continuidad de atención según capacidad resolutiva",
+   "C": "Competencia entre establecimientos",
+   "D": "Trasladar historias sin comunicación clínica"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Articula niveles de atención y mantiene continuidad del cuidado.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 43,
+  "enunciado": "Una intervención busca mejorar la coordinación entre sectores salud, educación y municipio. ¿Qué estrategia utiliza?",
+  "alternativas": {
+   "A": "Intervención intramural",
+   "B": "Acción intersectorial",
+   "C": "Evaluación psicométrica",
+   "D": "Atención aislada"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Los problemas de salud requieren coordinación de sectores y actores.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 44,
+  "enunciado": "La cultura organizacional comprende principalmente:",
+  "alternativas": {
+   "A": "Valores, creencias, normas y prácticas compartidas",
+   "B": "El número de atenciones",
+   "C": "Sólo la infraestructura física",
+   "D": "Únicamente el organigrama"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La cultura organizacional orienta formas compartidas de pensar y actuar.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 45,
+  "enunciado": "El clima organizacional se refiere principalmente a:",
+  "alternativas": {
+   "A": "El diagnóstico epidemiológico",
+   "B": "La cartera de servicios",
+   "C": "La misión institucional",
+   "D": "Percepciones compartidas sobre el ambiente de trabajo"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El clima recoge percepciones sobre relaciones, liderazgo y condiciones laborales.",
+  "bloque_original": "Gestión de servicios"
+ },
+ {
+  "n": 46,
+  "enunciado": "Un psicólogo revela a vecinos el diagnóstico de un usuario sin autorización ni justificación legal. ¿Qué principio vulnera?",
+  "alternativas": {
+   "A": "Confidencialidad",
+   "B": "Autonomía",
+   "C": "Beneficencia",
+   "D": "Justicia distributiva"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La información clínica debe mantenerse reservada.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 47,
+  "enunciado": "Un profesional acepta dinero para alterar un informe psicológico. ¿Qué principio de la función pública vulnera?",
+  "alternativas": {
+   "A": "Obediencia",
+   "B": "Eficiencia",
+   "C": "Probidad",
+   "D": "Puntualidad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La probidad exige conducta honesta y rechazo de beneficios indebidos.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 48,
+  "enunciado": "El psicólogo reconoce los límites de su formación y deriva un caso que excede su competencia. ¿Qué principio demuestra?",
+  "alternativas": {
+   "A": "Promoción comercial",
+   "B": "Idoneidad y competencia profesional",
+   "C": "Imparcialidad económica",
+   "D": "Secreto absoluto"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El profesional debe actuar dentro de sus competencias y buscar apoyo o derivación.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 49,
+  "enunciado": "Un usuario decide rechazar una intervención después de recibir información suficiente. ¿Qué principio debe respetarse?",
+  "alternativas": {
+   "A": "Autonomía",
+   "B": "Paternalismo",
+   "C": "Beneficencia obligatoria",
+   "D": "Conveniencia institucional"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La autonomía reconoce la capacidad de decidir de manera informada.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 50,
+  "enunciado": "El profesional procura el mayor beneficio posible y evita daños innecesarios. ¿Qué principios aplica?",
+  "alternativas": {
+   "A": "Publicidad y transparencia",
+   "B": "Beneficencia y no maleficencia",
+   "C": "Lealtad y obediencia",
+   "D": "Competencia y productividad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La beneficencia promueve el bien y la no maleficencia evita causar daño.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 51,
+  "enunciado": "Se asignan recursos priorizando necesidades y sin discriminación. ¿Qué principio ético se expresa?",
+  "alternativas": {
+   "A": "Justicia",
+   "B": "Secreto profesional",
+   "C": "Fidelidad comercial",
+   "D": "Obediencia ciega"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La justicia exige trato equitativo y distribución imparcial.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 52,
+  "enunciado": "Antes de una evaluación, el psicólogo explica objetivos, procedimientos, límites de confidencialidad y solicita aceptación. ¿Qué realiza?",
+  "alternativas": {
+   "A": "Tamizaje universal",
+   "B": "Contrarreferencia",
+   "C": "Auditoría",
+   "D": "Consentimiento informado"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El consentimiento requiere información comprensible y decisión voluntaria.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 53,
+  "enunciado": "En una investigación con adolescentes, además del permiso de padres/tutores, se busca la aceptación del menor según su desarrollo. ¿Qué documento/proceso corresponde?",
+  "alternativas": {
+   "A": "Historia clínica",
+   "B": "Declaración jurada del investigador",
+   "C": "Alta voluntaria",
+   "D": "Asentimiento informado"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El asentimiento reconoce la participación voluntaria del menor de acuerdo con su capacidad.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 54,
+  "enunciado": "Un paciente quechua hablante solicita atención en su idioma y con prácticas culturales respetadas. ¿Qué enfoque corresponde?",
+  "alternativas": {
+   "A": "Homogeneización cultural",
+   "B": "Interculturalidad",
+   "C": "Asimilación obligatoria",
+   "D": "Atención estandarizada sin adaptación"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La interculturalidad promueve diálogo, respeto y adecuación de servicios.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 55,
+  "enunciado": "Una gestante solicita parto vertical por su tradición y existe capacidad segura para atenderla. ¿Qué debe hacer el equipo?",
+  "alternativas": {
+   "A": "Dialogar y adecuar la atención respetando su preferencia y seguridad",
+   "B": "Imponer una única posición",
+   "C": "Negar la solicitud por costumbre",
+   "D": "Derivarla sin evaluación"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La pertinencia cultural reconoce preferencias y busca una atención segura.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 56,
+  "enunciado": "Un profesional ridiculiza la vestimenta tradicional de un usuario. ¿Qué consecuencia puede generar?",
+  "alternativas": {
+   "A": "Barrera cultural y pérdida de confianza",
+   "B": "Mejora automática del rapport",
+   "C": "Aumento de validez del test",
+   "D": "Mayor adherencia garantizada"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La discriminación deteriora la relación y el acceso a servicios.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 57,
+  "enunciado": "Una persona con trastorno mental es rechazada por su apariencia y falta de aseo. ¿Qué derecho se vulnera?",
+  "alternativas": {
+   "A": "Derecho a elegir al profesional siempre",
+   "B": "Derecho a no ser discriminada y a recibir atención",
+   "C": "Derecho a un diagnóstico inmediato",
+   "D": "Derecho a omitir toda evaluación"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Derechos de los usuarios",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La atención no puede condicionarse a prejuicios o estigmas.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 58,
+  "enunciado": "¿Cuál es una respuesta profesional adecuada ante una solicitud de información clínica de un familiar?",
+  "alternativas": {
+   "A": "Entregar toda la historia clínica",
+   "B": "Negarse siempre incluso con autorización",
+   "C": "Comentar el caso verbalmente en público",
+   "D": "Verificar autorización, representación legal o excepción normativa antes de compartirla"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La divulgación depende de consentimiento o fundamento legal válido.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 59,
+  "enunciado": "Un psicólogo inicia una relación íntima con una persona a la que atiende y que se encuentra en situación de vulnerabilidad. ¿Qué problema ético existe?",
+  "alternativas": {
+   "A": "Consentimiento terapéutico",
+   "B": "Supervisión adecuada",
+   "C": "Intervención comunitaria",
+   "D": "Abuso de poder y transgresión de límites profesionales"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La relación profesional exige límites claros y protección frente a explotación.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 60,
+  "enunciado": "El profesional falsifica datos de un informe para favorecer a un conocido. ¿Qué deber vulnera?",
+  "alternativas": {
+   "A": "Empatía",
+   "B": "Rapport",
+   "C": "Veracidad e integridad",
+   "D": "Interculturalidad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Los informes deben reflejar fielmente los hallazgos y limitaciones.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 61,
+  "enunciado": "¿Qué debe hacer un psicólogo si recibe una orden que contraviene normas éticas?",
+  "alternativas": {
+   "A": "Rechazarla y actuar conforme al código deontológico y la normativa",
+   "B": "Alterar el registro",
+   "C": "Ignorar el riesgo para el usuario",
+   "D": "Cumplirla por jerarquía"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La obediencia jerárquica no justifica una conducta contraria a la ética.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 62,
+  "enunciado": "En la atención de una persona de una comunidad indígena, el equipo integra prácticas tradicionales seguras con atención basada en evidencia. ¿Qué demuestra?",
+  "alternativas": {
+   "A": "Diálogo intercultural",
+   "B": "Sustitución completa de la medicina científica",
+   "C": "Imposición cultural",
+   "D": "Desinterés clínico"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El diálogo intercultural busca complementariedad respetuosa y seguridad.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 63,
+  "enunciado": "Un usuario teme ser identificado por su diagnóstico en la comunidad pequeña. ¿Qué medida es prioritaria?",
+  "alternativas": {
+   "A": "Usar nombres en material educativo",
+   "B": "Proteger registros y limitar el acceso a quienes participan en la atención",
+   "C": "Compartir el caso en reuniones abiertas",
+   "D": "Enviar el diagnóstico por grupos públicos"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La privacidad requiere medidas de seguridad y acceso restringido.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 64,
+  "enunciado": "¿Cuál es el objetivo del código deontológico del psicólogo?",
+  "alternativas": {
+   "A": "Garantizar resultados idénticos en todos los casos",
+   "B": "Orientar la conducta profesional y proteger a usuarios y sociedad",
+   "C": "Sustituir las leyes",
+   "D": "Promover publicidad de servicios"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La deontología establece deberes, límites y estándares profesionales.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 65,
+  "enunciado": "Ante un conflicto entre confidencialidad y riesgo grave e inminente, el profesional debe:",
+  "alternativas": {
+   "A": "No intervenir nunca",
+   "B": "Prometer secreto absoluto",
+   "C": "Evaluar el riesgo y actuar conforme a la ley, ética y protocolos, compartiendo sólo lo necesario",
+   "D": "Divulgar toda la historia clínica"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Los límites de confidencialidad deben explicarse y aplicarse proporcionalmente.",
+  "bloque_original": "Ética e interculturalidad"
+ },
+ {
+  "n": 66,
+  "enunciado": "Un estudio utiliza escalas estandarizadas, datos numéricos y pruebas de hipótesis. ¿Qué enfoque predomina?",
+  "alternativas": {
+   "A": "Etnográfico exclusivamente",
+   "B": "Cualitativo",
+   "C": "Narrativo",
+   "D": "Cuantitativo"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El enfoque cuantitativo mide variables y analiza datos numéricos.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 67,
+  "enunciado": "Un estudio explora experiencias de duelo mediante entrevistas abiertas y análisis temático. ¿Qué enfoque utiliza?",
+  "alternativas": {
+   "A": "Ensayo clínico",
+   "B": "Cualitativo",
+   "C": "Cuantitativo experimental",
+   "D": "Ecológico"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El enfoque cualitativo analiza significados y experiencias en profundidad.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 68,
+  "enunciado": "Se estudia la asociación entre consumo de alcohol y violencia familiar sin intervenir en las variables. ¿Qué tipo general de estudio es?",
+  "alternativas": {
+   "A": "Ensayo terapéutico",
+   "B": "Experimental aleatorizado",
+   "C": "Estudio de laboratorio",
+   "D": "Observacional analítico"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Los estudios observacionales analíticos evalúan asociaciones sin asignar exposiciones.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 69,
+  "enunciado": "Se mide ansiedad en estudiantes una sola vez durante el semestre. ¿Qué diseño temporal es?",
+  "alternativas": {
+   "A": "Transversal",
+   "B": "Cohorte prospectiva",
+   "C": "Ensayo clínico",
+   "D": "Serie temporal experimental"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El diseño transversal mide variables en un momento o periodo definido.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 70,
+  "enunciado": "Se sigue durante dos años a personas expuestas y no expuestas para observar nuevos casos. ¿Qué diseño es?",
+  "alternativas": {
+   "A": "Ecológico descriptivo",
+   "B": "Estudio de caso único",
+   "C": "Transversal",
+   "D": "Cohorte"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La cohorte sigue grupos según exposición para observar incidencia.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 71,
+  "enunciado": "Un investigador asigna aleatoriamente una intervención preventiva y compara resultados. ¿Qué diseño es?",
+  "alternativas": {
+   "A": "Estudio transversal",
+   "B": "Ensayo experimental aleatorizado",
+   "C": "Serie de casos",
+   "D": "Estudio ecológico"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La asignación aleatoria caracteriza ensayos controlados aleatorizados.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 72,
+  "enunciado": "¿Qué expresa la validez de un instrumento?",
+  "alternativas": {
+   "A": "Que no requiere adaptación",
+   "B": "Que siempre produce el mismo puntaje",
+   "C": "Que mide el constructo que pretende medir",
+   "D": "Que es breve"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Psicometría",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La validez se refiere a la evidencia que respalda la interpretación de las puntuaciones.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 73,
+  "enunciado": "¿Qué expresa la confiabilidad?",
+  "alternativas": {
+   "A": "Ausencia de sesgo de selección",
+   "B": "Representatividad nacional",
+   "C": "Consistencia o precisión de las puntuaciones",
+   "D": "Validez de contenido automática"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Psicometría",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La confiabilidad se relaciona con estabilidad y consistencia de medición.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 74,
+  "enunciado": "Antes de aplicar un test en una población culturalmente distinta, ¿qué es recomendable?",
+  "alternativas": {
+   "A": "Asumir que conserva sus propiedades",
+   "B": "Verificar adaptación, evidencias psicométricas y pertinencia cultural",
+   "C": "Cambiar ítems sin documentarlo",
+   "D": "Traducir literalmente y aplicarlo sin revisión"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Psicometría",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La adaptación requiere evaluación lingüística, cultural y psicométrica.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 75,
+  "enunciado": "La selección de participantes mediante sorteo con probabilidad conocida corresponde a:",
+  "alternativas": {
+   "A": "Muestreo por conveniencia",
+   "B": "Bola de nieve",
+   "C": "Muestreo probabilístico",
+   "D": "Muestreo intencional"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "En el muestreo probabilístico la selección se basa en mecanismos aleatorios.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 76,
+  "enunciado": "Se incluye a todos los integrantes de una población pequeña y delimitada. ¿Qué estrategia se aplica?",
+  "alternativas": {
+   "A": "Censo",
+   "B": "Muestreo por cuotas",
+   "C": "Muestreo por conglomerados",
+   "D": "Muestreo aleatorio simple"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El censo recoge información de todos los elementos de la población definida.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 77,
+  "enunciado": "¿Para qué sirve una matriz de consistencia?",
+  "alternativas": {
+   "A": "Verificar coherencia entre problema, objetivos, hipótesis y metodología",
+   "B": "Determinar el diagnóstico individual",
+   "C": "Reemplazar el consentimiento",
+   "D": "Calcular sensibilidad clínica"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La matriz permite revisar alineamiento lógico del proyecto.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 78,
+  "enunciado": "La media aritmética se calcula:",
+  "alternativas": {
+   "A": "Sumando los valores y dividiendo entre el número de observaciones",
+   "B": "Eligiendo el valor más frecuente",
+   "C": "Restando el mínimo al máximo",
+   "D": "Ordenando y eligiendo el valor central"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Estadística descriptiva",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La media es el promedio aritmético.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 79,
+  "enunciado": "En una distribución con valores extremos, ¿qué medida suele ser más robusta para representar el centro?",
+  "alternativas": {
+   "A": "Varianza",
+   "B": "Media",
+   "C": "Mediana",
+   "D": "Rango"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Estadística descriptiva",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La mediana depende de la posición y es menos sensible a valores extremos.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 80,
+  "enunciado": "Una asociación estadística entre dos variables demuestra por sí sola causalidad. ¿Es correcto?",
+  "alternativas": {
+   "A": "Sólo si la muestra es grande",
+   "B": "No; asociación no demuestra causalidad por sí sola",
+   "C": "Sí, si el valor p es menor a 0,05",
+   "D": "Sí, siempre"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Estadística inferencial",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La causalidad requiere evaluar temporalidad, sesgos, confusión y plausibilidad, entre otros criterios.",
+  "bloque_original": "Investigación"
+ },
+ {
+  "n": 81,
+  "enunciado": "En la primera entrevista, el psicólogo escucha activamente, valida emociones y acuerda objetivos. ¿Qué proceso está fortaleciendo?",
+  "alternativas": {
+   "A": "Aplicación mecánica de pruebas",
+   "B": "Contratransferencia obligatoria",
+   "C": "Rapport y alianza terapéutica",
+   "D": "Diagnóstico diferencial"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La alianza terapéutica se construye con vínculo, colaboración y metas compartidas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 82,
+  "enunciado": "Durante la entrevista, ¿cuál es una pregunta abierta adecuada para explorar el motivo de consulta?",
+  "alternativas": {
+   "A": "¿Tiene exactamente tres síntomas?",
+   "B": "¿Qué le gustaría que conozcamos sobre lo que está viviendo?",
+   "C": "¿Está triste, sí o no?",
+   "D": "¿Tomó la medicación ayer?"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Las preguntas abiertas facilitan narración y exploración sin inducir respuestas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 83,
+  "enunciado": "Una entrevista se convierte en una lista rígida de preguntas y el usuario deja de ampliar sus respuestas. ¿Qué puede deteriorarse?",
+  "alternativas": {
+   "A": "Validez externa",
+   "B": "Tasa de incidencia",
+   "C": "Sensibilidad del instrumento",
+   "D": "Rapport"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La rigidez mecánica puede debilitar la conexión y la comunicación clínica.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 84,
+  "enunciado": "¿Cuál es el orden general más razonable en una evaluación psicológica inicial?",
+  "alternativas": {
+   "A": "Diagnóstico, informe y luego entrevista",
+   "B": "Aplicar todos los test antes de conocer el motivo",
+   "C": "Entrevista, observación, selección de instrumentos e integración de hallazgos",
+   "D": "Informar resultados antes de evaluar"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La evaluación integra motivo, historia, observación, instrumentos pertinentes y juicio profesional.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 85,
+  "enunciado": "Una prueba psicológica tiene puntajes normativos, pero no se conoce si está validada para la población local. ¿Qué debe hacer el profesional?",
+  "alternativas": {
+   "A": "Aplicar y usar baremos extranjeros sin advertirlo",
+   "B": "Revisar evidencias de validez y adaptación antes de interpretar",
+   "C": "Diagnosticar sólo por el puntaje",
+   "D": "Modificar ítems sin registro"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La interpretación debe considerar población, contexto y propiedades psicométricas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 86,
+  "enunciado": "¿Qué diferencia principal existe entre tamizaje y diagnóstico?",
+  "alternativas": {
+   "A": "El tamizaje confirma el trastorno",
+   "B": "Son equivalentes",
+   "C": "El tamizaje identifica posible riesgo; el diagnóstico requiere evaluación clínica integral",
+   "D": "El diagnóstico se basa sólo en una pregunta"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Un resultado positivo de tamizaje no equivale a diagnóstico.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 87,
+  "enunciado": "Una persona adulta obtiene puntaje elevado en PHQ-9. ¿Cuál es el siguiente paso apropiado?",
+  "alternativas": {
+   "A": "Ignorar el resultado",
+   "B": "Realizar evaluación clínica, explorar riesgo y definir plan de atención",
+   "C": "Aplicar M-CHAT",
+   "D": "Comunicar diagnóstico definitivo sólo por el puntaje"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El PHQ-9 apoya la detección; se requiere valoración clínica y de seguridad.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 88,
+  "enunciado": "¿Para qué población se diseñó principalmente el M-CHAT-R/F?",
+  "alternativas": {
+   "A": "Niños pequeños para identificar riesgo de trastorno del espectro autista",
+   "B": "Adultos mayores con depresión",
+   "C": "Adolescentes con ansiedad",
+   "D": "Adultos con consumo de alcohol"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "M-CHAT-R/F es una herramienta de tamizaje del desarrollo social-comunicativo en niños pequeños.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 89,
+  "enunciado": "Un niño presenta dificultades persistentes de comunicación social y patrones repetitivos. ¿Qué conducta corresponde ante tamizaje positivo?",
+  "alternativas": {
+   "A": "Derivar para evaluación diagnóstica del desarrollo y coordinar seguimiento",
+   "B": "Esperar varios años sin seguimiento",
+   "C": "Aplicar una escala de depresión geriátrica",
+   "D": "Confirmar TEA sólo con el tamizaje"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El tamizaje identifica riesgo y orienta evaluación especializada.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 90,
+  "enunciado": "Un adolescente presenta tristeza, pérdida de interés, alteraciones del sueño y deterioro funcional. ¿Qué debe explorar el psicólogo?",
+  "alternativas": {
+   "A": "Sólo hábitos alimentarios",
+   "B": "Sólo rendimiento escolar",
+   "C": "Únicamente antecedentes familiares",
+   "D": "Duración, intensidad, funcionamiento, contexto y riesgo suicida"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La evaluación de síntomas depresivos debe considerar criterios clínicos, impacto y seguridad.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 91,
+  "enunciado": "¿Qué instrumento puede apoyar el tamizaje de síntomas depresivos en adultos?",
+  "alternativas": {
+   "A": "APGAR familiar",
+   "B": "AUDIT",
+   "C": "M-CHAT-R/F",
+   "D": "PHQ-9"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El PHQ-9 evalúa frecuencia de síntomas depresivos en las últimas dos semanas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 92,
+  "enunciado": "¿Qué instrumento se utiliza para tamizar consumo problemático de alcohol?",
+  "alternativas": {
+   "A": "GDS-15",
+   "B": "AUDIT o AUDIT-C",
+   "C": "M-CHAT",
+   "D": "PHQ-9 exclusivamente"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "AUDIT y su versión breve AUDIT-C son instrumentos de tamizaje de consumo de alcohol.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 93,
+  "enunciado": "¿Qué instrumento breve puede explorar síntomas psiquiátricos comunes en población adulta?",
+  "alternativas": {
+   "A": "Denver II",
+   "B": "M-CHAT-R/F",
+   "C": "SRQ",
+   "D": "Lista de cotejo motora"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "El SRQ se emplea como instrumento de detección de síntomas de salud mental comunes.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 94,
+  "enunciado": "En un adulto mayor se desea explorar síntomas depresivos con una escala específica para esa etapa. ¿Cuál podría utilizarse?",
+  "alternativas": {
+   "A": "Escala de Depresión Geriátrica (GDS)",
+   "B": "AUDIT-C",
+   "C": "M-CHAT-R/F",
+   "D": "Escala de Apgar neonatal"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La GDS es una escala de tamizaje de síntomas depresivos en personas mayores.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 95,
+  "enunciado": "¿Qué debe hacer el psicólogo ante cualquier respuesta positiva en un ítem de ideación suicida de un instrumento?",
+  "alternativas": {
+   "A": "Explorar directamente el riesgo mediante entrevista y activar el protocolo correspondiente",
+   "B": "Evitar hablar del tema",
+   "C": "Esperar a la siguiente cita",
+   "D": "Concluir automáticamente riesgo inminente"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "Los instrumentos no sustituyen la valoración directa y oportuna del riesgo.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 96,
+  "enunciado": "En la valoración del riesgo suicida, ¿qué aspecto es esencial explorar?",
+  "alternativas": {
+   "A": "Únicamente nivel educativo",
+   "B": "Sólo estado civil",
+   "C": "Sólo motivo administrativo de consulta",
+   "D": "Ideación, intención, plan, acceso a medios, antecedentes y factores protectores"
+  },
+  "area": "Salud mental",
+  "tema": "Riesgo suicida",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La valoración integra factores de riesgo, protectores y urgencia clínica.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 97,
+  "enunciado": "Una persona expresa intención suicida actual y no puede garantizar su seguridad. ¿Qué prioridad tiene el equipo?",
+  "alternativas": {
+   "A": "Dejarla sola para que se calme",
+   "B": "Asegurar acompañamiento y activar atención urgente según protocolo",
+   "C": "Programar control rutinario en un mes",
+   "D": "Entregar sólo material impreso"
+  },
+  "area": "Salud mental",
+  "tema": "Riesgo suicida",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La seguridad inmediata requiere respuesta urgente y continuidad asistencial.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 98,
+  "enunciado": "¿Cuál es un factor protector frente a conducta suicida?",
+  "alternativas": {
+   "A": "Desesperanza persistente",
+   "B": "Consumo problemático de sustancias",
+   "C": "Aislamiento social",
+   "D": "Red de apoyo confiable y acceso oportuno a atención"
+  },
+  "area": "Salud mental",
+  "tema": "Riesgo suicida",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Los vínculos de apoyo y la atención accesible pueden reducir vulnerabilidad.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 99,
+  "enunciado": "¿Cómo debe preguntarse por ideación suicida en una entrevista clínica?",
+  "alternativas": {
+   "A": "Sugiriendo la respuesta",
+   "B": "Con reproches",
+   "C": "De forma directa, clara, respetuosa y sin juzgar",
+   "D": "Con eufemismos que eviten el tema"
+  },
+  "area": "Salud mental",
+  "tema": "Riesgo suicida",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Preguntar directamente no induce la conducta y facilita una evaluación segura.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 100,
+  "enunciado": "Una persona llega en crisis tras una pérdida repentina y está desorientada emocionalmente. ¿Cuál es el objetivo inicial de primeros auxilios psicológicos?",
+  "alternativas": {
+   "A": "Interpretar conflictos infantiles",
+   "B": "Favorecer seguridad, calma, conexión con apoyos y necesidades inmediatas",
+   "C": "Iniciar exposición traumática detallada",
+   "D": "Forzar el relato completo"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Los PAP priorizan apoyo práctico y estabilización, no psicoterapia profunda.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 101,
+  "enunciado": "En primeros auxilios psicológicos, ¿qué significa escuchar sin presionar?",
+  "alternativas": {
+   "A": "Minimizar sus emociones",
+   "B": "Interrogar repetidamente",
+   "C": "Permitir que la persona comparta lo que desea a su ritmo",
+   "D": "Exigir detalles del evento"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La escucha respetuosa evita revictimización y respeta autonomía.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 102,
+  "enunciado": "Una persona sobreviviente de violencia relata el hecho y el entrevistador insiste en detalles innecesarios. ¿Qué riesgo genera?",
+  "alternativas": {
+   "A": "Revictimización o victimización secundaria",
+   "B": "Aumento de validez diagnóstica",
+   "C": "Prevención primaria",
+   "D": "Mejora automática de memoria"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La repetición innecesaria del relato puede producir daño adicional.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 103,
+  "enunciado": "Ante una revelación de violencia, ¿cuál debe ser la primera respuesta comunicacional?",
+  "alternativas": {
+   "A": "Prometer resultados legales",
+   "B": "Preguntar por qué no se fue antes",
+   "C": "Escuchar, creer, validar y evitar culpabilizar",
+   "D": "Cuestionar su relato"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La respuesta debe ser centrada en la persona y libre de juicios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 104,
+  "enunciado": "En una situación de violencia, ¿qué debe priorizarse antes de iniciar una intervención prolongada?",
+  "alternativas": {
+   "A": "Evaluar seguridad actual y riesgo, y activar rutas de protección",
+   "B": "Convocar al presunto agresor sin valorar riesgo",
+   "C": "Solicitar reconciliación familiar",
+   "D": "Realizar terapia de pareja de inmediato"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La seguridad y protección tienen prioridad sobre intervenciones relacionales.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 105,
+  "enunciado": "Una mujer presenta tamizaje positivo de violencia con riesgo leve y sin peligro inmediato. ¿Qué corresponde en el primer nivel?",
+  "alternativas": {
+   "A": "Forzar hospitalización en todos los casos",
+   "B": "Continuar atención, plan de seguridad, seguimiento y derivación según necesidad",
+   "C": "Enviar directamente a terapia de agresores",
+   "D": "Negar atención"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La respuesta se ajusta al nivel de riesgo y a los protocolos vigentes.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 106,
+  "enunciado": "¿Qué conducta debe evitarse en la atención a sobrevivientes de violencia?",
+  "alternativas": {
+   "A": "Culpabilizar, juzgar o exigir que relate repetidamente los hechos",
+   "B": "Respetar decisiones informadas",
+   "C": "Explicar opciones disponibles",
+   "D": "Validar emociones"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "Las prácticas culpabilizadoras aumentan daño y barreras de acceso.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 107,
+  "enunciado": "Un adolescente comunica violencia sexual reciente. ¿Qué debe hacer el profesional?",
+  "alternativas": {
+   "A": "Esperar autorización del presunto agresor",
+   "B": "Activar de inmediato la ruta de atención y protección según normativa, priorizando seguridad",
+   "C": "Mantenerlo en secreto frente a toda obligación legal",
+   "D": "Realizar interrogatorio exhaustivo sin coordinación"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Los casos requieren atención oportuna, protección y cumplimiento de obligaciones normativas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 108,
+  "enunciado": "¿Qué caracteriza a una intervención en crisis?",
+  "alternativas": {
+   "A": "Es necesariamente de larga duración",
+   "B": "Es focalizada, inmediata y orientada a recuperar estabilidad y funcionamiento",
+   "C": "Reemplaza la evaluación médica",
+   "D": "Busca reconstruir toda la personalidad"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La intervención en crisis aborda necesidades inmediatas y recursos de afrontamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 109,
+  "enunciado": "Una persona experimenta hiperventilación y temor intenso durante una crisis de ansiedad. ¿Qué respuesta inicial es adecuada?",
+  "alternativas": {
+   "A": "Dejarla sola",
+   "B": "Regañarla para que se controle",
+   "C": "Asegurar que no existe ninguna causa médica",
+   "D": "Hablar con calma, orientar al presente y valorar signos que requieran atención médica"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Se ofrece contención y se descartan signos de urgencia física cuando corresponde.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 110,
+  "enunciado": "¿Cuál es una característica típica de un ataque de pánico?",
+  "alternativas": {
+   "A": "Aparición súbita de miedo intenso con síntomas físicos y cognitivos",
+   "B": "Preocupación leve y sostenida sin cambios",
+   "C": "Pérdida progresiva de memoria",
+   "D": "Conducta repetitiva exclusiva de infancia"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El pánico implica un pico abrupto de miedo o malestar intenso.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 111,
+  "enunciado": "La ansiedad se vuelve clínicamente relevante cuando:",
+  "alternativas": {
+   "A": "Es una emoción ocasional",
+   "B": "Siempre mejora el rendimiento",
+   "C": "Es persistente o desproporcionada y produce malestar o deterioro funcional",
+   "D": "Aparece antes de cualquier examen"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La intensidad, persistencia y repercusión funcional orientan la evaluación.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 112,
+  "enunciado": "¿Qué técnica cognitivo-conductual ayuda a identificar la relación entre situación, pensamiento y emoción/conducta?",
+  "alternativas": {
+   "A": "Registro ABC",
+   "B": "M-CHAT",
+   "C": "Sociograma",
+   "D": "AUDIT"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El modelo ABC organiza antecedente/situación, creencia o pensamiento y consecuencia.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 113,
+  "enunciado": "En el modelo ABC de Ellis, la letra B representa:",
+  "alternativas": {
+   "A": "Consecuencia emocional/conductual",
+   "B": "Creencias o interpretaciones",
+   "C": "Acontecimiento activador",
+   "D": "Balance de tratamiento"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "B corresponde a beliefs, las creencias que median la respuesta.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 114,
+  "enunciado": "Una persona interpreta un error como prueba de que siempre fracasa. ¿Qué sesgo cognitivo se observa?",
+  "alternativas": {
+   "A": "Sobregeneralización",
+   "B": "Razonamiento científico",
+   "C": "Memoria procedimental",
+   "D": "Refuerzo positivo"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La sobregeneralización extiende una conclusión a partir de un hecho limitado.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 115,
+  "enunciado": "Pensar “si no obtengo la máxima nota, soy un fracaso” refleja principalmente:",
+  "alternativas": {
+   "A": "Pensamiento dicotómico o todo-o-nada",
+   "B": "Descentramiento",
+   "C": "Exposición gradual",
+   "D": "Reestructuración cognitiva"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El pensamiento dicotómico divide experiencias en categorías absolutas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 116,
+  "enunciado": "¿Cuál es el objetivo de la reestructuración cognitiva?",
+  "alternativas": {
+   "A": "Evitar la exploración de pensamientos",
+   "B": "Convencer al paciente de que nunca tiene problemas",
+   "C": "Eliminar todas las emociones",
+   "D": "Evaluar y modificar interpretaciones poco útiles mediante evidencia y alternativas"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La técnica promueve interpretaciones más equilibradas y funcionales.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 117,
+  "enunciado": "La exposición gradual se utiliza principalmente para:",
+  "alternativas": {
+   "A": "Reforzar conductas de escape",
+   "B": "Aumentar el aislamiento",
+   "C": "Reducir evitación y favorecer aprendizaje frente a estímulos temidos",
+   "D": "Sustituir la evaluación de riesgo"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La exposición planificada permite afrontar temores de forma progresiva y segura.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 118,
+  "enunciado": "Una persona con estrés laboral presenta irritabilidad, tensión y dificultades de sueño. ¿Qué intervención inicial puede ayudar?",
+  "alternativas": {
+   "A": "Recomendar trabajar más horas",
+   "B": "Identificar estresores, fortalecer afrontamiento y promover hábitos de recuperación",
+   "C": "Ignorar factores organizacionales",
+   "D": "Atribuirlo todo a falta de voluntad"
+  },
+  "area": "Salud mental",
+  "tema": "Trastornos mentales prevalentes",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El abordaje considera factores personales y laborales, y estrategias de afrontamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 119,
+  "enunciado": "¿Cuál es una respuesta adaptativa ante el estrés?",
+  "alternativas": {
+   "A": "Aumentar consumo de alcohol",
+   "B": "Evitar permanentemente toda situación",
+   "C": "Resolver problemas, buscar apoyo y regular activación",
+   "D": "Aislarse de la red social"
+  },
+  "area": "Salud mental",
+  "tema": "Trastornos mentales prevalentes",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Las estrategias adaptativas combinan afrontamiento centrado en problemas y regulación emocional.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 120,
+  "enunciado": "¿Qué diferencia al duelo de un trastorno depresivo mayor?",
+  "alternativas": {
+   "A": "El duelo siempre es patológico",
+   "B": "La depresión nunca incluye tristeza",
+   "C": "El duelo se vincula a una pérdida y puede fluctuar; la evaluación clínica considera duración, síntomas y deterioro",
+   "D": "Son términos idénticos"
+  },
+  "area": "Salud mental",
+  "tema": "Trastornos mentales prevalentes",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "El duelo no es por sí mismo un trastorno; se evalúa el cuadro completo y su evolución.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 121,
+  "enunciado": "Una persona en duelo expresa tristeza y añoranza, pero conserva momentos de conexión y funcionamiento. ¿Qué respuesta es apropiada?",
+  "alternativas": {
+   "A": "Forzar a superar la pérdida",
+   "B": "Validar el proceso, explorar apoyos y monitorear evolución",
+   "C": "Diagnosticar automáticamente depresión",
+   "D": "Evitar hablar de la persona fallecida"
+  },
+  "area": "Salud mental",
+  "tema": "Trastornos mentales prevalentes",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El apoyo debe respetar el proceso y detectar complicaciones cuando existan.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 122,
+  "enunciado": "¿Qué es la entrevista motivacional?",
+  "alternativas": {
+   "A": "Una confrontación para imponer abstinencia",
+   "B": "Una técnica de castigo",
+   "C": "Un estilo colaborativo que explora ambivalencia y fortalece motivación para el cambio",
+   "D": "Una prueba psicométrica"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La entrevista motivacional apoya autonomía y lenguaje de cambio.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 123,
+  "enunciado": "Una persona reconoce consecuencias negativas del alcohol, pero duda en cambiar. ¿Qué respuesta es más útil?",
+  "alternativas": {
+   "A": "Amenazarla",
+   "B": "Discutir para demostrar que está equivocada",
+   "C": "Etiquetarla como irresponsable",
+   "D": "Explorar pros y contras, valores y razones propias para cambiar"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La exploración de ambivalencia favorece motivación autónoma.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 124,
+  "enunciado": "¿Qué instrumento se usa frecuentemente para tamizar consumo problemático de alcohol?",
+  "alternativas": {
+   "A": "M-CHAT-R/F",
+   "B": "AUDIT",
+   "C": "PHQ-9",
+   "D": "GDS-15"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "AUDIT identifica patrones de consumo y posibles riesgos relacionados con alcohol.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 125,
+  "enunciado": "¿Qué debe evaluarse ante sospecha de consumo de sustancias?",
+  "alternativas": {
+   "A": "Únicamente antecedentes escolares",
+   "B": "Sólo la sustancia preferida",
+   "C": "Sólo opinión familiar",
+   "D": "Tipo, frecuencia, cantidad, consecuencias, dependencia, comorbilidad y riesgos"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La evaluación integral incluye patrón, impacto, riesgos y necesidades de atención.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 126,
+  "enunciado": "Una persona presenta intoxicación aguda con alteración importante de conciencia. ¿Qué corresponde?",
+  "alternativas": {
+   "A": "Dejarla dormir sin vigilancia",
+   "B": "Priorizar evaluación y atención médica urgente",
+   "C": "Iniciar psicoterapia sin evaluación física",
+   "D": "Aplicar sólo una encuesta"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La intoxicación con compromiso de conciencia puede ser una urgencia médica.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 127,
+  "enunciado": "¿Qué enfoque es más apropiado para abordar adicciones en salud comunitaria?",
+  "alternativas": {
+   "A": "Punitivo y excluyente",
+   "B": "Integral, no estigmatizante, centrado en la persona y con continuidad",
+   "C": "Basado sólo en sermones",
+   "D": "Negar atención si hay recaída"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La atención debe facilitar acceso, reducción de daños cuando corresponda y tratamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 128,
+  "enunciado": "Una recaída ocurre durante un proceso de cambio. ¿Cómo debe interpretarse clínicamente?",
+  "alternativas": {
+   "A": "Como una señal para revisar el plan y reforzar apoyos, no como fracaso moral",
+   "B": "Como motivo para expulsar del servicio",
+   "C": "Como conducta que no requiere análisis",
+   "D": "Como prueba de que no existe motivación"
+  },
+  "area": "Salud mental",
+  "tema": "Consumo de sustancias",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "Los procesos de cambio pueden incluir recaídas y ajustes terapéuticos.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 129,
+  "enunciado": "Un niño presenta dificultades persistentes de atención e impulsividad en más de un contexto. ¿Qué se requiere antes de concluir TDAH?",
+  "alternativas": {
+   "A": "Evaluación integral del desarrollo, historia y funcionamiento en distintos contextos",
+   "B": "Diagnóstico sólo por observación de una sesión",
+   "C": "Asumir que es mala crianza",
+   "D": "Aplicar PHQ-9"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Neurodesarrollo",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El diagnóstico requiere síntomas persistentes, inicio evolutivo e impacto en más de un entorno.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 130,
+  "enunciado": "¿Qué caracteriza al trastorno del espectro autista?",
+  "alternativas": {
+   "A": "Únicamente hiperactividad",
+   "B": "Sólo bajo rendimiento académico",
+   "C": "Tristeza episódica",
+   "D": "Dificultades en comunicación/interacción social y patrones restringidos o repetitivos"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Neurodesarrollo",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El TEA comprende ambos dominios nucleares del desarrollo.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 131,
+  "enunciado": "Un resultado elevado en M-CHAT-R/F indica:",
+  "alternativas": {
+   "A": "Diagnóstico de discapacidad intelectual",
+   "B": "Diagnóstico definitivo de TEA",
+   "C": "Riesgo que requiere seguimiento y evaluación especializada",
+   "D": "Ausencia de dificultades"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Neurodesarrollo",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "El M-CHAT-R/F es un tamizaje, no una prueba diagnóstica definitiva.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 132,
+  "enunciado": "¿Qué conducta favorece la detección temprana de dificultades del neurodesarrollo?",
+  "alternativas": {
+   "A": "Atribuir todo a falta de disciplina",
+   "B": "Vigilancia del desarrollo y derivación oportuna ante señales de alerta",
+   "C": "Evitar conversar con cuidadores",
+   "D": "Esperar hasta la adolescencia"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Neurodesarrollo",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La vigilancia y detección temprana facilitan intervención oportuna.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 133,
+  "enunciado": "En la evaluación infantil, ¿por qué es importante obtener información de cuidadores y escuela?",
+  "alternativas": {
+   "A": "Para evitar entrevistar al niño",
+   "B": "Porque una sola fuente siempre es suficiente",
+   "C": "Permite comprender el funcionamiento del niño en distintos contextos",
+   "D": "Para reemplazar la observación clínica"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Neurodesarrollo",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La información multiinformante mejora la comprensión del desarrollo y funcionamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 134,
+  "enunciado": "Un niño muestra dificultades de lenguaje y comunicación social. ¿Qué acción es pertinente?",
+  "alternativas": {
+   "A": "Culpar a los cuidadores",
+   "B": "Esperar sin orientar a la familia",
+   "C": "Explorar desarrollo, audición, contexto y coordinar evaluación interdisciplinaria",
+   "D": "Concluir TEA sin evaluación"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Neurodesarrollo",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Las dificultades requieren evaluación diferencial y abordaje coordinado.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 135,
+  "enunciado": "¿Qué significa enfoque de curso de vida?",
+  "alternativas": {
+   "A": "Comprender salud y desarrollo considerando etapas y experiencias acumuladas",
+   "B": "Priorizar exclusivamente la adultez",
+   "C": "Separar cada edad sin continuidad",
+   "D": "Atender sólo la enfermedad actual"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Desarrollo socioafectivo",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El enfoque reconoce trayectorias y necesidades a lo largo de la vida.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 136,
+  "enunciado": "Una intervención de crianza positiva busca principalmente:",
+  "alternativas": {
+   "A": "Usar castigos humillantes",
+   "B": "Fortalecer vínculo, comunicación, límites consistentes y disciplina no violenta",
+   "C": "Controlar mediante miedo",
+   "D": "Eliminar toda norma"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Desarrollo socioafectivo",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La crianza positiva combina afecto, protección y límites adecuados.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 137,
+  "enunciado": "Un cuidador consulta porque su hijo presenta conductas agresivas. ¿Qué conviene explorar primero?",
+  "alternativas": {
+   "A": "Atribuirlo a un solo factor",
+   "B": "Etiquetar al niño",
+   "C": "Antecedentes, desencadenantes, contexto familiar/escolar y consecuencias",
+   "D": "Aplicar castigo inmediato"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Desarrollo socioafectivo",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La formulación conductual requiere análisis funcional y contextual.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 138,
+  "enunciado": "¿Qué es el refuerzo positivo?",
+  "alternativas": {
+   "A": "Retirar un estímulo agradable para reducir conducta",
+   "B": "Presentar una consecuencia agradable después de una conducta para aumentar su probabilidad",
+   "C": "Aplicar una consecuencia aversiva",
+   "D": "Ignorar toda conducta"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El refuerzo positivo incrementa la probabilidad futura de una conducta.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 139,
+  "enunciado": "¿Qué es el costo de respuesta?",
+  "alternativas": {
+   "A": "Aumentar el tiempo de juego",
+   "B": "Retirar un reforzador disponible después de una conducta para reducirla",
+   "C": "Añadir un estímulo agradable",
+   "D": "Enseñar una habilidad nueva"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El costo de respuesta es un procedimiento de reforzamiento negativo/castigo negativo según el marco conductual.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 140,
+  "enunciado": "La sobrecorrección implica:",
+  "alternativas": {
+   "A": "Ignorar sistemáticamente el daño",
+   "B": "Reparar el efecto de la conducta y practicar la respuesta adecuada",
+   "C": "Retirar toda responsabilidad",
+   "D": "Premiar la conducta problema"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La sobrecorrección incluye restitución y práctica positiva de la conducta adecuada.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 141,
+  "enunciado": "En una intervención familiar, ¿qué objetivo es central?",
+  "alternativas": {
+   "A": "Imponer secretos entre miembros",
+   "B": "Excluir la perspectiva del niño",
+   "C": "Mejorar patrones de interacción, comunicación y resolución de problemas",
+   "D": "Identificar un único culpable"
+  },
+  "area": "Psicología clínica",
+  "tema": "Intervención familiar",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La terapia familiar aborda relaciones y patrones del sistema.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 142,
+  "enunciado": "Un niño presenta problemas de conducta tras cambios familiares importantes. ¿Qué conviene evaluar?",
+  "alternativas": {
+   "A": "Únicamente su temperamento",
+   "B": "Sólo su rendimiento académico",
+   "C": "Ajustes familiares, vínculos, rutinas, estrés y recursos de apoyo",
+   "D": "Sólo el diagnóstico de un progenitor"
+  },
+  "area": "Psicología clínica",
+  "tema": "Intervención familiar",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Los cambios familiares pueden influir y deben explorarse sin asumir causalidad única.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 143,
+  "enunciado": "¿Qué es una red de apoyo social?",
+  "alternativas": {
+   "A": "Conjunto de pruebas psicométricas",
+   "B": "Personas e instituciones que brindan apoyo emocional, práctico o informativo",
+   "C": "Lista de diagnósticos",
+   "D": "Registro de medicamentos"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Redes de apoyo social",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Las redes pueden incluir familia, amistades, comunidad y servicios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 144,
+  "enunciado": "Una gestante presenta tristeza persistente, llanto y aislamiento. ¿Qué debe hacer el psicólogo?",
+  "alternativas": {
+   "A": "Evaluar síntomas, funcionamiento, riesgo y apoyos; coordinar atención perinatal",
+   "B": "Aplicar una escala infantil",
+   "C": "Normalizar todo como hormonal",
+   "D": "Indicar que no requiere atención"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental perinatal",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La salud mental perinatal requiere detección, evaluación y coordinación.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 145,
+  "enunciado": "¿Qué es la depresión perinatal?",
+  "alternativas": {
+   "A": "Sinónimo de tristeza posparto breve",
+   "B": "Una reacción exclusiva del recién nacido",
+   "C": "Una condición que siempre desaparece sin apoyo",
+   "D": "Un episodio depresivo durante el embarazo o el periodo posterior al parto"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental perinatal",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Puede presentarse durante embarazo o posparto y requiere evaluación clínica.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 146,
+  "enunciado": "¿Cuál es una señal de alarma que requiere evaluación inmediata en salud mental perinatal?",
+  "alternativas": {
+   "A": "Preocupación leve por la crianza",
+   "B": "Cambios de apetito aislados",
+   "C": "Cansancio ocasional",
+   "D": "Ideas de hacerse daño o dañar al bebé, confusión grave o síntomas psicóticos"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental perinatal",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Los síntomas graves requieren evaluación urgente y protección.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 147,
+  "enunciado": "¿Qué acción favorece la adherencia a un plan terapéutico?",
+  "alternativas": {
+   "A": "Usar amenazas",
+   "B": "No explicar el propósito del tratamiento",
+   "C": "Imponer metas sin consultar",
+   "D": "Acordar objetivos realistas y considerar barreras, preferencias y contexto"
+  },
+  "area": "Psicología clínica",
+  "tema": "Adherencia y seguimiento",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La toma de decisiones compartida mejora pertinencia y continuidad.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 148,
+  "enunciado": "Un usuario deja de asistir a controles. ¿Qué enfoque debe priorizar el equipo?",
+  "alternativas": {
+   "A": "Difundir su inasistencia",
+   "B": "Explorar barreras de acceso y contactar según protocolo, sin culpabilizar",
+   "C": "Cerrar el caso automáticamente",
+   "D": "Etiquetarlo como poco colaborador"
+  },
+  "area": "Psicología clínica",
+  "tema": "Adherencia y seguimiento",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La continuidad requiere comprender barreras y facilitar acceso.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 149,
+  "enunciado": "¿Qué caracteriza a la atención comunitaria en salud mental?",
+  "alternativas": {
+   "A": "Atención cercana al territorio, centrada en derechos, familia y comunidad",
+   "B": "Separación de redes sociales",
+   "C": "Institucionalización como única respuesta",
+   "D": "Atención exclusiva en hospitales especializados"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El modelo comunitario promueve inclusión, participación y continuidad.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 150,
+  "enunciado": "¿Cuál es el rol de un Centro de Salud Mental Comunitaria?",
+  "alternativas": {
+   "A": "Atender sólo emergencias médicas generales",
+   "B": "Reemplazar todos los establecimientos del primer nivel",
+   "C": "Brindar atención especializada comunitaria y articular con la red de servicios",
+   "D": "Realizar exclusivamente campañas"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Los CSMC ofrecen atención especializada y trabajo articulado en territorio.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 151,
+  "enunciado": "¿Qué son los primeros auxilios psicológicos?",
+  "alternativas": {
+   "A": "Psicoterapia intensiva inmediata",
+   "B": "Interrogatorio forense",
+   "C": "Apoyo humano, práctico y no invasivo ante personas afectadas por una crisis",
+   "D": "Diagnóstico psiquiátrico definitivo"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Los PAP priorizan seguridad, escucha, necesidades prácticas y conexión con apoyos.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 152,
+  "enunciado": "Una persona afectada por desastre no desea hablar del evento. ¿Qué debe hacer quien brinda PAP?",
+  "alternativas": {
+   "A": "Obligarla a narrar",
+   "B": "Respetar su decisión y ofrecer apoyo práctico sin presionar",
+   "C": "Interpretar su silencio como resistencia",
+   "D": "Retirarle toda ayuda"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Los PAP no fuerzan el relato ni la expresión emocional.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 153,
+  "enunciado": "¿Qué se entiende por trauma psicológico?",
+  "alternativas": {
+   "A": "Un diagnóstico que se confirma con un solo síntoma",
+   "B": "Respuesta a un evento vivido como amenazante o abrumador que puede afectar el funcionamiento",
+   "C": "Una emoción siempre permanente",
+   "D": "Cualquier desacuerdo cotidiano"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El impacto traumático varía y requiere evaluación contextual.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 154,
+  "enunciado": "Tras una experiencia traumática, una persona presenta recuerdos intrusivos, evitación e hipervigilancia persistentes. ¿Qué debe considerarse?",
+  "alternativas": {
+   "A": "Sólo un problema de memoria",
+   "B": "Evaluación de posible trastorno relacionado con trauma",
+   "C": "Ausencia de necesidad de atención",
+   "D": "Diagnóstico automático de psicosis"
+  },
+  "area": "Salud mental",
+  "tema": "Intervención en crisis",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Los síntomas persistentes requieren evaluación clínica y diferencial.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 155,
+  "enunciado": "¿Cuál es una estrategia de regulación emocional?",
+  "alternativas": {
+   "A": "Identificar la emoción, observarla y elegir una respuesta deliberada",
+   "B": "Reprimir siempre la emoción",
+   "C": "Actuar impulsivamente",
+   "D": "Evitar toda situación emocional"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La regulación permite reconocer emociones y responder de manera flexible.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 156,
+  "enunciado": "¿Qué es la escucha activa?",
+  "alternativas": {
+   "A": "Cambiar de tema",
+   "B": "Atender, reflejar y aclarar el mensaje sin interrumpir ni juzgar",
+   "C": "Completar las frases del usuario",
+   "D": "Dar consejos antes de comprender"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La escucha activa demuestra comprensión y facilita la alianza.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 157,
+  "enunciado": "Una persona expresa ambivalencia sobre acudir a tratamiento. ¿Qué respuesta es más adecuada?",
+  "alternativas": {
+   "A": "Explorar sus dudas y preferencias y ofrecer información para decidir",
+   "B": "Decidir por ella",
+   "C": "Amenazar con retirar atención",
+   "D": "Insistir sin escuchar"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La decisión compartida respeta autonomía y favorece compromiso.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 158,
+  "enunciado": "¿Qué es un plan de seguridad en violencia?",
+  "alternativas": {
+   "A": "Acuerdo práctico para reducir riesgos, identificar apoyos y definir pasos ante peligro",
+   "B": "Sustituto de la protección legal",
+   "C": "Documento para obligar a reconciliarse",
+   "D": "Promesa de que el agresor cambiará"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "El plan se adapta a la situación y prioriza la seguridad de la persona.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 159,
+  "enunciado": "¿Qué debe contener un registro clínico de atención psicológica?",
+  "alternativas": {
+   "A": "Conclusiones sin sustento",
+   "B": "Opiniones despectivas",
+   "C": "Información pertinente, objetiva, clara, oportuna y protegida",
+   "D": "Datos irrelevantes de terceros"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "El registro debe ser profesional, suficiente y confidencial.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 160,
+  "enunciado": "¿Qué debe hacer el psicólogo al comunicar resultados de una prueba?",
+  "alternativas": {
+   "A": "Entregar sólo un puntaje",
+   "B": "Explicar hallazgos y límites en lenguaje comprensible, contextualizando la interpretación",
+   "C": "Usar etiquetas estigmatizantes",
+   "D": "Afirmar certeza absoluta"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La devolución debe ser comprensible, cuidadosa y basada en evidencia.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 161,
+  "enunciado": "Una prueba presenta baja confiabilidad en la población evaluada. ¿Qué implica?",
+  "alternativas": {
+   "A": "Las puntuaciones pueden ser inconsistentes y deben interpretarse con cautela",
+   "B": "El diagnóstico es seguro",
+   "C": "No afecta la interpretación",
+   "D": "La validez aumenta automáticamente"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La baja confiabilidad limita la precisión de las puntuaciones.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 162,
+  "enunciado": "¿Qué es un diagnóstico diferencial?",
+  "alternativas": {
+   "A": "Evitar revisar antecedentes",
+   "B": "Comparar explicaciones clínicas posibles para identificar la más sustentada",
+   "C": "Elegir el primer diagnóstico que aparece",
+   "D": "Usar sólo un test"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El diagnóstico diferencial considera síntomas, curso, contexto y alternativas.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 163,
+  "enunciado": "Una persona con síntomas de ansiedad también presenta palpitaciones y dolor torácico nuevos. ¿Qué debe considerarse?",
+  "alternativas": {
+   "A": "Indicar exposición sin evaluación",
+   "B": "Atribuirlo siempre a ansiedad",
+   "C": "Ignorar síntomas físicos",
+   "D": "Descartar causas médicas urgentes según signos y evaluación"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Los síntomas físicos pueden tener causas médicas y requieren valoración adecuada.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 164,
+  "enunciado": "¿Qué caracteriza a la psicoeducación?",
+  "alternativas": {
+   "A": "Brindar información comprensible sobre el problema, tratamiento y estrategias de afrontamiento",
+   "B": "Interpretar sueños como diagnóstico",
+   "C": "Imponer creencias del profesional",
+   "D": "Sustituir toda intervención clínica"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La psicoeducación mejora comprensión y participación en el tratamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 165,
+  "enunciado": "¿Cuál es una meta de la prevención selectiva en salud mental?",
+  "alternativas": {
+   "A": "Dirigirse exclusivamente a toda la población sin distinguir riesgo",
+   "B": "Reemplazar tratamiento especializado",
+   "C": "Intervenir con grupos que presentan mayor exposición a factores de riesgo",
+   "D": "Atender sólo a personas con diagnóstico confirmado"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La prevención selectiva se dirige a grupos con riesgo superior al promedio.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 166,
+  "enunciado": "¿Qué es prevención indicada en salud mental?",
+  "alternativas": {
+   "A": "Auditoría administrativa",
+   "B": "Tratamiento de discapacidad avanzada únicamente",
+   "C": "Intervención temprana en personas con señales o síntomas iniciales, sin diagnóstico establecido",
+   "D": "Campaña universal sin selección"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La prevención indicada actúa ante señales tempranas o síntomas subclínicos.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 167,
+  "enunciado": "¿Qué es un factor de riesgo psicosocial laboral?",
+  "alternativas": {
+   "A": "Una prueba de inteligencia",
+   "B": "Un diagnóstico médico",
+   "C": "Una habilidad individual",
+   "D": "Condición de organización o relaciones laborales que puede afectar salud y bienestar"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Incluye carga, control, jornadas, apoyo, rol y relaciones en el trabajo.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 168,
+  "enunciado": "Una organización detecta sobrecarga y conflictos persistentes. ¿Qué respuesta es más completa?",
+  "alternativas": {
+   "A": "Ignorar los hallazgos",
+   "B": "Culpar a trabajadores",
+   "C": "Ofrecer sólo talleres individuales y no cambiar el entorno",
+   "D": "Intervenir sobre condiciones laborales y fortalecer recursos de apoyo"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La prevención requiere medidas organizacionales además del apoyo individual.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 169,
+  "enunciado": "¿Qué objetivo tiene la promoción de habilidades para la vida?",
+  "alternativas": {
+   "A": "Evitar la interacción social",
+   "B": "Sustituir la educación formal",
+   "C": "Eliminar toda dificultad",
+   "D": "Fortalecer competencias como comunicación, toma de decisiones y manejo de emociones"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Las habilidades para la vida apoyan bienestar y afrontamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 170,
+  "enunciado": "¿Qué es el autocuidado en salud mental?",
+  "alternativas": {
+   "A": "Negar síntomas",
+   "B": "Acciones deliberadas para cuidar bienestar y buscar ayuda cuando se necesita",
+   "C": "Resolver todo sin apoyo",
+   "D": "Evitar atención profesional"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El autocuidado incluye hábitos, apoyo y acceso oportuno a servicios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 171,
+  "enunciado": "¿Qué práctica favorece el sueño saludable?",
+  "alternativas": {
+   "A": "Cambiar horarios cada día",
+   "B": "Usar pantallas intensamente hasta dormir",
+   "C": "Consumir estimulantes por la noche",
+   "D": "Mantener horarios regulares y una rutina de descanso"
+  },
+  "area": "Salud mental",
+  "tema": "Promoción y prevención en salud mental",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La regularidad y hábitos adecuados favorecen el sueño.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 172,
+  "enunciado": "¿Qué respuesta es apropiada ante una persona que escucha voces y presenta deterioro funcional?",
+  "alternativas": {
+   "A": "Confirmar esquizofrenia por un solo síntoma",
+   "B": "Ignorar el deterioro",
+   "C": "Confrontarla agresivamente",
+   "D": "Evaluar estado mental, seguridad, causas posibles y necesidad de atención especializada"
+  },
+  "area": "Psicología clínica",
+  "tema": "Psicopatología",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "Las experiencias perceptivas requieren evaluación integral y diferencial.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 173,
+  "enunciado": "Una persona con posible psicosis llega desaseada y con dificultades de autocuidado. ¿Qué debe hacer el establecimiento?",
+  "alternativas": {
+   "A": "Exigir acompañante para toda atención",
+   "B": "Brindar atención digna, valorar necesidades y coordinar evaluación",
+   "C": "Rechazarla hasta que se asee",
+   "D": "Publicar su caso"
+  },
+  "area": "Psicología clínica",
+  "tema": "Psicopatología",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La apariencia no justifica discriminación ni negación de servicios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 174,
+  "enunciado": "¿Qué es una alucinación?",
+  "alternativas": {
+   "A": "Preocupación excesiva",
+   "B": "Recuerdo intrusivo",
+   "C": "Creencia falsa fija",
+   "D": "Experiencia perceptiva sin un estímulo externo correspondiente"
+  },
+  "area": "Psicología clínica",
+  "tema": "Psicopatología",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La alucinación es una percepción sin estímulo externo apropiado.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 175,
+  "enunciado": "¿Qué es un delirio en psicopatología?",
+  "alternativas": {
+   "A": "Tristeza persistente",
+   "B": "Percepción sin estímulo",
+   "C": "Dificultad de atención",
+   "D": "Creencia fija que no se modifica fácilmente pese a evidencia contraria y no se explica por el contexto cultural"
+  },
+  "area": "Psicología clínica",
+  "tema": "Psicopatología",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El delirio es una alteración del contenido del pensamiento.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 176,
+  "enunciado": "¿Qué debe explorarse ante síntomas depresivos en una persona mayor?",
+  "alternativas": {
+   "A": "Sólo edad cronológica",
+   "B": "Sólo apetito",
+   "C": "Estado de ánimo, cognición, salud física, medicación, pérdidas y funcionamiento",
+   "D": "Únicamente jubilación"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Ciclo vital",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La evaluación geriátrica debe integrar factores psicológicos, médicos y sociales.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 177,
+  "enunciado": "Una persona mayor presenta quejas de memoria y cambios funcionales. ¿Qué corresponde?",
+  "alternativas": {
+   "A": "Evaluación cognitiva y médica, con información de la persona y su entorno",
+   "B": "Aplicar M-CHAT",
+   "C": "Diagnosticar demencia por una queja",
+   "D": "Atribuirlo siempre a edad normal"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Ciclo vital",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "Las quejas cognitivas requieren evaluación diferencial y funcional.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 178,
+  "enunciado": "¿Qué es la entrevista familiar?",
+  "alternativas": {
+   "A": "Sustituto de evaluación individual",
+   "B": "Interrogatorio para buscar culpables",
+   "C": "Reunión sin consentimiento ni objetivos",
+   "D": "Espacio para comprender relaciones, recursos y necesidades del sistema familiar"
+  },
+  "area": "Psicología clínica",
+  "tema": "Intervención familiar",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La entrevista familiar explora interacciones y recursos respetando a sus integrantes.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 179,
+  "enunciado": "¿Qué es una intervención basada en fortalezas?",
+  "alternativas": {
+   "A": "Imponer metas ajenas",
+   "B": "Identificar capacidades, recursos y apoyos para afrontar dificultades",
+   "C": "Centrarse sólo en déficits",
+   "D": "Negar los problemas"
+  },
+  "area": "Psicología clínica",
+  "tema": "Intervención familiar",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "El enfoque de fortalezas moviliza recursos personales y comunitarios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 180,
+  "enunciado": "En una comunidad, agentes locales ayudan a identificar necesidades y organizar acciones de bienestar emocional. ¿Qué enfoque se expresa?",
+  "alternativas": {
+   "A": "Evaluación psicométrica masiva",
+   "B": "Hospitalización preventiva",
+   "C": "Atención exclusivamente individual",
+   "D": "Participación comunitaria en salud mental"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La participación permite que la comunidad contribuya al diagnóstico y las soluciones.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 181,
+  "enunciado": "¿Qué principio guía una intervención psicológica con población vulnerable?",
+  "alternativas": {
+   "A": "Exclusión por diagnóstico",
+   "B": "Enfoque de derechos, dignidad, equidad y no discriminación",
+   "C": "Paternalismo absoluto",
+   "D": "Estigmatización"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La atención debe proteger derechos y evitar prácticas discriminatorias.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 182,
+  "enunciado": "¿Qué debe hacer el psicólogo si detecta necesidades que exceden la capacidad resolutiva del establecimiento?",
+  "alternativas": {
+   "A": "Derivar sin registrar",
+   "B": "Dar alta sin orientación",
+   "C": "Retener el caso sin recursos",
+   "D": "Coordinar referencia y asegurar continuidad mediante contrarreferencia"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Referencia y contrarreferencia",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La articulación de la red garantiza atención según necesidad.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 183,
+  "enunciado": "¿Qué significa continuidad del cuidado?",
+  "alternativas": {
+   "A": "Repetir pruebas sin coordinación",
+   "B": "Una única consulta aislada",
+   "C": "Atender sólo cuando hay crisis",
+   "D": "Seguimiento coordinado y consistente a través del tiempo y los niveles de atención"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Referencia y contrarreferencia",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La continuidad conecta intervenciones, equipos y etapas del proceso.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 184,
+  "enunciado": "¿Qué es un factor protector familiar?",
+  "alternativas": {
+   "A": "Negligencia",
+   "B": "Relaciones de apoyo, comunicación y normas claras no violentas",
+   "C": "Violencia intrafamiliar",
+   "D": "Conflicto crónico"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental escolar",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Los vínculos seguros y la comunicación favorecen el desarrollo.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 185,
+  "enunciado": "Un adolescente evita ir al colegio por acoso escolar. ¿Qué intervención es pertinente?",
+  "alternativas": {
+   "A": "Culparlo por no adaptarse",
+   "B": "Pedirle que enfrente solo al grupo",
+   "C": "Proteger al estudiante y coordinar con familia, escuela y servicios según el caso",
+   "D": "Exponer su historia ante el aula"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental escolar",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "El abordaje del acoso requiere protección y coordinación intersectorial.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 186,
+  "enunciado": "¿Qué debe priorizarse al trabajar con una víctima de acoso escolar?",
+  "alternativas": {
+   "A": "Minimizarlo como juego",
+   "B": "Difusión pública del caso",
+   "C": "Mediación obligatoria inmediata entre víctima y agresor",
+   "D": "Seguridad, escucha, evaluación del impacto y acciones con la institución"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental escolar",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La protección y prevención de nuevas agresiones son prioritarias.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 187,
+  "enunciado": "¿Cuál es una característica del enfoque de género en salud mental?",
+  "alternativas": {
+   "A": "Asumir que todos viven las mismas experiencias",
+   "B": "Limitar atención por identidad",
+   "C": "Estereotipar capacidades",
+   "D": "Reconocer cómo roles y desigualdades influyen en riesgos y acceso a servicios"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El enfoque analiza desigualdades y promueve atención equitativa.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 188,
+  "enunciado": "¿Qué significa atención centrada en la persona?",
+  "alternativas": {
+   "A": "Priorizar comodidad del profesional",
+   "B": "Excluir a la familia en todos los casos",
+   "C": "Considerar preferencias, valores, necesidades y participación en decisiones",
+   "D": "Aplicar el mismo plan a todos"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La atención centrada en la persona incorpora su voz y contexto.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 189,
+  "enunciado": "¿Qué debe incluir una devolución de evaluación a padres o cuidadores?",
+  "alternativas": {
+   "A": "Hallazgos relevantes, fortalezas, necesidades y recomendaciones claras",
+   "B": "Etiquetas diagnósticas sin explicación",
+   "C": "Puntajes sin contexto",
+   "D": "Comparaciones descalificadoras"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La devolución debe orientar decisiones y apoyar al niño y familia.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 190,
+  "enunciado": "¿Cuál es el objetivo del seguimiento después de una intervención breve?",
+  "alternativas": {
+   "A": "Evitar contacto con el usuario",
+   "B": "Cerrar automáticamente el caso",
+   "C": "Repetir toda la evaluación sin motivo",
+   "D": "Revisar evolución, adherencia, seguridad y necesidad de ajustes o derivación"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El seguimiento permite continuidad y respuesta a cambios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 191,
+  "enunciado": "¿Qué se entiende por adherencia terapéutica?",
+  "alternativas": {
+   "A": "Asistencia perfecta sin barreras",
+   "B": "Ausencia de dudas",
+   "C": "Grado en que las acciones acordadas coinciden con el plan consensuado",
+   "D": "Obediencia ciega al profesional"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La adherencia implica acuerdo y participación activa, no obediencia pasiva.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 192,
+  "enunciado": "Una persona no puede asistir por costo de transporte y horario laboral. ¿Qué debe hacer el equipo?",
+  "alternativas": {
+   "A": "Considerarla no colaboradora",
+   "B": "Divulgar su situación",
+   "C": "Suspender toda atención",
+   "D": "Identificar barreras y buscar alternativas viables dentro de la red"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La atención debe adaptarse para reducir barreras de acceso.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 193,
+  "enunciado": "¿Qué es una intervención psicosocial?",
+  "alternativas": {
+   "A": "Intervención sin objetivos",
+   "B": "Acción que aborda factores psicológicos y sociales que afectan bienestar y funcionamiento",
+   "C": "Sólo prescripción farmacológica",
+   "D": "Únicamente aplicación de test"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "Las intervenciones psicosociales integran recursos personales, familiares y comunitarios.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 194,
+  "enunciado": "¿Qué se debe hacer antes de aplicar un instrumento psicológico?",
+  "alternativas": {
+   "A": "Prometer diagnóstico infalible",
+   "B": "Aplicarlo sin informar",
+   "C": "Explicar propósito, condiciones, límites y obtener consentimiento",
+   "D": "Compartir respuestas con terceros"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La evaluación exige información y respeto a la decisión de la persona.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 195,
+  "enunciado": "¿Qué criterio es fundamental al elegir un instrumento de evaluación?",
+  "alternativas": {
+   "A": "Que sea el más largo",
+   "B": "Que esté disponible aunque no mida el constructo",
+   "C": "Pertinencia para la pregunta clínica, población y propiedades psicométricas",
+   "D": "Que produzca un diagnóstico automático"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "La selección depende de objetivo, evidencia y adecuación cultural.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 196,
+  "enunciado": "¿Qué es una hipótesis clínica?",
+  "alternativas": {
+   "A": "Diagnóstico legal",
+   "B": "Conclusión inmodificable",
+   "C": "Explicación provisional que orienta evaluación y se contrasta con información",
+   "D": "Resultado directo de un único test"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "C",
+  "explicacion": "Las hipótesis se revisan a la luz de nuevos datos.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 197,
+  "enunciado": "¿Qué debe hacer el profesional cuando los resultados de test contradicen la entrevista?",
+  "alternativas": {
+   "A": "Integrar fuentes, revisar condiciones de aplicación y evitar conclusiones apresuradas",
+   "B": "Cambiar resultados para que coincidan",
+   "C": "Elegir el puntaje más alto",
+   "D": "Ignorar la entrevista"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Informe psicológico",
+  "dificultad": "intermedio",
+  "clave": "A",
+  "explicacion": "La evaluación multimétodo requiere analizar discrepancias y contexto.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 198,
+  "enunciado": "¿Qué implica el enfoque de recuperación en salud mental?",
+  "alternativas": {
+   "A": "Limitar decisiones personales",
+   "B": "Apoyar una vida significativa y participación, más allá de la reducción de síntomas",
+   "C": "Definir a la persona por su diagnóstico",
+   "D": "Exigir ausencia total de síntomas"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave": "B",
+  "explicacion": "La recuperación enfatiza esperanza, autonomía, identidad y participación.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 199,
+  "enunciado": "¿Qué es estigma en salud mental?",
+  "alternativas": {
+   "A": "Una herramienta de tamizaje",
+   "B": "Un factor protector",
+   "C": "Una técnica terapéutica",
+   "D": "Actitudes y prácticas de etiquetado, prejuicio y discriminación"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "El estigma puede obstaculizar acceso, participación y recuperación.",
+  "bloque_original": "Especialidad: Psicología"
+ },
+ {
+  "n": 200,
+  "enunciado": "¿Cuál es una acción para reducir el estigma?",
+  "alternativas": {
+   "A": "Usar etiquetas peyorativas",
+   "B": "Difundir historias sin permiso",
+   "C": "Aislar a personas con diagnóstico",
+   "D": "Usar lenguaje respetuoso y promover información basada en evidencia y contacto social"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave": "D",
+  "explicacion": "La educación y el trato digno contribuyen a reducir prejuicios.",
+  "bloque_original": "Especialidad: Psicología"
+ }
+]

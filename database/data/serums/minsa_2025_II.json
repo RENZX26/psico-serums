@@ -1,0 +1,1702 @@
+[
+ {
+  "n": 1,
+  "enunciado": "El equipo multidisciplinario en salud va a realizar una campaña de salud integral en una comunidad indígena; a la hora del almuerzo, la psicóloga recibe el alimento preparado por la población, más no lo ingiere haciendo gestos de disgusto de la comida recibida. A partir de la fecha, la población ya no desea que vaya la psicóloga a atenderlos, mucho menos dejarse atender por ella en el establecimiento de salud. Esta situación forma parte de una …… de la comunicación.",
+  "alternativas": {
+   "A": "estrategia",
+   "B": "barrera",
+   "C": "habilidad",
+   "D": "forma"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Rechazar con gestos el alimento ofrecido por la comunidad es una barrera de la comunicación intercultural.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 2,
+  "enunciado": "¿Cuál es el documento médico legal, que registra en forma unificada, personal, multimedia, refrendada con la firma digital del médico u otros profesionales de la salud, cuyo tratamiento (registro, almacenamiento, actualización, acceso y uso) se realiza en estrictas condiciones de seguridad, integralidad, autenticidad, confidencialidad, exactitud, inteligibilidad, conservación y disponibilidad a través de un sistema de información?",
+  "alternativas": {
+   "A": "Historia clínica electrónica",
+   "B": "Ficha familiar informatizada",
+   "C": "Historia clínica informatizada",
+   "D": "Ficha electrónica de atención"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Historia clínica y registros",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La historia clínica electrónica es el documento médico-legal unificado, personal, multimedia y refrendado con firma digital.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 3,
+  "enunciado": "Personal de salud acude a reunirse con el concejo municipal a fin de sustentar la importancia de contar con una ordenanza municipal, para la mejora de los quioscos que venden comidas chatarras en las instituciones educativas, a fin de ofrecer alimentos saludables. Finalmente, después de un debate, el concejo municipal aprobó dicha ordenanza, debiendo ser aplicado al día siguiente de su publicación. ¿Cómo se llama esta estrategia de promoción de la salud?",
+  "alternativas": {
+   "A": "Abogacía y políticas públicas",
+   "B": "Empoderamiento local",
+   "C": "Participación ciudadana",
+   "D": "Comunicación y educación para la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Sustentar ante el concejo una ordenanza municipal es abogacía y políticas públicas.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 4,
+  "enunciado": "Cuando los servicios de salud llegan a la población, previo diálogo entre los prestadores y usuarios, para acordar las características de los servicios de acuerdo a los parámetros culturales, se denomina:",
+  "alternativas": {
+   "A": "Diálogo comunal",
+   "B": "Pertinencia intercultural",
+   "C": "Diálogo social",
+   "D": "Participación social"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Acordar con la población las características del servicio según sus parámetros culturales es pertinencia intercultural.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 5,
+  "enunciado": "El Seguro Integral de Salud garantiza como mínimo el 70% de su presupuesto destinado al Ministerio de Salud y a las unidades ejecutoras de los gobiernos regionales para los componentes de reposición, siendo indispensable la compra de los insumos, productos farmacéuticos y sanitarios esenciales para los asegurados a nivel nacional. ¿A qué función esencial de salud pública (FESP) renovada pertenece dicha acción?",
+  "alternativas": {
+   "A": "Financiamiento de la salud eficiente y equitativo",
+   "B": "Asegurar el acceso y el uso racional de medicamentos y otras tecnologías",
+   "C": "Gestión y promoción de las intervenciones sobre los determinantes sociales de la salud",
+   "D": "Acceso equitativo a intervenciones que buscan promover la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Funciones esenciales de salud pública",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "Destinar presupuesto a la compra de productos farmacéuticos e insumos esenciales para los asegurados busca asegurar el acceso a medicamentos y otras tecnologías. También podría leerse como financiamiento: verificar con la clave oficial.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 6,
+  "enunciado": "En el sector salud para el cuidado integral de salud en el curso de vida, se enfoca en las determinantes sociales que comprenden: determinantes intermedios y...",
+  "alternativas": {
+   "A": "complejos.",
+   "B": "ambientales.",
+   "C": "estructurales.",
+   "D": "sectoriales."
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Los determinantes sociales se dividen en intermedios y estructurales.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 7,
+  "enunciado": "Durante la atención psicológica a niño de 5 años, se observa poco participativo, se apoya en el escritorio, bosteza, presenta talla baja y contextura delgada, pálido; se observa la historia clínica y registra bajo peso. Se procede a derivar para cumplir con el...",
+  "alternativas": {
+   "A": "taller de habilidades sociales.",
+   "B": "programa de alimentación.",
+   "C": "cuidado integral del niño.",
+   "D": "taller de autoestima."
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Un niño con bajo peso, talla baja y palidez debe derivarse para completar el cuidado integral del niño (control de crecimiento, nutrición y anemia).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 8,
+  "enunciado": "En la gestión de calidad, la auditoría …… lo realiza el propio establecimiento, mientras cuando lo hace una instancia superior, sea otra IPRESS o comité especial, se denomina auditoría…",
+  "alternativas": {
+   "A": "externa / dirimente.",
+   "B": "propia / general.",
+   "C": "simple / especializada.",
+   "D": "interna / externa."
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La auditoría interna la hace el propio establecimiento; la externa, una instancia superior u otra IPRESS.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 9,
+  "enunciado": "¿Cuáles son las pruebas rápidas de elección para el tamizaje en los servicios de atención prenatal, salas de parto, emergencias obstétricas y puerperio?",
+  "alternativas": {
+   "A": "ELISA",
+   "B": "Pruebas rápidas (PR)",
+   "C": "Inmunoensayo en línea",
+   "D": "Pruebas rápidas duales (PRD)"
+  },
+  "area": "Salud pública",
+  "tema": "Enfermedades transmisibles",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "En la atención prenatal, el parto y el puerperio se usan pruebas rápidas duales (VIH y sífilis).",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 10,
+  "enunciado": "Este tipo de prevención puede lograrse con la promoción de la salud y con la protección específica, el cual se logra con medidas educativas, económicas y sociales, por lo tanto, no está desvinculada de los diferentes sectores de la economía y de la realidad sociocultural de una comunidad en particular. ¿A qué nivel de prevención hace referencia el enunciado?",
+  "alternativas": {
+   "A": "Secundaria",
+   "B": "Terciaria",
+   "C": "Primaria",
+   "D": "Cuaternaria"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La promoción de la salud y la protección específica corresponden a la prevención primaria.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 11,
+  "enunciado": "Es la capacidad de mantener a la organización productiva, eficiente y eficaz, a partir del uso adecuado de su recurso humano, cuyo objetivo son las personas y sus relaciones en la organización creando un clima favorable de trabajo, desarrollando las habilidades y capacidad de los trabajadores, permitiendo el desarrollo individual y organizacional sostenido. ¿A qué corresponde este enunciado?",
+  "alternativas": {
+   "A": "Gestión",
+   "B": "Evaluación",
+   "C": "Administración",
+   "D": "Planeación"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "Mantener la organización productiva mediante el buen uso del recurso humano y un clima favorable se describe como gestión (del talento humano).",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 12,
+  "enunciado": "En muchos casos este mundo puede y tiene caminos de diálogo con la ciencia moderna, como en la implementación de servicios de salud con pertinencia intercultural para la atención del parto los cuales incorporan, por ejemplo, el …… o el uso de plantas medicinales.",
+  "alternativas": {
+   "A": "internamiento",
+   "B": "parto vertical",
+   "C": "parto convencional",
+   "D": "aborto"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El parto vertical es un ejemplo de diálogo entre la medicina tradicional y la moderna.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 13,
+  "enunciado": "El terremoto de Rusia de 8.2, generó una alerta de tsunami en todo el litoral peruano; ante ello, las autoridades tomaron medidas preventivas de alerta. ¿Qué tipo de amenaza es dicho suceso?",
+  "alternativas": {
+   "A": "Mixto",
+   "B": "Híbrido",
+   "C": "Antropogénico",
+   "D": "Natural"
+  },
+  "area": "Salud pública",
+  "tema": "Gestión del riesgo de desastres",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Un terremoto con alerta de tsunami es una amenaza de origen natural.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 14,
+  "enunciado": "Mujer de 15 años llega a consulta mostrando síntomas de bajo peso, delgadez evidente, dificultad para comer, amenorrea y pensamientos recurrentes sobre su imagen corporal. ¿Cuáles son los pasos a seguir frente a este caso?",
+  "alternativas": {
+   "A": "Entrevistar - observar - evaluar",
+   "B": "Observar - entrevistar - diagnosticar",
+   "C": "Aplicar pruebas - interpretar - informar",
+   "D": "Evaluar - observar - entrevistar"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El proceso de atención psicológica empieza con la entrevista, sigue con la observación y luego la evaluación.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 15,
+  "enunciado": "¿Cómo se denomina a la ausencia, prevención o minimización del daño producido en el proceso de la atención sanitaria?",
+  "alternativas": {
+   "A": "Calidad de atención",
+   "B": "Seguridad del paciente",
+   "C": "Accesibilidad a los servicios",
+   "D": "Adecuación de los sistemas"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La seguridad del paciente es la ausencia, prevención o minimización del daño en la atención sanitaria.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 16,
+  "enunciado": "El proceso que permite describir y analizar la situación con respecto al estado de salud y sus determinantes sociales en una población de un espacio geográfico claramente definido, con el fin de identificar necesidades y establecer prioridades en salud. Corresponde al:",
+  "alternativas": {
+   "A": "Análisis situacional",
+   "B": "Control epidemiológico",
+   "C": "Enfoque transversal",
+   "D": "Modelo comunitario"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El análisis situacional (ASIS) describe el estado de salud y sus determinantes en un territorio para priorizar necesidades.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 17,
+  "enunciado": "Varón de 30 años, preocupado, ansioso, pide una atención por obstetricia manifestando haber visitado un prostíbulo la semana anterior; cree haberse picado el preservativo y haber contraído el VIH. El personal de salud se acerca, inmediatamente le aplica la prueba rápida, siendo el resultado negativo; le da el resultado y recomienda tener mayor cuidado y asegurarse del uso correcto del preservativo, así como el tener pareja estable. Según normativa. ¿Qué paso de la consejería obvió?",
+  "alternativas": {
+   "A": "Salud mental",
+   "B": "Postest",
+   "C": "Reducción de riesgos",
+   "D": "Pretest"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Antes de una prueba de VIH corresponde la consejería pretest; aquí se aplicó la prueba sin ella.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 18,
+  "enunciado": "El equipo de psicología del EE.SS. realiza campaña de salud mental en las instituciones educativas de la comunidad de su jurisdicción. ¿Qué actividad de prioridad en salud pública está realizando?",
+  "alternativas": {
+   "A": "Defensa de la salud",
+   "B": "Restauración de la salud",
+   "C": "Promoción de la salud",
+   "D": "Cuidado de la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Una campaña de salud mental en las escuelas es una actividad de promoción de la salud.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 19,
+  "enunciado": "En el establecimiento de salud, el psicólogo toma conocimiento del riesgo de un brote; de acuerdo al flujograma de notificación de riesgo. ¿A quién informa para que se realice la notificación correspondiente?",
+  "alternativas": {
+   "A": "Secretaria del establecimiento",
+   "B": "Personal de admisión",
+   "C": "Al responsable de vigilancia epidemiológica",
+   "D": "Jefe de guardia del establecimiento"
+  },
+  "area": "Salud pública",
+  "tema": "Vigilancia epidemiológica",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El riesgo de brote se informa al responsable de vigilancia epidemiológica para su notificación.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 20,
+  "enunciado": "¿Cuál es el nivel de prevención que tiene como objetivo evitar la ocurrencia de los factores de riesgo o determinantes en una población?",
+  "alternativas": {
+   "A": "Cuaternaria",
+   "B": "Terciaria",
+   "C": "Secundaria",
+   "D": "Primaria"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Evitar la aparición de factores de riesgo corresponde a la prevención primaria (en sentido estricto, primordial, que no figura entre las opciones).",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 21,
+  "enunciado": "En el establecimiento de salud, como parte del equipo de protección personal para la consulta externa en psicología que tiene contacto directo con los pacientes por la entrevista cara a cara es importante el uso de:",
+  "alternativas": {
+   "A": "Protector respiratorio según el riesgo",
+   "B": "Protección ocular",
+   "C": "Guantes quirúrgicos",
+   "D": "Protección de calzado"
+  },
+  "area": "Salud pública",
+  "tema": "Bioseguridad",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "En la entrevista cara a cara el riesgo principal es respiratorio; se usa protector respiratorio según el riesgo.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 22,
+  "enunciado": "Varón de 38 años viene acompañado por su hermano para pasar atención en establecimiento de salud, solicitando referencia para iniciar tratamiento en salud mental por una presunta psicosis. Personal de salud verifica que paciente se encuentra en malas condiciones de aseo y vestimenta, negándose a atenderlo hasta que regrese mejor vestido y aseado. ¿Qué derecho se le está negando?",
+  "alternativas": {
+   "A": "Recibir la medicación correspondiente",
+   "B": "Recibir información sobre los servicios",
+   "C": "Otorgar su consentimiento informado",
+   "D": "A no ser discriminado o estigmatizado"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Derechos de los usuarios",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Negar la atención por la apariencia o el aseo es discriminación y estigmatización.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 23,
+  "enunciado": "Ante tantos casos de cáncer de cuello uterino, mama, colon, próstata, estómago, linfoma y leucemias se ha implementado el …… que incluye las políticas públicas sobre aseguramiento universal de salud, descentralización, fortalecimiento del primer nivel de atención y la reforma de salud.",
+  "alternativas": {
+   "A": "Club de paliativos",
+   "B": "Juntos por el cáncer",
+   "C": "Plan esperanza",
+   "D": "Club oncológico"
+  },
+  "area": "Salud pública",
+  "tema": "Enfermedades transmisibles",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El Plan Esperanza es el plan nacional para la atención integral del cáncer.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 24,
+  "enunciado": "La investigación …… hace uso de test estandarizados con buena validez y confiabilidad, así como contrasta sus hipótesis.",
+  "alternativas": {
+   "A": "cuantitativa",
+   "B": "mixta",
+   "C": "cualitativa",
+   "D": "correlacional"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La investigación cuantitativa usa instrumentos estandarizados válidos y confiables, y contrasta hipótesis.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 25,
+  "enunciado": "Una de las actividades de la vigilancia en salud ocupacional es implementar la ...... y …… del factor de riesgo, que incluyan actividades de educación.",
+  "alternativas": {
+   "A": "estrategia - eliminación",
+   "B": "identificación - ejecución",
+   "C": "Intervención – eje",
+   "D": "promoción - prevención"
+  },
+  "area": "Salud pública",
+  "tema": "Salud ambiental y ocupacional",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La vigilancia en salud ocupacional implementa la promoción y la prevención del factor de riesgo, con actividades educativas.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 26,
+  "enunciado": "El código de ética de la función pública prescribe ocho principios: respeto, probidad, eficiencia, idoneidad, ……, lealtad y obediencia, justicia y equidad, así como lealtad al estado de derecho.",
+  "alternativas": {
+   "A": "compromiso",
+   "B": "puntualidad",
+   "C": "progreso",
+   "D": "veracidad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Los principios de la Ley 27815 incluyen la veracidad.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 27,
+  "enunciado": "La …… tiene un papel importante en la difusión de conocimientos, modificaciones o reforzamientos de conductas, normas sociales y valores que contribuyen al mejoramiento de la calidad de vida.",
+  "alternativas": {
+   "A": "Gestión en salud",
+   "B": "Vigilancia epidemiológica",
+   "C": "Planificación en salud",
+   "D": "Comunicación en salud"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La comunicación en salud difunde conocimientos y refuerza conductas, normas y valores.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 28,
+  "enunciado": "Está centrado en las personas, familias y comunidades, actúa con la participación protagónica y efectiva de éstas, desde la planificación hasta la evaluación de los procesos implementados para la promoción y protección de la salud mental y para los cuidados de la salud de las personas, familias y colectividades con problemas psicosociales y/o trastornos mentales en cada territorio. ¿A qué modelo corresponde?",
+  "alternativas": {
+   "A": "Atención integral de salud",
+   "B": "Hogares protegidos",
+   "C": "Salud mental comunitario",
+   "D": "Plan esperanza"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Así se define el modelo de atención comunitaria de salud mental: centrado en personas, familias y comunidades, con participación protagónica.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 29,
+  "enunciado": "El equipo multidisciplinario del establecimiento de salud, acuerda efectuar actividades relacionadas con: alimentación y nutrición saludable; higiene y ambiente; actividad física; salud mental; salud sexual y reproductiva. Este acuerdo implica que se están abordando los…",
+  "alternativas": {
+   "A": "escenarios.",
+   "B": "programas de intervención.",
+   "C": "ejes temáticos.",
+   "D": "enfoques transversales."
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Alimentación, higiene, actividad física, salud mental y salud sexual son los ejes temáticos de la promoción de la salud.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 30,
+  "enunciado": "En la atención psicológica a mujer de 30 años, el ambiente del consultorio de psicología es compartido por dos profesionales, separado por un biombo. ¿Qué aspecto de la entrevista no se cumple?",
+  "alternativas": {
+   "A": "Uso del espacio físico",
+   "B": "Control en la atención",
+   "C": "Manejo del tiempo",
+   "D": "Duración de la entrevista"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Un consultorio compartido y separado por un biombo no cumple las condiciones del espacio físico (privacidad).",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 31,
+  "enunciado": "Se tiene que impartir una terapia de familia a un niño que ha presentado miedos nocturnos por sus pensamientos de muerte; su padre está laborando en la mina y para lograr su participación. ¿Qué eje de la telesalud se debe brindar para la atención?",
+  "alternativas": {
+   "A": "Telegestión",
+   "B": "Telemonitoreo",
+   "C": "Teleconsulta",
+   "D": "Teleinterconsulta"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Telesalud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "La atención a distancia del paciente o su familia por un profesional es una teleconsulta.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 32,
+  "enunciado": "Al psicólogo se le solicita trabajar el clima organizacional del establecimiento de salud. La adecuación de la encuesta, así como la preparación técnica de la medición del clima organizacional, forman parte de la fase de…",
+  "alternativas": {
+   "A": "evaluación.",
+   "B": "seguimiento.",
+   "C": "planificación.",
+   "D": "intervención."
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Adecuar la encuesta y preparar la medición del clima organizacional forma parte de la planificación.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 33,
+  "enunciado": "Los pacientes con problemas de salud mental como: alcoholismo, farmacodependencia, trastornos psiquiátricos y violencia familiar que es responsabilidad primaria de la familia y del estado; tienen derecho a:",
+  "alternativas": {
+   "A": "Recuperación, rehabilitación y promoción de su salud mental",
+   "B": "Orientación, consejería y tratamiento",
+   "C": "Promoción de su salud mental, consejería y tratamiento",
+   "D": "Rehabilitación, consejería y tratamiento"
+  },
+  "area": "Salud mental",
+  "tema": "Políticas y normativa de salud mental",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La Ley General de Salud (art. 11) reconoce el derecho a la recuperación, rehabilitación y promoción de la salud mental.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 34,
+  "enunciado": "¿Cuál es el sistema que, “tiene como principio el integrar en forma técnica-asistencial-administrativo, las capacidades resolutivas existentes en la oferta de los servicios de los niveles locales, regionales y nacionales que el problema o necesidad de salud requiere para lograr la satisfacción del usuario como un derecho a la vida”?",
+  "alternativas": {
+   "A": "De vigilancia epidemiológica",
+   "B": "De referencia y contrarreferencia",
+   "C": "De seguro integral de salud",
+   "D": "De referencia comunal"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Referencia y contrarreferencia",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El sistema de referencia y contrarreferencia integra las capacidades resolutivas de los distintos niveles.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 35,
+  "enunciado": "En la consulta psicológica, mujer de 56 años quechua hablante se presenta a consulta; la psicóloga considera la presencia de un familiar o persona de confianza, que sirva de traductor para facilitar la atención. ¿Qué enfoque de salud se está aplicando?",
+  "alternativas": {
+   "A": "De socialización",
+   "B": "Intercultural",
+   "C": "Cultural",
+   "D": "De alfabetización"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Facilitar un traductor de confianza a una usuaria quechua hablante aplica el enfoque intercultural.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 36,
+  "enunciado": "Las costumbres, las preferencias, los gustos, los vestidos, formas y estilos de arte, creencias, tabúes y prohibiciones; son manifestaciones de:",
+  "alternativas": {
+   "A": "Patrones culturales",
+   "B": "Deontología profesional",
+   "C": "Medicina tradicional",
+   "D": "Interculturalidad"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Costumbres, gustos, vestido, arte, creencias y tabúes son patrones culturales.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 37,
+  "enunciado": "¿A qué fase del plan de salud local se articulan los planes operativos anuales de la municipalidad, de la Red de Salud y de la DIRESA?",
+  "alternativas": {
+   "A": "Planeamiento estratégico participativo de salud",
+   "B": "Programación de salud local",
+   "C": "Evaluación de las necesidades de la localidad",
+   "D": "Seguimiento de los resultados de la ejecución"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "Los planes operativos anuales de la municipalidad, la red y la DIRESA se articulan en la fase de programación del plan de salud local.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 38,
+  "enunciado": "Todo servidor público debe ...… y ...… los bienes del Estado, debiendo utilizar los que le fueran asignados para el desempeño de sus funciones de manera racional, evitando su abuso, derroche o desaprovechamiento, sin emplear o permitir que otros empleen los bienes del Estado para fines particulares o propósitos que no sean aquellos para los cuales hubieran sido específicamente destinados.",
+  "alternativas": {
+   "A": "atesorar / utilizar",
+   "B": "proteger / conservar",
+   "C": "ejecutar / depositar",
+   "D": "usar / cuidar"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La Ley 27815 establece el deber de proteger y conservar los bienes del Estado.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 39,
+  "enunciado": "Varón de 9 años es derivado por la institución educativa por tener problemas de conducta; viene acompañado de sus padres, quienes refieren un cambio en la figura paterna, el cual empezó a ausentarse del hogar hace medio año, incumpliendo los acuerdos que tenían desde un inicio como pareja. ¿Qué terapia es más eficiente en este contexto?",
+  "alternativas": {
+   "A": "Terapia familiar",
+   "B": "Psicoanálisis",
+   "C": "Terapia conductual",
+   "D": "Terapia cognitiva"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Si la conducta del niño se relaciona con cambios en la dinámica familiar, lo más eficiente es la terapia familiar.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 40,
+  "enunciado": "Mujer de 29 años, de 6 meses de gestación, asiste a psicología derivado de obstetricia con tamizaje positivo en violencia, con valoración de riesgo leve. ¿Qué debe hacer el psicólogo del EESS?",
+  "alternativas": {
+   "A": "Referir para manejo hospitalario",
+   "B": "Continuar con la atención en el establecimiento de salud",
+   "C": "Derivar al centro de salud mental comunitario",
+   "D": "Inscribirla en el taller de agresores"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Con tamizaje positivo y riesgo leve, se continúa la atención en el propio establecimiento; el riesgo moderado o severo se refiere.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 41,
+  "enunciado": "En el 2026 el Centro de Salud \"Chosica\" será líder en la atención primaria en salud con calidad, calidez, equidad y eficiencia, logrando usuarios internos y externos satisfechos para conseguir estilos de vida saludables. Esto constituye la ...... de la institución.",
+  "alternativas": {
+   "A": "meta",
+   "B": "visión",
+   "C": "estrategia",
+   "D": "misión"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Describir lo que el establecimiento será en el futuro es la visión.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 42,
+  "enunciado": "En el EESS el personal adquiere una reacción adversa a la presencia de un agente infeccioso que le produce una infección ocupacional, estamos hablando de:",
+  "alternativas": {
+   "A": "Reacción de estrés laboral",
+   "B": "Enfermedad infecciosa",
+   "C": "Infección asociada a la atención de salud",
+   "D": "Enfermedad ocupacional"
+  },
+  "area": "Salud pública",
+  "tema": "Bioseguridad",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "La infección que adquiere el personal por exposición en el establecimiento se considera infección asociada a la atención de salud. También podría leerse como enfermedad ocupacional: verificar.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 43,
+  "enunciado": "En la fase de diagnóstico y fijación de prioridad, para elaborar un programa de salud mental comunitaria, se tienen espacios que facilitan la escucha de las necesidades de:",
+  "alternativas": {
+   "A": "La comunidad",
+   "B": "La municipalidad",
+   "C": "Los beneficiarios",
+   "D": "Su gobierno regional"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "En el diagnóstico y la priorización se abren espacios para escuchar las necesidades de la comunidad.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 44,
+  "enunciado": "Mujer de 15 años, viene acompañada de su madre; presenta ansiedad y está faltando al colegio. Solicita ser atendida por psicología; en admisión le indican que primero debe ingresar al paquete de cuidado integral de salud del adolescente según el flujo de atención. ¿Qué acción se debe realizar?",
+  "alternativas": {
+   "A": "Derivar a centro especializado",
+   "B": "Respetar la atención que solicita",
+   "C": "Iniciar la atención por obstetricia",
+   "D": "Seguir el flujo de atención"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La clave oficial prioriza el derecho de la usuaria: se respeta la atención psicológica que solicita, y luego se completa su paquete de cuidado integral, sin condicionar la atención a un trámite.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 45,
+  "enunciado": "La realización de las asistencias técnicas, supervisión y capacitación para la mejora de las intervenciones clínicas en los establecimientos de salud no especializados en temas de salud mental; es una de las actividades de:",
+  "alternativas": {
+   "A": "Instituto nacional de salud mental",
+   "B": "Coordinación de salud mental de la DIRESA",
+   "C": "Coordinación de salud mental de la RIS",
+   "D": "Centro de salud mental comunitario"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "El centro de salud mental comunitario brinda asistencia técnica, supervisión y capacitación a los establecimientos no especializados.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 46,
+  "enunciado": "Se reúne el equipo multidisciplinario de epidemiología, en el cual verifican datos estadísticos, geográficos, eventos o daños en salud para tomar decisiones de interés en una determinada población. ¿Cómo se llama este documento?",
+  "alternativas": {
+   "A": "Análisis situacional de salud",
+   "B": "Plan estratégico institucional",
+   "C": "Plan de salud local",
+   "D": "Plan operativo institucional"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El documento que analiza datos estadísticos, geográficos y daños para decidir es el Análisis de Situación de Salud.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 47,
+  "enunciado": "Mujer de 70 años, se acerca al establecimiento de salud I-3, para ser atendida por el médico de turno, como parte de la atención obligatoria para el programa pensión 65, siendo su primera atención en el año; se da con la sorpresa que el médico no se encuentra debido a que el profesional llevó una referencia en ambulancia. Según el paquete de cuidado integral de salud del adulto mayor. ¿Qué debe hacer el psicólogo capacitado con la paciente a fin de no perder la oportunidad de atención?",
+  "alternativas": {
+   "A": "Atenderla aplicando el VACAM corto",
+   "B": "Reprogramar para una atención por el médico",
+   "C": "Citarla para el día siguiente",
+   "D": "Hacer una referencia a otro establecimiento"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El psicólogo capacitado puede aplicar la VACAM (valoración clínica del adulto mayor) para no perder la oportunidad de atención.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 48,
+  "enunciado": "El psicólogo prepara los indicadores de acción estratégica institucional para lograr la prevención, detección precoz y atención integral por curso de vida, de problemas de salud mental tomando proporción de personas detectadas con trastornos afectivos ¿Cuál es la condición principal que deben tener estos indicadores?",
+  "alternativas": {
+   "A": "Diagnóstico e inicio de tratamiento",
+   "B": "Diagnóstico sin tratamiento",
+   "C": "Sólo diagnóstico",
+   "D": "Sólo tratamiento"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Los indicadores de detección deben considerar a las personas con diagnóstico e inicio de tratamiento.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 49,
+  "enunciado": "Varón de 40 años, solicita informe psicológico para su trabajo. Los resultados de la evaluación no son aptos para el puesto, por lo que ofrece soborno al psicólogo, para que el informe le sea favorable. ¿Qué falta a la ética en la función pública comete el psicólogo si acepta soborno?",
+  "alternativas": {
+   "A": "Idoneidad",
+   "B": "Obediencia",
+   "C": "Veracidad",
+   "D": "Probidad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Aceptar un soborno viola el principio de probidad.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 50,
+  "enunciado": "La exposición a riesgos psicosociales como carga mental, jornada de trabajo, contenido de la tarea, relaciones interpersonales, seguridad contractual, en el ambiente de trabajo por periodos prolongados (años), están asociados a …… para desarrollar alguna enfermedad no transmisible como por ejemplo la diabetes.",
+  "alternativas": {
+   "A": "respiración de Kussmaul",
+   "B": "trastorno mental",
+   "C": "síndrome metabólico",
+   "D": "cetoacidosis diabética"
+  },
+  "area": "Salud pública",
+  "tema": "Salud ambiental y ocupacional",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La exposición prolongada a riesgos psicosociales se asocia al síndrome metabólico, que predispone a diabetes y otras ENT.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 51,
+  "enunciado": "¿Qué condición, repercute en la salud pública en varias dimensiones, las cuales ocasionan perjuicio en el desarrollo de la educación, salud y cultura del Perú, trayendo consigo las siguientes consecuencias: baja esperanza de vida, delincuencia, violencia extrema, desintegración familiar y otros?",
+  "alternativas": {
+   "A": "El trabajo infantil",
+   "B": "La pobreza",
+   "C": "El aumento de alcoholismo",
+   "D": "La desintegración familiar"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La pobreza afecta la educación, la salud y la cultura, y trae baja esperanza de vida, violencia y desintegración familiar.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 52,
+  "enunciado": "Mujer de 54 años, muestra cambios psicológicos: depresión, ansiedad, irritabilidad, insomnio, dificultad para la concentración, falta de energía, sentimientos negativos frente a la pérdida de la capacidad reproductiva, creerse menos femenina o menos deseada, conlleva al detrimento de la confianza en sí misma; lo que le produce...",
+  "alternativas": {
+   "A": "negación a su etapa de vida.",
+   "B": "necesidad de ser atendida por un varón.",
+   "C": "complejo de inferioridad sexual.",
+   "D": "irritabilidad exacerbada compleja."
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Ciclo vital",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "Sentirse menos femenina o menos deseada en el climaterio afecta la confianza y puede producir un complejo de inferioridad sexual. Verificar con la clave oficial.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 53,
+  "enunciado": "Mujer de 19 años, acude a consulta y refiere pensamientos automáticos negativos sobre morir, alteración del sueño, disminución de sentir placer, pérdida de apetito; el psicólogo aplica el …… para determinar su nivel de depresión.",
+  "alternativas": {
+   "A": "GDS-15",
+   "B": "PHQ-9",
+   "C": "M-CHAT",
+   "D": "SRQ"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El PHQ-9 tamiza el nivel de depresión en adultos; el GDS-15 es para adultos mayores y el M-CHAT para niños pequeños.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 54,
+  "enunciado": "Convertir la entrevista diagnóstica en una larga lista de preguntas de diagnóstico, hace que la entrevista se vuelva mecánica y disminuya …… con el paciente.",
+  "alternativas": {
+   "A": "la conversación",
+   "B": "la continuidad",
+   "C": "el tema principal",
+   "D": "el rapport"
+  },
+  "area": "Psicología clínica",
+  "tema": "Entrevista clínica",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Una entrevista convertida en un interrogatorio mecánico disminuye el rapport.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 55,
+  "enunciado": "Mientras que la investigación …… explica una mayor comprensión de un fenómeno a través de la recolección intensiva de datos narrativos, la investigación …… predice y/o controla un fenómeno a través de la recolección de datos numéricos.",
+  "alternativas": {
+   "A": "cualitativa - cuantitativa",
+   "B": "correlacional - cuantitativa",
+   "C": "cualitativa - correlacional",
+   "D": "cuantitativa - cualitativa"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La investigación cualitativa busca comprender mediante datos narrativos; la cuantitativa predice o controla con datos numéricos.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 56,
+  "enunciado": "Hábitos de chupar o morder lápices, crayolas u otros, uso de productos químicos sin registro sanitario, manipulación de juguetes y útiles de escritorio sin registro, ni autorización sanitaria, uso de utensilios de comida (cerámica vidriada); son factores de riesgo de exposición a…",
+  "alternativas": {
+   "A": "excrementos.",
+   "B": "metales pesados.",
+   "C": "pinturas.",
+   "D": "plaguicidas."
+  },
+  "area": "Salud pública",
+  "tema": "Salud ambiental y ocupacional",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Morder lápices, usar cerámica vidriada o productos sin registro expone a metales pesados (plomo, entre otros).",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 57,
+  "enunciado": "El …… es un instrumento de gestión que comprende la programación de actividades operativas e inversiones de todas las dependencias del Ministerio de Salud, con sus respectivas metas físicas y financieras que esperan alcanzar en el año fiscal.",
+  "alternativas": {
+   "A": "Plan de prevención en salud",
+   "B": "Manual de funciones",
+   "C": "Modelo de salud",
+   "D": "Plan operativo institucional"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "El Plan Operativo Institucional programa actividades e inversiones con metas físicas y financieras del año fiscal.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 58,
+  "enunciado": "La atención integral de salud de la y el joven, permite evaluar su estado de salud, identificando precozmente los factores y conductas de riesgo, así como los problemas de salud, para intervenir en forma oportuna e integral, fomentando además conductas protectoras con enfoques de:",
+  "alternativas": {
+   "A": "Bienestar, aceptación y responsabilidad",
+   "B": "Deberes, consideración y aceptación",
+   "C": "Derechos, equidad de género e interculturalidad",
+   "D": "Criterios éticos, moralidad e identidad"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La atención integral del joven aplica los enfoques de derechos, equidad de género e interculturalidad.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 59,
+  "enunciado": "\"Es el estudio de cómo se distribuyen las enfermedades en las poblaciones y los factores que determinan o influyen en esta distribución\". Esta definición corresponde a:",
+  "alternativas": {
+   "A": "Estadística",
+   "B": "Salud pública",
+   "C": "Epidemiología",
+   "D": "Informática"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Es la definición de epidemiología.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 60,
+  "enunciado": "En el marco del ciclo de planeamiento estratégico la fase ...... es la encargada del diseño de objetivos y acciones estratégicas sectoriales en consistencia, alineamiento y coherencia con la definición de objetivos.",
+  "alternativas": {
+   "A": "3",
+   "B": "1",
+   "C": "4",
+   "D": "2"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "En el ciclo de CEPLAN, la fase 3 (políticas y planes coordinados) diseña objetivos y acciones estratégicas.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 61,
+  "enunciado": "En la atención psicológica a mujer de 22 años, el psicólogo al identificar la vulnerabilidad, necesidad afectiva y transferencia psicológica de la paciente, la invita a cenar, llegando a besos y tocamientos indebidos. ¿Qué tipo de ética no está respetando el psicólogo?",
+  "alternativas": {
+   "A": "Aplicada",
+   "B": "Pública",
+   "C": "Integral",
+   "D": "De protección"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "Aprovechar la transferencia para un vínculo íntimo transgrede la ética aplicada al ejercicio profesional. Alternativas ambiguas: verificar con la clave oficial.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 62,
+  "enunciado": "¿A qué corresponde, la contaminación socio-cultural y psicosocial como la violencia y el estrés que se vive en nuestro medio ambiente?",
+  "alternativas": {
+   "A": "Idiosincrasia cultural",
+   "B": "Discriminación cultural",
+   "C": "Determinante social de la salud",
+   "D": "Estilo de vida generacional"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La violencia y el estrés del entorno son determinantes sociales de la salud.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 63,
+  "enunciado": "¿Cuál es la organización que presta o hace los arreglos institucionales para prestar una cartera de servicios de salud equitativa e integral a una población definida a través de la articulación, coordinación y complementación; y rinde cuentas por los resultados sanitarios y administrativos y por el estado de salud de la población a la que sirve?",
+  "alternativas": {
+   "A": "Establecimiento de salud",
+   "B": "Seguro integral de salud",
+   "C": "Red integrada de salud",
+   "D": "CLAS"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La red integrada de salud presta una cartera equitativa e integral a una población definida y rinde cuentas por sus resultados.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 64,
+  "enunciado": "Mujer de 35 años, es derivada por CEM con riesgo moderado en violencia familiar, para recibir su tratamiento psicológico. El psicólogo empieza la entrevista preguntando sobre el hecho violento padecido generándole recuerdos y emociones guardadas. ¿Cómo se le denomina a este suceso?",
+  "alternativas": {
+   "A": "Victimización secundaria",
+   "B": "Tamizaje en violencia",
+   "C": "Primera ayuda psicológica",
+   "D": "Psicoterapia"
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Indagar el hecho violento reactivando el recuerdo es victimización secundaria.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 65,
+  "enunciado": "RHUS es la abreviatura de:",
+  "alternativas": {
+   "A": "Recurso humano en salud",
+   "B": "Recurso homogéneo útil en salud",
+   "C": "Relación humana sanitaria",
+   "D": "Reacción homogénea saludable"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "RHUS significa recursos humanos en salud.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 66,
+  "enunciado": "En el centro de salud, durante la atención psicológica a un niño de 5 años, se identifica acoso escolar por compañeros del aula, por lo que no quiere ir al colegio. La psicóloga articula con la institución educativa, para realizar la intervención en el aula. A esto se denomina cuidado integral…",
+  "alternativas": {
+   "A": "individual.",
+   "B": "sectorial.",
+   "C": "comunitario.",
+   "D": "familiar."
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Articular con la institución educativa para intervenir en el aula es cuidado integral comunitario.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 67,
+  "enunciado": "En una provincia del Perú, se atendió el parto a mujer de 30 años, la psicóloga que atiende, consulta a la paciente si desea que la placenta se les entregue a los familiares. De acuerdo al enfoque intercultural en salud. ¿Qué permite mejorar?",
+  "alternativas": {
+   "A": "Medicina tradicional",
+   "B": "Su recuperación",
+   "C": "El acceso a centros comunales",
+   "D": "El acceso a los servicios de salud"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Respetar la entrega de la placenta según la costumbre mejora el acceso a los servicios de salud.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 68,
+  "enunciado": "¿Qué enfoque transversal de la promoción de la salud está relacionada con la práctica social concreta en que profesionales y usuarios interactúan a fin de escoger y tomar decisiones en relación a su salud, considerando valores éticos de justicia, solidaridad y equidad; actuando como educadores con otros (individuo, grupo y comunidad)?",
+  "alternativas": {
+   "A": "Participación comunitaria",
+   "B": "Capacitación comunitaria",
+   "C": "Comunicación en salud",
+   "D": "Educación para la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La educación para la salud es el enfoque en que profesionales y usuarios interactúan como educadores para decidir sobre su salud.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 69,
+  "enunciado": "¿Qué formato para la historia clínica dentro del modelo de cuidado integral, se utiliza en la consulta externa de la IPRESS del primer nivel de atención con población asignada?",
+  "alternativas": {
+   "A": "Por etapa de vida",
+   "B": "Por emergencia",
+   "C": "Sectorizados",
+   "D": "Diagnósticos"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Historia clínica y registros",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "En el primer nivel con población asignada se usan formatos de historia clínica por etapa de vida.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 70,
+  "enunciado": "En un establecimiento de salud, los valores, prácticas compartidas, líderes, normas y comunicación; son elementos de…",
+  "alternativas": {
+   "A": "clima organizacional.",
+   "B": "directiva organizacional.",
+   "C": "visión organizacional.",
+   "D": "la cultura organizacional."
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Valores, prácticas compartidas, normas y comunicación son elementos de la cultura organizacional.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 71,
+  "enunciado": "¿En qué escenario el psicólogo se encarga de orientar los casos de violencia u otras situaciones de riesgo, así como brindar soporte y apoyo para la derivación y seguimiento de estudiantes a establecimientos de salud y otros, en acuerdo con los directivos?",
+  "alternativas": {
+   "A": "Centro laboral",
+   "B": "Centro de emergencia mujer",
+   "C": "Escuela",
+   "D": "Comunidad"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental escolar",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El psicólogo en la escuela orienta los casos de riesgo y apoya la derivación y el seguimiento de estudiantes.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 72,
+  "enunciado": "Niño de 7 años, vive solo con su hermano de 15 años, porque ambos padres han fallecido. Los vecinos han escuchado que lloran, no se les ha visto comer y están mucho tiempo en la calle. El equipo de prevención y control de problemas y trastornos de salud mental los han identificado a través de las coordinaciones con:",
+  "alternativas": {
+   "A": "DEMUNA-Orfelinato-Calle",
+   "B": "EESS-Vecinos-CEM",
+   "C": "Organizaciones comunitarias-INABIF-CSMC",
+   "D": "Iglesia-ONG-Hogares protegidos"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El equipo de salud mental los identifica coordinando con organizaciones comunitarias, el INABIF y el CSMC.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 73,
+  "enunciado": "En el ámbito educativo se observa a un niño con las siguientes características clínicas: palidez, insomnio, irritabilidad y disminución de la tolerancia al ejercicio. ¿Cuál es el diagnóstico?",
+  "alternativas": {
+   "A": "Depresión",
+   "B": "Desnutrición",
+   "C": "Poca tolerancia a la frustración",
+   "D": "Anemia"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Palidez, irritabilidad, insomnio y menor tolerancia al ejercicio sugieren anemia.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 74,
+  "enunciado": "En un establecimiento de salud de Chaclacayo, el director realiza desplazamiento del personal a otro centro, sustentando la disminución de atenciones de parto, la obstetra que labora más de 10 años, manifiesta su descontento presentando una queja a recursos humanos. ¿Qué aspecto de la gestión de recursos humanos se ve afectado?",
+  "alternativas": {
+   "A": "Ley del CAS",
+   "B": "Trabajo social",
+   "C": "Salud mental",
+   "D": "Clima organizacional"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "El descontento por un desplazamiento afecta el clima organizacional.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 75,
+  "enunciado": "El MINSA en el ejercicio de su rol rector y de conducción estratégica del Sistema de Salud ha priorizado 08 objetivos estratégicos institucionales, los cuales están enfocados principalmente en:",
+  "alternativas": {
+   "A": "Vigilancia comunitaria",
+   "B": "La meritocracia de I.E.P.",
+   "C": "Garantizar la salud de la población",
+   "D": "Realizar coordinaciones internacionales"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Los objetivos estratégicos institucionales del MINSA buscan garantizar la salud de la población.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 76,
+  "enunciado": "El código de ética del psicólogo, en el capítulo del tratamiento de los usuarios. El psicólogo debe rechazar toda orden o disposición que obliguen a contravenir las normas de la ética y …… profesional.",
+  "alternativas": {
+   "A": "compromiso",
+   "B": "función",
+   "C": "deontología",
+   "D": "competencia"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El código del psicólogo exige rechazar las órdenes que contravengan la ética y la deontología profesional.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 77,
+  "enunciado": "Varón de 49 años, acude al servicio de psicología, durante la entrevista refiere que su negocio y familia se están viendo afectado por su consumo de alcohol, afirma haber intentado dejar el consumo, pero no lo consigue. ¿Cuál es test de tamizaje de consumo de alcohol a aplicar?",
+  "alternativas": {
+   "A": "SRQ",
+   "B": "M-CHAT",
+   "C": "AUDIT-C",
+   "D": "PHQ9"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El AUDIT-C tamiza el consumo problemático de alcohol.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 78,
+  "enunciado": "¿Cuál es el principio de la atención primaria en salud que garantiza el derecho de toda persona, familia o comunidad a través del estado, quien aborda los determinantes sociales de la salud y el sistema de salud que garantiza el acceso de equidad a los servicios?",
+  "alternativas": {
+   "A": "Universalidad",
+   "B": "Cobertura",
+   "C": "Prestación",
+   "D": "Inequidad"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La universalidad garantiza el derecho a la salud de toda persona, con acceso equitativo a los servicios.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 79,
+  "enunciado": "Es una estrategia de intervención que promueve la toma de decisiones y acción de la comunidad de acuerdo con sus necesidades e intereses en salud, fomentando el empoderamiento de la comunidad para el autocuidado de la salud. ¿A qué hace referencia la definición?",
+  "alternativas": {
+   "A": "Sectorización comunitaria",
+   "B": "Participación comunitaria",
+   "C": "Aspectos funcionales",
+   "D": "Sensibilización social"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La participación comunitaria promueve que la comunidad decida y actúe según sus necesidades, empoderándose para el autocuidado.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 80,
+  "enunciado": "En un establecimiento de salud se vienen realizando gestiones con el municipio y el concejo municipal, para la creación de nuevas normas locales para la mejora de: calidad del agua, alcantarillado y baja policía. ¿Qué determinante se quiere abordar?",
+  "alternativas": {
+   "A": "Biología humana",
+   "B": "Atención sanitaria",
+   "C": "Medio ambiente",
+   "D": "Estilos de vida"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La calidad del agua y el alcantarillado corresponden al determinante medio ambiente (modelo de Lalonde).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 81,
+  "enunciado": "El psicólogo se presenta a la DIRESA para iniciar sus labores. Según las categorías de establecimientos del sector salud en la Norma Técnica de salud N° 021-MINSA. ¿A partir de qué categoría del establecimiento debe ser asignado en consulta externa?",
+  "alternativas": {
+   "A": "I-2",
+   "B": "I-3",
+   "C": "I-4",
+   "D": "I-1"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "Según la NTS 021, la consulta externa de psicología se considera a partir de la categoría I-3. Verificar con la norma o la clave oficial.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 82,
+  "enunciado": "Mujer de 27 años, acude a la consulta psicológica por atención en pautas de crianza, refiere que, su hijo de 8 años es agresivo con ella y su rendimiento académico es bajo, a su vez pregunta si su hijo también puede atenderse por psicología, porque él tiene seguro de ESSALUD, pero le queda lejos de casa. La psicóloga le informa que...",
+  "alternativas": {
+   "A": "no tiene derecho a su atención.",
+   "B": "debe atenderse en su seguro.",
+   "C": "consulte en triaje y admisión.",
+   "D": "tiene derecho a ser atendido."
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Derechos de los usuarios",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Todo niño tiene derecho a ser atendido; tener otro seguro no impide la atención en un establecimiento del MINSA.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 83,
+  "enunciado": "La …… amplía las posibilidades de elección que se brindan a todos; es una de las fuentes del desarrollo, entendido no solamente en términos de crecimiento económico, sino también como medio de acceso a una existencia intelectual, afectiva, moral y espiritual satisfactoria.",
+  "alternativas": {
+   "A": "diversidad cultural",
+   "B": "destreza social",
+   "C": "creatividad social",
+   "D": "política cultural"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La Declaración de la UNESCO afirma que la diversidad cultural amplía las posibilidades de elección y es fuente de desarrollo.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 84,
+  "enunciado": "Mujer de 22 años, llega al establecimiento de salud, deseando pasar con el médico u obstetra; al iniciar la consulta, manifiesta ser trabajadora sexual, para lo cual, necesita preservativos y lubricantes. ¿Con qué frecuencia se le debe brindar los preservativos?",
+  "alternativas": {
+   "A": "Trimestral",
+   "B": "Mensual",
+   "C": "Quincenal",
+   "D": "Bimestral"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "La norma de atención a trabajadoras sexuales contempla la entrega periódica de preservativos y lubricantes; se propone una frecuencia mensual. Verificar.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 85,
+  "enunciado": "El centro comercial de la comunidad ha programado la ejecución de una campaña de salud emocional para sus trabajadores. Esto es un ejemplo de:",
+  "alternativas": {
+   "A": "Terapia basada en soluciones",
+   "B": "Intervención inmediata",
+   "C": "Prevención de riesgos psicosociales",
+   "D": "Atención a casos de ansiedad"
+  },
+  "area": "Salud mental",
+  "tema": "Políticas y normativa de salud mental",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Una campaña de salud emocional para trabajadores es prevención de riesgos psicosociales.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 86,
+  "enunciado": "Los aspectos legales en la atención de salud mental contenidos en el código de ética del Colegio de Psicólogos del Perú, tienen los siguientes principios:",
+  "alternativas": {
+   "A": "Deber - responsabilidad - idoneidad",
+   "B": "Rol - profesionalismo - justicia",
+   "C": "Probidad - idoneidad - profesionalismo",
+   "D": "Libertad - justicia - probidad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "avanzado",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "La clave oficial señala probidad, idoneidad y profesionalismo como los principios de los aspectos legales de la atención en salud mental del Código de Ética del Colegio de Psicólogos del Perú.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 87,
+  "enunciado": "La acción social deberá favorecer la maduración colectiva a través de la toma de conciencia de los problemas y la participación de la comunidad en el proceso de mejoramiento de la situación. Es un principio de la:",
+  "alternativas": {
+   "A": "Determinante social",
+   "B": "Participación comunitaria",
+   "C": "Sectorización comunitaria",
+   "D": "Determinante ambiental"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La toma de conciencia colectiva y la participación de la comunidad son principios de la participación comunitaria.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 88,
+  "enunciado": "¿Cómo se llama el elemento que implica establecer alianzas con sectores sociales, sanitarios, educativos, urbanísticos, medioambientales, deportivos y consumo; así como un espacio participativo y democrático que tenga en cuenta a la mayoría social y sus prioridades?",
+  "alternativas": {
+   "A": "Interpolítico",
+   "B": "Intersocial",
+   "C": "Intersectorialidad",
+   "D": "Interdisciplinariedad"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Las alianzas con distintos sectores son intersectorialidad.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 89,
+  "enunciado": "El equipo de psicólogos del establecimiento de salud, coordina con los agentes comunitarios para realizar talleres contra la violencia de la mujer y el grupo familiar, en el local comunal, fortaleciendo la …… de la salud mental, buen trato y cultura de paz.",
+  "alternativas": {
+   "A": "promoción",
+   "B": "coordinación",
+   "C": "atención",
+   "D": "equidad"
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Los talleres comunitarios contra la violencia fortalecen la promoción de la salud mental y el buen trato.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 90,
+  "enunciado": "Personal de salud sufre una exposición a agentes patógenos de la sangre, adquiriendo una infección asociada a la atención de salud (IAAS). ¿Cuál es un factor de riesgo?",
+  "alternativas": {
+   "A": "Neumonía y gripe",
+   "B": "Infección del tracto urinario y neumonía",
+   "C": "Accidentes punzocortantes y salpicaduras",
+   "D": "Bacteriemia primaria y sepsis clínica"
+  },
+  "area": "Salud pública",
+  "tema": "Bioseguridad",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Los accidentes punzocortantes y las salpicaduras son el principal factor de riesgo de infección por patógenos de la sangre.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 91,
+  "enunciado": "El equipo de violencia del CSMC, coordina con las instituciones educativas de la comunidad para el desarrollo de talleres de líderes adolescentes. Durante el desarrollo de la actividad, identifica estudiantes con sospecha de problemas en adicciones, coordina con el docente y padres de familia indicándoles asistir al centro de...",
+  "alternativas": {
+   "A": "salud de su jurisdicción.",
+   "B": "emergencia mujer.",
+   "C": "salud mental comunitario.",
+   "D": "rehabilitación en adicciones."
+  },
+  "area": "Salud mental",
+  "tema": "Modelo de atención comunitaria",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "Ante la sospecha de consumo, primero se orienta a acudir al establecimiento de salud de su jurisdicción (primer nivel), que hace el tamizaje y, si corresponde, refiere al centro de salud mental comunitario.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 92,
+  "enunciado": "Gestante de 4 meses, percibe que ha disminuido su apetito, duerme mucho, tiene crisis de llanto y siente soledad porque su esposo que está involucrado más en su trabajo que en ella. No se le está dando atención de cuidado…",
+  "alternativas": {
+   "A": "familiar de redención.",
+   "B": "social de redes de apoyo.",
+   "C": "comunitario de sostén.",
+   "D": "individual de apoyo psicológico."
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "La gestante tiene síntomas depresivos (llanto, hipersomnia, menos apetito, soledad): lo que le falta es el cuidado individual de apoyo psicológico.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 93,
+  "enunciado": "La atención primaria tiene como principio garantizar la cobertura y accesibilidad en salud con equidad a:",
+  "alternativas": {
+   "A": "Toda la población de escasos recursos",
+   "B": "Sólo a los individuos de la comunidad rural",
+   "C": "Todos los individuos y familias de la comunidad",
+   "D": "Sólo a los individuos de pandemia COVID"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La atención primaria busca cobertura y accesibilidad con equidad para todos los individuos y familias de la comunidad.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 94,
+  "enunciado": "Psicólogo que, al visitar su sector sanitario asignado, se da cuenta que han llegado nuevas familias a vivir de manera temporal, por motivos laborales. ¿Qué documento debe llenar al realizar la primera visita?",
+  "alternativas": {
+   "A": "Historia clínica",
+   "B": "Hoja de atención",
+   "C": "Censo",
+   "D": "Ficha familiar"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Historia clínica y registros",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "En la primera visita a una familia del sector se llena la ficha familiar.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 95,
+  "enunciado": "Psicóloga apoya en el inventario de farmacia en el establecimiento de salud y se observa que hay dos medicamentos vencidos. ¿Qué debe hacer?",
+  "alternativas": {
+   "A": "Considerar en el stock",
+   "B": "Sustituir el medicamento inmediatamente",
+   "C": "Eliminar inmediatamente",
+   "D": "Informar al responsable para su baja respectiva"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Los medicamentos vencidos se informan al responsable para darles de baja según el procedimiento.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 96,
+  "enunciado": "El MOF es un documento normativo, que describe funciones …… a nivel de cargo o puesto de trabajo desarrolladas a partir de la estructura orgánica y funciones generales establecidas en el reglamento de organización y funciones de cada institución.",
+  "alternativas": {
+   "A": "compuestas",
+   "B": "específicas",
+   "C": "integradas",
+   "D": "flexibles"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El MOF describe funciones específicas por cargo o puesto.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 97,
+  "enunciado": "¿Cómo se llama la técnica de la terapia cognitivo conductual que penaliza por llevar a cabo una conducta o acción desadaptativa y cuyos componentes son: restitución y práctica positiva?",
+  "alternativas": {
+   "A": "Coste de respuesta",
+   "B": "Castigo negativo",
+   "C": "Castigo positivo",
+   "D": "Sobrecorrección"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La sobrecorrección tiene dos componentes: la restitución (reparar el daño) y la práctica positiva.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 98,
+  "enunciado": "Varón acude al establecimiento I–2 y solicita al jefe del PS información acerca del tratamiento que su señora esposa se realiza en Planificación Familiar todos los meses, está muy alterado. El jefe del establecimiento informa que debe guardar reserva respecto a la información referente a su esposa. ¿Qué deber del servidor público se está aplicando en este caso?",
+  "alternativas": {
+   "A": "Transparencia",
+   "B": "Responsabilidad",
+   "C": "Neutralidad",
+   "D": "Discreción"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Guardar reserva sobre la información de la paciente es el deber de discreción.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 99,
+  "enunciado": "En el establecimiento de salud, durante la atención psicológica a los diferentes pacientes, el psicólogo usa guantes y mascarilla, en los primeros contactos estrecha la mano a cada paciente para establecer mayor confianza. ¿Cuál es la conducta a seguir al respecto?",
+  "alternativas": {
+   "A": "El lavado de manos es solo una práctica médica",
+   "B": "Si usa guantes no requiere lavarse las manos",
+   "C": "El lavado de manos debe ser al final de la jornada laboral",
+   "D": "Lavarse las manos cada vez que se retira los guantes"
+  },
+  "area": "Salud pública",
+  "tema": "Bioseguridad",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Hay que lavarse las manos cada vez que se retiran los guantes; los guantes no reemplazan el lavado.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 100,
+  "enunciado": "Mujer de 60 años, pasa por consulta psicológica manifestando tener dificultades para poder conciliar el sueño, hiperhidrosis palmar, cefaleas, agitaciones, palpitaciones en el pecho. Le han dicho que puede tomar valeriana por las noches y agua de romero durante el día para poder mejorar dichos síntomas; desde la noche anterior empezó a tomar y le ha ido bien. El psicólogo inicia tratamiento, manteniendo el consumo de dichas hierbas, derivando al médico de turno. Esto es un ejemplo de:",
+  "alternativas": {
+   "A": "Derechos del paciente",
+   "B": "Medicina tradicional",
+   "C": "Medicina convencional",
+   "D": "Interculturalidad"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Tomar valeriana y agua de romero es medicina tradicional; el psicólogo la respeta y la integra a la atención. Ese respeto es parte del enfoque intercultural, pero la pregunta pide el nombre de la práctica.",
+  "clave_oficial": "B"
+ }
+]

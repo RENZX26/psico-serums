@@ -1,0 +1,326 @@
+/* Fuentes incluidas en el proyecto (no dependen de servidores externos). */
+@import '@fontsource-variable/fraunces/opsz.css';
+@import '@fontsource/plus-jakarta-sans/400.css';
+@import '@fontsource/plus-jakarta-sans/500.css';
+@import '@fontsource/plus-jakarta-sans/600.css';
+@import '@fontsource/plus-jakarta-sans/700.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+@import '@fontsource/caveat/500.css';
+@import '@fontsource/caveat/700.css';
+@import 'tailwindcss' theme(static);
+@import './dark-base.css';
+@import './dark.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+@source '../../app/**/*.php';
+
+@theme {
+  /*
+  | «Cozy Editorial Study»: papel cálido, tinta carbón, terracota para actuar,
+  | salvia para lo logrado. Los nombres de paleta (navy, turq…) se conservan
+  | porque las vistas los usan; aquí cambia lo que significan.
+  */
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji';
+  --font-display: 'Fraunces Variable', 'Fraunces', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, monospace;
+  --font-hand: 'Caveat', 'Segoe Print', 'Bradley Hand', cursive;
+
+  /* Neutros cálidos: papel → tinta */
+  --color-slate-50: #faf8f5;
+  --color-slate-100: #f3efea;
+  --color-slate-200: #e8e2d9;
+  --color-slate-300: #d6cec2;
+  --color-slate-400: #aaa398;
+  --color-slate-500: #858077;
+  --color-slate-600: #6e6a63;
+  --color-slate-700: #4f4b45;
+  --color-slate-800: #34312d;
+  --color-slate-900: #1e1d1b;
+  --color-slate-950: #141312;
+
+  /* Tinta (antes azul): títulos y rellenos oscuros */
+  --color-navy-50: #f6f3ee;
+  --color-navy-100: #ece6dd;
+  --color-navy-200: #d9d0c3;
+  --color-navy-300: #b8ad9e;
+  --color-navy-400: #8f8577;
+  --color-navy-500: #6b6359;
+  --color-navy-600: #524b43;
+  --color-navy-700: #3d3832;
+  --color-navy-800: #2b2824;
+  --color-navy-900: #1e1d1b;
+  --color-navy-950: #141312;
+
+  /* Terracota (antes turquesa): acciones, enlaces y foco */
+  --color-turq-50: #fbf3ef;
+  --color-turq-100: #f6e2d9;
+  --color-turq-200: #edc5b4;
+  --color-turq-300: #e4a58d;
+  --color-turq-400: #d97757;
+  --color-turq-500: #c86d51;
+  --color-turq-600: #ad5a40;
+  --color-turq-700: #8f4934;
+  --color-turq-800: #733d2d;
+  --color-turq-900: #5c3226;
+  --color-turq-950: #361b14;
+
+  /* Salvia (antes esmeralda): correcto, completado, positivo */
+  --color-emerald-50: #f1f6f3;
+  --color-emerald-100: #dceae2;
+  --color-emerald-200: #bbd5c7;
+  --color-emerald-300: #93bba5;
+  --color-emerald-400: #73a88e;
+  --color-emerald-500: #5b8a72;
+  --color-emerald-600: #4a735e;
+  --color-emerald-700: #3d5e4e;
+  --color-emerald-800: #324c40;
+  --color-emerald-900: #2a3f35;
+  --color-emerald-950: #15241d;
+
+  /* Rosa empolvado: el espacio «Para ti» y los errores */
+  --color-rose-50: #fcf4f3;
+  --color-rose-100: #f8e4e2;
+  --color-rose-200: #f0c8c5;
+  --color-rose-300: #e4a4a0;
+  --color-rose-400: #d4807c;
+  --color-rose-500: #c0625f;
+  --color-rose-600: #a54c4b;
+  --color-rose-700: #893e3e;
+  --color-rose-800: #713536;
+  --color-rose-900: #5e2f30;
+  --color-rose-950: #351617;
+
+  --color-pink-400: #e09aa4;
+  --color-pink-500: #cf7d8a;
+
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.125rem;
+  --radius-3xl: 1.625rem;
+  --shadow-sm: 0 1px 2px rgb(60 45 30 / 0.04), 0 2px 8px -2px rgb(60 45 30 / 0.06);
+  --shadow-lg: 0 12px 32px -12px rgb(60 45 30 / 0.18);
+  --shadow-xl: 0 24px 48px -20px rgb(60 45 30 / 0.24);
+}
+
+@layer base {
+  html {
+    -webkit-tap-highlight-color: transparent;
+    scrollbar-color: var(--color-slate-300) transparent;
+    scrollbar-width: thin;
+  }
+  body {
+    @apply bg-slate-50 text-slate-800 antialiased;
+    font-feature-settings: 'ss01', 'cv11';
+    transition: background-color 300ms ease, color 300ms ease;
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.012em;
+    font-optical-sizing: auto;
+  }
+  ::selection {
+    background: var(--color-turq-200);
+    color: var(--color-slate-900);
+  }
+  ::-webkit-scrollbar { width: 10px; height: 10px; }
+  ::-webkit-scrollbar-track { background: transparent; }
+  ::-webkit-scrollbar-thumb { background: var(--color-slate-300); border-radius: 999px; border: 3px solid transparent; background-clip: padding-box; }
+  ::-webkit-scrollbar-thumb:hover { background-color: var(--color-slate-400); }
+  :focus-visible {
+    outline: 2px solid var(--color-turq-400);
+    outline-offset: 2px;
+  }
+  [x-cloak] {
+    display: none !important;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 1ms !important; transition-duration: 1ms !important; }
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 focus-visible:ring-offset-slate-50 active:translate-y-px disabled:cursor-not-allowed disabled:opacity-50;
+  }
+  .btn-primary {
+    @apply bg-navy-900 text-slate-50 hover:bg-navy-800 focus-visible:ring-navy-400;
+  }
+  .btn-accent {
+    @apply bg-turq-600 text-white shadow-[0_1px_0_rgb(255_255_255/0.15)_inset] hover:bg-turq-700 focus-visible:ring-turq-400;
+  }
+  .btn-secondary {
+    @apply bg-white text-navy-900 ring-1 ring-slate-200 ring-inset hover:bg-slate-100 hover:ring-slate-300 focus-visible:ring-turq-400;
+  }
+  .btn-ghost {
+    @apply text-navy-700 hover:bg-slate-100 focus-visible:ring-turq-400;
+  }
+  .btn-danger {
+    @apply bg-white text-rose-700 ring-1 ring-rose-200 ring-inset hover:bg-rose-50 focus-visible:ring-rose-400;
+  }
+  .btn-sm {
+    @apply rounded-lg px-3 py-1.5 text-xs;
+  }
+
+  .card {
+    @apply rounded-2xl bg-white ring-1 ring-slate-200/90;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .label {
+    @apply mb-1.5 block text-sm font-medium text-slate-700;
+  }
+  .input {
+    @apply block w-full rounded-xl border-0 bg-white px-3.5 py-2.5 text-sm text-slate-900 ring-1 ring-slate-200 transition ring-inset placeholder:text-slate-400 hover:ring-slate-300 focus:ring-2 focus:ring-turq-400 focus:outline-none;
+  }
+  .input-error {
+    @apply ring-rose-400;
+  }
+  .help {
+    @apply mt-1.5 text-xs leading-relaxed text-slate-500;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset;
+  }
+
+  /* Barra superior clara: enlaces en tinta, el activo marcado con terracota */
+  .nav-link {
+    @apply relative rounded-lg px-2.5 py-2 text-sm font-medium whitespace-nowrap text-slate-600 transition hover:bg-slate-100 hover:text-slate-900;
+  }
+  .nav-link-active {
+    @apply text-slate-900;
+  }
+  .nav-link-active::after {
+    content: '';
+    @apply absolute inset-x-2.5 -bottom-[13px] h-0.5 rounded-full bg-turq-500;
+  }
+
+  .side-link {
+    @apply flex items-center gap-3 rounded-xl px-3 py-2 text-sm font-medium text-slate-600 transition hover:bg-white hover:text-slate-900;
+  }
+  .side-link-active {
+    @apply bg-white text-slate-900 shadow-sm ring-1 ring-slate-200;
+  }
+  .side-link-active svg {
+    @apply text-turq-500;
+  }
+
+  .table-wrap {
+    @apply overflow-x-auto rounded-2xl bg-white ring-1 ring-slate-200/90;
+    box-shadow: var(--shadow-sm);
+  }
+  .table {
+    @apply min-w-full divide-y divide-slate-200 text-sm;
+  }
+  .table th {
+    @apply bg-slate-100/70 px-4 py-3 text-left text-xs font-semibold text-slate-500;
+  }
+  .table td {
+    @apply px-4 py-3 align-top text-slate-700;
+  }
+  .table tbody tr {
+    @apply transition-colors hover:bg-slate-50;
+  }
+
+  /* Alternativas de respuesta */
+  .option {
+    @apply flex w-full cursor-pointer items-start gap-3.5 rounded-2xl border border-slate-200 bg-white p-4 text-left transition duration-200 hover:border-turq-300 hover:bg-turq-50/50 sm:p-5;
+  }
+  .option:has(input:checked) {
+    @apply border-turq-400 bg-turq-50 ring-2 ring-turq-200/70;
+  }
+  .option:has(input:focus-visible) {
+    @apply ring-2 ring-turq-400;
+  }
+  .option-letter {
+    @apply flex size-8 shrink-0 items-center justify-center rounded-lg bg-slate-100 font-mono text-sm font-medium text-slate-700 transition;
+  }
+  .option:has(input:checked) .option-letter {
+    @apply bg-turq-500 text-white;
+  }
+
+  .prose-explanation {
+    @apply space-y-3 leading-relaxed text-slate-700;
+  }
+
+  /* Cifras: contadores, tiempos y porcentajes */
+  .num {
+    @apply font-mono tabular-nums;
+    letter-spacing: -0.02em;
+  }
+}
+
+/* ---------- Toques románticos ---------- */
+@keyframes love-pop {
+  0% { opacity: 0; transform: translateY(12px) scale(.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+.love-pop {
+  animation: love-pop .35s ease-out both;
+}
+
+@keyframes heart-float {
+  0% { opacity: 0; transform: translateY(0) scale(.6) rotate(0deg); }
+  10% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-85vh) scale(1.15) rotate(var(--r, 15deg)); }
+}
+.floating-heart {
+  position: fixed;
+  bottom: -2rem;
+  z-index: 60;
+  pointer-events: none;
+  animation: heart-float var(--d, 3.5s) ease-in forwards;
+}
+
+@keyframes heartbeat {
+  0%, 100% { transform: scale(1); }
+  15% { transform: scale(1.18); }
+  30% { transform: scale(1); }
+  45% { transform: scale(1.12); }
+}
+.heartbeat {
+  display: inline-block;
+  animation: heartbeat 1.8s ease-in-out infinite;
+}
+
+/* Sobre de carta */
+.envelope {
+  position: relative;
+  overflow: hidden;
+}
+.envelope::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 55%;
+  background: linear-gradient(to bottom right, transparent 49.5%, rgb(255 255 255 / .45) 50%) left / 50% 100% no-repeat,
+              linear-gradient(to bottom left, transparent 49.5%, rgb(255 255 255 / .45) 50%) right / 50% 100% no-repeat;
+  pointer-events: none;
+}
+.envelope > * {
+  position: relative;
+  z-index: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .love-pop, .floating-heart, .heartbeat { animation: none !important; }
+  .floating-heart { display: none; }
+}
+
+/* Títulos en Fraunces con peso medio: el carácter lo da la letra, no el grosor. */
+h1, h2, h3 { font-weight: 600; }
+
+/*
+| Etiquetas: en minúsculas normales, sin mayúsculas espaciadas.
+| Las vistas usan «uppercase tracking-wide» para etiquetas pequeñas; aquí se
+| neutraliza sin tocar su marcado.
+*/
+.uppercase.tracking-wide, .uppercase.tracking-wider, .uppercase.tracking-widest {
+  text-transform: none;
+  letter-spacing: 0;
+}
+.num { word-spacing: -0.3em; }
+svg text { font-family: var(--font-sans); }

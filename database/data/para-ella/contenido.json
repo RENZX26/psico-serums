@@ -1,0 +1,108 @@
+{
+  "_origen": "Textos escritos por Renzo en la plantilla «Frases y fotos para PSICO SERUMS» (5/12/2026). Los carga ParaEllaSeeder.",
+  "ajustes": {
+    "her_nickname": "Amor, Gordita, Mi vida",
+    "his_name": "Renzo",
+    "signature": "Con todo mi amor, tu enamorado ingeniero",
+    "together_since": "2026-03-01",
+    "exam_promise": "Un día especial juntos, haciendo todas las cosas que nos gustan (salidas al cine, comer, jugar)",
+    "cheer_reply": "Ánimo, mi amor, tienes todo lo que necesitas para superar esto. Eres más fuerte de lo que imaginas, confía en ti como yo lo hago."
+  },
+  "foto_principal": "portada.jpg",
+  "notas": {
+    "bienvenida": [
+      "Un día más cerca de tu plaza, mi amor. ¡A darle con todo hoy!",
+      "Buenos días, mi futura ingresante. Confío muchísimo en ti y en todo lo que sabes.",
+      "Buenos días, mi vida. Despertar sabiendo que luchas así por tus sueños me llena el corazón. Te amo <3",
+      "Que hoy te vaya precioso en tu estudio, mi corazón. Aquí está tu enamorado haciéndote barra siempre.",
+      "Cada mañana me enamoro más de tu disciplina y tu corazón. ¡Tú puedes con todo, mi reina hermosa!",
+      "Paso a paso, tema a tema, lo estás logrando. Te amo muchísimo y confío plenamente en ti.",
+      "Buenos días, mi psicóloga favorita. Hoy el mundo y ese examen son tuyos.",
+      "Respira hondo, toma agüita y recuerda que tienes todo mi amor acompañándote hoy.",
+      "Verte tan dedicada me inspira todos los días. ¡Éxitos hoy, amor de mi vida!",
+      "Mi corazón está contigo en cada repaso. ¡A darle con todo, preciosa!"
+    ],
+    "animo": [
+      "Ven aquí en un abrazo virtual, mi amor. Equivocarse repasando es ganar un punto seguro para el examen.",
+      "Un errorcito no opaca todo lo brillante que eres, mi vida. Respira, léelo con calma y seguimos.",
+      "No te me frustres, cielo. Hasta las mejores psicólogas fallan practicando. ¡Yo creo en ti con los ojos cerrados!",
+      "Esta pregunta ya no te vuelve a agarrar desprevenida, amor. ¡Así se aprende, te amo!",
+      "Respira profundo, mi reina. No pasa nada, vas increíble y estoy muy orgulloso de ti.",
+      "Cada tropiezo de hoy es un acierto asegurado el día del SERUMS. ¡Ánimo, mi amor!",
+      "Tranquila, mi vida, estás absorbiendo muchísima información. Date un respiro y sigue, que tú puedes.",
+      "No te castigues por una pregunta, amor. Mira todo lo que ya dominas y lo lejos que has llegado.",
+      "Anótalo con cariño para tu repaso y suéltalo. ¡Aquí estoy contigo en las buenas y en las malas! Te adoro.",
+      "Te mando un beso en la frente y mucha calma. Suelta esa duda y vamos por la siguiente, mi amor."
+    ],
+    "logro": [
+      "¡Esa es mi reina! Sabía que lo ibas a lograr, estoy orgullosísimo de ti.",
+      "¡Qué orgulloso me haces sentir, amor de mi vida! Todo tu sacrificio está dando frutos.",
+      "¡Imparable, mi reina! Sigue así que esa plaza ya lleva tu nombre.",
+      "Me derrito de orgullo al verte avanzar así. ¡Celebra este logro, te lo mereces todo!",
+      "¡Nadie te frena hoy, preciosa! Qué felicidad ver todo lo que estás consiguiendo.",
+      "Tu constancia y tu inteligencia me dejan sin palabras. ¡Felicidades, mi amor, te amo!",
+      "Cada triunfo tuyo lo siento como mío. ¡Eres mi mayor orgullo!",
+      "¡Así se hace, mi vida! Demostrando la gran profesional que ya eres."
+    ],
+    "noche": [
+      "Amor mío, tu mente y tu cuerpito necesitan descansar para guardar todo lo que estudiaste. ¡A dormir!",
+      "Ya hiciste muchísimo por hoy, mi vida. Descansa en mis pensamientos que mañana rindes el doble.",
+      "Cierra los apuntes un ratito y descansa, preciosa. Mañana seguimos juntos. ¡Te amo infinito!",
+      "Cuidarte y dormir bien también es parte de ganar esa plaza, amor. ¡Ten una linda noche!",
+      "Me muero de orgullo por tu esfuerzo, pero ahora toca recargar ese corazón. Buenas noches, mi vida."
+    ],
+    "fecha": [
+      "Feliz aniversario, amor de mi vida. Gracias por elegirme cada día y dejarme caminar a tu lado.",
+      "Feliz cumpleaños, mi reina. Deseo que este año te traiga tu plaza y toda la felicidad que mereces. ¡Te amo!",
+      "Llegó el gran día, mi amor. Respira hondo, confía en todo lo que sabes y ve a brillar. ¡Estoy contigo!"
+    ],
+    "general": [
+      "Solo pasaba por aquí para recordarte que te amo con todo mi corazón y te admiro demasiado.",
+      "Eres capaz de lograr todo lo que te propongas, mi amor. Nunca lo dudes.",
+      "Cuando sientas cansancio, acuérdate de cuánto te amo y de lo orgulloso que estoy de ti.",
+      "Gracias por dejarme acompañarte en esta etapa tan importante. ¡Te amo muchísimo!",
+      "Tienes una vocación hermosa y vas a ser una psicóloga extraordinaria, mi vida.",
+      "Si necesitas una pausa de 5 minutos, tómala, respira y siente mi abrazo desde aquí.",
+      "No te olvides de tomar agüita y cuidar de ti mientras estudias, amor de mi vida.",
+      "Pase lo que pase, ya gané teniéndote a mi lado, eres tan increíble. ¡Sigue adelante, mi princesa!"
+    ]
+  },
+  "cartas": [
+    {"titulo": "Ábrela cuando te sientas cansada", "color": "rosa", "logro": null, "imagen": "imagen1.jpg",
+     "texto": "Mi amor, si abriste esta carta es porque el cuerpo y la mente ya te están pidiendo un respiro. Quiero que sueltes tus apuntes por unos minutos, cierres los ojos y respires hondo. Sé cuánto te estás esforzando, las horas que le dedicas a estudiar y lo pesado que puede sentirse el camino hacia el examen tan ansiado que esperas. Pero no tienes que cargar con todo sin detenerte: descansar también es avanzar. Toma un vaso con agua, estira tu cuerpito o duerme un rato sin culpa. Aquí estoy yo para sostenerte, abrazarte fuerte y recordarte que ya hiciste muchísimo por hoy. Te amo con todo mi corazón, descansa, mi vida."},
+    {"titulo": "Ábrela cuando dudes de ti", "color": "lila", "logro": null, "imagen": "imagen2.jpg",
+     "texto": "Amor de mi vida, ojalá pudieras verte por un segundo a través de mis ojos. Si hoy sientes inseguridad o piensas que no vas a llegar, quiero que recuerdes todo lo que ya has construido: cada carrera terminada, cada noche de estudio, cada tema que sí dominas y la vocación tan bonita que tienes para ayudar a los demás. Es normal tener miedo cuando algo te importa tanto, pero el miedo no significa que no puedas; significa que estás saliendo a luchar por algo grande. Yo confío en tu capacidad, en tu inteligencia y en tu corazón con los ojos cerrados. Eres una psicóloga increíble y esa plaza va a ser tuya."},
+    {"titulo": "Ábrela cuando me extrañes", "color": "durazno", "logro": null, "imagen": "imagen3.jpg",
+     "texto": "Mi princesa, si estás leyendo esto es porque no hemos tenido mucho tiempito para vernos. Yo también te extraño muchísimo, incluso cuando estamos ocupados en nuestras cosas. Cada vez que sientas que te hago falta, pon tu mano en el pecho y recuerda que estoy ahí contigo, haciéndote barra en silencio y pensando en ti. Todo este tiempo que hoy inviertes en estudiar es parte de nuestro futuro juntos, y me hace muy feliz acompañarte en esta etapa. Apenas nos veamos te voy a dar el abrazo más largo del mundo y todos los besos que tenemos pendientes. Te amo infinito."},
+    {"titulo": "Ábrela cuando tengas un mal día de estudio", "color": "azul", "logro": null, "imagen": "imagen4.jpg",
+     "texto": "Mi vida, hoy fue uno de esos días en los que parece que nada entra o que las preguntas no salen como querías, ¿verdad? Respira tranquila, amor. Un mal día de estudio no borra todo lo que ya sabes ni define tu resultado final. Todos los procesos tienen días grises, y lo valioso no es que todo salga perfecto siempre, sino que sigues aquí intentándolo. Cierra la sesión por hoy, date permiso de desconectar, come algo rico o mira algo que te haga reír. Mañana será un nuevo comienzo con la mente fresca. Pase lo que pase hoy, sigo siendo tu fan número uno y estoy inmensamente orgulloso de ti."},
+    {"titulo": "Ábrela cuando termines tu primer simulacro", "color": "turquesa", "logro": "primer_simulacro", "imagen": "imagen5.jpg",
+     "texto": "¡Lo hiciste, mi amor! Terminaste tu primer simulacro completo y no sabes el orgullo que siento por ti. Más allá del puntaje que hayas sacado hoy, acabas de dar un paso gigante: enfrentarte al tiempo, a la presión y a medir cómo estás realmente. Este resultado es solo tu punto de partida, una foto de hoy para saber exactamente dónde reforzar y seguir creciendo. Celebra que te atreviste y que estás avanzando en serio hacia tu meta. Vamos paso a paso, que juntos vamos a ver subir ese puntaje. ¡Felicidades, mi futura ingresante!"},
+    {"titulo": "Ábrela cuando cumplas una semana seguida", "color": "rosa", "logro": "racha_7", "imagen": "imagen6.jpg",
+     "texto": "¡Siete días seguidos dándolo todo, mi amor! Quiero que te detengas un momento a reconocer tu propia constancia. No cualquiera mantiene el ritmo, la disciplina y las ganas día tras día como lo estás haciendo tú. Los grandes logros no nacen de un solo día de suerte, sino de semanas exactamente como esta, donde elegiste cumplirte a ti misma incluso cuando había cansancio. Me inspira muchísimo verte tan enfocada y comprometida con tu sueño. Estoy súper orgulloso de la mujer tan perseverante que tengo a mi lado. ¡Sigue así, mi vida!"},
+    {"titulo": "Ábrela la noche antes del examen", "color": "lila", "logro": null, "imagen": "imagen7.jpg",
+     "texto": "Mi amor, ya llegó el tan ansiado día y lo primero que quiero decirte es: ya está, hiciste todo lo que tenías que hacer. Esta noche no es para seguir repasando ni para llenarte de nervios, sino para darle paz a tu mente y descanso a tu cuerpo. Todo lo que estudiaste durante estos meses ya vive dentro de ti y mañana va a salir cuando lo necesites. Prepara tus cosas con calma, cena ligero y duerme tranquila sabiendo que mañana no entras sola a dar ese examen: entras con todo mi amor, mi admiración y mi corazón puesto en ti. Descansa, preciosa, mañana será un gran día."},
+    {"titulo": "Ábrela el día de tu examen", "color": "rosa", "logro": "dia_examen", "imagen": "imagen8.jpg",
+     "texto": "¡Llegó el gran día, amor de mi vida! Respira profundo, sonríe y camina hacia ese examen con la frente bien en alto. Confía en tu criterio, lee cada pregunta con calma y recuerda todo lo que luchaste para llegar hasta este momento. No importa lo que pase hoy, yo ya estoy profundamente orgulloso de la mujer y la profesional que eres, pero sé que vas a dejar el alma y a brillar como siempre lo haces. Apenas salgas, escríbeme o llámame porque estaré esperando para celebrarte y abrazarte fuerte. ¡Éxitos, mi futura ingresante, te amo con toda mi alma!"},
+    {"titulo": "Ábrela cuando quieras sentirte en casa", "color": "turquesa", "logro": null, "imagen": "foto1.jpg",
+     "texto": "Mi amor, no hacen falta grandes planes ni lugares lejanos para que un día sea perfecto, porque me basta con estar así a tu lado, sin prisa y disfrutando de tu compañía. Me encanta esa complicidad nuestra en los momentos más simples, donde no necesitamos decir nada para sentirnos en casa; gracias por ser mi calma, mi lugar seguro y la persona con la que siempre quiero compartir la vida entera. Te amo muchísimo."},
+    {"titulo": "Ábrela cuando se te antoje una pizza", "color": "durazno", "logro": null, "imagen": "foto2.jpg",
+     "texto": "Mi amor, compartir algo tan simple como una pizza contigo se convierte en mi cita favorita, porque a tu lado hasta el plan más sencillo sabe a felicidad. Me encanta poder reírnos, conversar de todo y disfrutar cada bocado juntos sin importar dónde estemos; gracias por ser mi mejor compañía y por llenar mis días de momentos tan ricos y especiales como este. Te amo muchísimo."}
+  ],
+  "vales": [
+    {"logro": "primera_pregunta", "emoji": "🌱", "titulo": "Vale por un abrazo enorme y un beso largo apenas nos veamos", "descripcion": "El inicio de tu camino hacia tu plaza. ¡Ya diste el primer paso, mi amor!"},
+    {"logro": "preguntas_50", "emoji": "☕", "titulo": "Vale por tu bebida o café favorito (invito yo)", "descripcion": "Para recargar energías después de tus primeras 50 preguntas resueltas."},
+    {"logro": "preguntas_100", "emoji": "🍫", "titulo": "Vale por tu dulce, postre o snack favorito", "descripcion": "Un gustito dulce para celebrar tus primeras 100 preguntas."},
+    {"logro": "preguntas_250", "emoji": "🍔", "titulo": "Vale por un antojo de comida rápida o salchipapa", "descripcion": "Porque 250 preguntas merecen una buena recompensa para la barriguita."},
+    {"logro": "preguntas_500", "emoji": "🍣", "titulo": "Vale por una salida a comer a tu lugar favorito", "descripcion": "¡Medio millar de preguntas! Hoy celebramos tu esfuerzo como se debe."},
+    {"logro": "racha_3", "emoji": "🔥", "titulo": "Vale por un masajito de espalda y hombros (15 min)", "descripcion": "Para soltar toda la tensión de estos tres días de estudio constante."},
+    {"logro": "racha_7", "emoji": "🎬", "titulo": "Vale por una noche de pelis/series con canchita y cero estudio", "descripcion": "Te ganaste una noche completa de descanso y engreimiento total."},
+    {"logro": "meta_semanal", "emoji": "🎟️", "titulo": "Vale por una salida al cine (entradas y combo incluidos)", "descripcion": "Cumpliste tu objetivo de la semana y toca desconectar un rato juntos."},
+    {"logro": "primer_simulacro", "emoji": "🍦", "titulo": "Vale por un helado o frappé del sabor que quieras", "descripcion": "Por atreverte y terminar tu primer simulacro completo. ¡Qué orgullo!"},
+    {"logro": "simulacro_70", "emoji": "🍽️", "titulo": "Vale por una cena romántica donde tú elijas", "descripcion": "¡Ese puntaje demuestra todo lo que sabes! Toca celebrar en grande."},
+    {"logro": "reforzadas_10", "emoji": "💆‍♀️", "titulo": "Vale por una sesión de mimos y consentimiento total", "descripcion": "Aprendiste de tus errores y los convertiste en puntos seguros."},
+    {"logro": "flashcards_100", "emoji": "🧋", "titulo": "Vale por un jugo especial o café helado", "descripcion": "Tu memoria está imparable después de 100 tarjetas repasadas."},
+    {"logro": "area_80", "emoji": "🎁", "titulo": "Vale por un regalito sorpresa elegido con mucho amor", "descripcion": "Dominar un área al 80 % merece un detalle especial solo para ti."},
+    {"logro": "dia_examen", "emoji": "🏆", "titulo": "Vale por un día completo de celebración libre de estrés (tú mandas)", "descripcion": "Lo diste todo y llegaste hasta aquí. Hoy todo el día es para celebrarte."}
+  ]
+}

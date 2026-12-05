@@ -1,0 +1,157 @@
+/*
+| Modo oscuro: superficies y componentes compartidos. Las clases de color sueltas
+| de las vistas las cubre dark.css (generado por scripts/dark-css.mjs).
+| El modo se activa con la clase `dark` en <html> (ver partials/head y app.js).
+*/
+:root {
+  --dark-page: #141312;
+  --dark-surface: #1e1c1a;
+  --dark-raised: #262320;
+  --dark-line: #2e2a26;
+}
+
+html.dark {
+  color-scheme: dark;
+  scrollbar-color: #3a3530 transparent;
+  /* Acentos más luminosos de noche para mantener el contraste. */
+  --color-turq-300: #eba287;
+  --color-turq-400: #e58a6b;
+  --color-emerald-300: #8fbba4;
+  --color-emerald-400: #73a88e;
+  --shadow-sm: 0 0 0 transparent;
+  --shadow-lg: 0 16px 36px -18px rgb(0 0 0 / 0.6);
+  --shadow-xl: 0 24px 48px -20px rgb(0 0 0 / 0.7);
+}
+
+@layer base {
+  html.dark body {
+    background-color: var(--dark-page);
+    color: #e7e2da;
+  }
+  html.dark h1, html.dark h2, html.dark h3 {
+    color: #f2efe9;
+  }
+  html.dark ::selection {
+    background: #5c3226;
+    color: #f2efe9;
+  }
+  html.dark ::-webkit-scrollbar-thumb { background-color: #3a3530; }
+  html.dark ::-webkit-scrollbar-thumb:hover { background-color: #4a443d; }
+  html.dark :focus-visible { outline-color: #e58a6b; }
+}
+
+@layer components {
+  html.dark .btn { --tw-ring-offset-color: var(--dark-page); }
+  html.dark .btn-primary {
+    background-color: #f2efe9;
+    color: #141312;
+  }
+  html.dark .btn-primary:hover { background-color: #ffffff; }
+  html.dark .btn-accent {
+    background-color: #e58a6b;
+    color: #1a1310;
+    box-shadow: none;
+  }
+  html.dark .btn-accent:hover { background-color: #eba287; }
+  html.dark .btn-secondary {
+    background-color: var(--dark-raised);
+    color: #f2efe9;
+    --tw-ring-color: var(--dark-line);
+  }
+  html.dark .btn-secondary:hover { background-color: #2f2b27; --tw-ring-color: #3a3530; }
+  html.dark .btn-ghost { color: #d9d2c7; }
+  html.dark .btn-ghost:hover { background-color: var(--dark-raised); }
+  html.dark .btn-danger {
+    background-color: var(--dark-surface);
+    color: var(--color-rose-300);
+    --tw-ring-color: color-mix(in oklab, var(--color-rose-800) 70%, transparent);
+  }
+  html.dark .btn-danger:hover { background-color: color-mix(in oklab, var(--color-rose-950) 70%, transparent); }
+
+  html.dark .card,
+  html.dark .table-wrap {
+    background-color: var(--dark-surface);
+    --tw-ring-color: var(--dark-line);
+    box-shadow: none;
+  }
+
+  html.dark .label { color: #d9d2c7; }
+  html.dark .input {
+    background-color: var(--dark-raised);
+    color: #f2efe9;
+    --tw-ring-color: var(--dark-line);
+  }
+  html.dark .input:hover { --tw-ring-color: #3a3530; }
+  html.dark .input:focus { --tw-ring-color: #e58a6b; }
+  html.dark .input::placeholder { color: #776f65; }
+  html.dark .help { color: #9e988e; }
+
+  html.dark .table > :not(:last-child) { border-color: var(--dark-line); }
+  html.dark .table th {
+    background-color: var(--dark-raised);
+    color: #9e988e;
+  }
+  html.dark .table td { color: #d9d2c7; }
+  html.dark .table tbody tr:hover { background-color: color-mix(in oklab, var(--dark-raised) 60%, transparent); }
+
+  html.dark .nav-link { color: #b5aea3; }
+  html.dark .nav-link:hover { background-color: var(--dark-raised); color: #f2efe9; }
+  html.dark .nav-link-active { color: #f2efe9; }
+  html.dark .side-link { color: #b5aea3; }
+  html.dark .side-link:hover { background-color: var(--dark-raised); color: #f2efe9; }
+  html.dark .side-link-active {
+    background-color: var(--dark-raised);
+    color: #f2efe9;
+    --tw-ring-color: var(--dark-line);
+    box-shadow: none;
+  }
+
+  html.dark .option {
+    background-color: var(--dark-surface);
+    border-color: var(--dark-line);
+  }
+  html.dark .option:hover {
+    border-color: color-mix(in oklab, #e58a6b 45%, transparent);
+    background-color: color-mix(in oklab, var(--color-turq-950) 45%, transparent);
+  }
+  html.dark .option:has(input:checked) {
+    border-color: #e58a6b;
+    background-color: color-mix(in oklab, var(--color-turq-950) 80%, transparent);
+    --tw-ring-color: color-mix(in oklab, #e58a6b 25%, transparent);
+  }
+  html.dark .option-letter {
+    background-color: var(--dark-raised);
+    color: #f2efe9;
+  }
+  html.dark .option:has(input:checked) .option-letter {
+    background-color: #e58a6b;
+    color: #1a1310;
+  }
+
+  html.dark .prose-explanation { color: #d9d2c7; }
+}
+
+/* Botón para cambiar de modo */
+.theme-toggle .icon-sun { display: none; }
+html.dark .theme-toggle .icon-sun { display: block; }
+html.dark .theme-toggle .icon-moon { display: none; }
+
+/* Gráficos SVG con colores fijos (validados para daltonismo en ambos modos). */
+.chart-good { background-color: #14805f; }
+.chart-bad { background-color: #e99d74; }
+.chart-neutral { background-color: #d6cec2; }
+html.dark .chart-good { background-color: #45a883; }
+html.dark .chart-bad { background-color: #b5583d; }
+html.dark .chart-neutral { background-color: #3a3530; }
+html.dark svg [fill='#14805f'] { fill: #45a883; }
+html.dark svg [fill='#e99d74'] { fill: #b5583d; }
+html.dark svg [fill='#d6cec2'] { fill: #3a3530; }
+html.dark svg [stroke='#c86d51'] { stroke: #e58a6b; }
+html.dark svg [fill='#c86d51'] { fill: #e58a6b; }
+html.dark svg [stroke='#e8e2d9'],
+html.dark svg [stroke='#d6cec2'] { stroke: var(--dark-line); }
+html.dark svg [fill='#6e6a63'],
+html.dark svg [fill='#aaa398'] { fill: #9e988e; }
+html.dark svg [fill='#1e1d1b'] { fill: #f2efe9; }
+html.dark svg [stroke='#1e1d1b'] { stroke: #f2efe9; }
+html.dark svg [stroke='#fff'] { stroke: var(--dark-surface); }

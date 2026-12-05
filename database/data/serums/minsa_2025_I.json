@@ -1,0 +1,1702 @@
+[
+ {
+  "n": 1,
+  "enunciado": "Para elaborar los planos de un futuro establecimiento de salud I-3, se reúne el equipo de salud. ¿Qué ambiente es necesario según normativa?",
+  "alternativas": {
+   "A": "Zona de almacenamiento de residuos contaminados",
+   "B": "Depósito y lavado de carros",
+   "C": "Área de internamiento",
+   "D": "Zona de selección de residuos sólidos"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "Para el manejo de residuos, la norma de infraestructura del primer nivel pide una zona de selección (acopio) de residuos sólidos. El área de internamiento corresponde recién a la categoría I-4.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 2,
+  "enunciado": "Un paciente fue referido para evaluación y tratamiento por una probable gastritis a un nivel de atención superior. Se resolvió su problema de salud de manera parcial, continuando su tratamiento en su establecimiento de origen. ¿En qué condición considera fue contrarreferido?",
+  "alternativas": {
+   "A": "Deserción",
+   "B": "Curado",
+   "C": "Mejorado",
+   "D": "Retiro voluntario"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Referencia y contrarreferencia",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Si el problema se resolvió solo en parte y el paciente sigue el tratamiento en su establecimiento de origen, se contrarrefiere en condición de «mejorado» (no «curado»).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 3,
+  "enunciado": "En una farmacia se va a instalar el control termostático de la unidad de refrigeración. ¿Qué se debe tener en cuenta con los sensores?",
+  "alternativas": {
+   "A": "Dependientes del sistema de monitoreo",
+   "B": "Con exactitud de aproximadamente 0.3°C",
+   "C": "Áreas con poca variabilidad en temperatura",
+   "D": "Deben estar calibrados"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Los sensores del control de temperatura de la cadena de frío deben estar calibrados para que sus lecturas sean confiables.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 4,
+  "enunciado": "La ley 29719 promueve la convivencia sin violencia en las Instituciones educativas, que establece los mecanismos para ……, prevenir, evitar, sancionar y erradicar la ……, el hostigamiento, la intimidación y cualquier acto considerado como acoso entre los alumnos.",
+  "alternativas": {
+   "A": "prevenir / crisis",
+   "B": "pronosticar / violación",
+   "C": "diagnosticar / violencia",
+   "D": "observar / crisis"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental escolar",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La Ley 29719 establece mecanismos para diagnosticar, prevenir, evitar, sancionar y erradicar la violencia, el hostigamiento, la intimidación y el acoso entre alumnos.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 5,
+  "enunciado": "Madre quechua hablante de 30 años, tiene niño de un año con diarrea y deshidratación; ella niega su atención en el establecimiento de salud, porque según su creencia el caso corresponde a “susto” y lo debe atender el curandero. ¿Cómo procedes ante este caso?",
+  "alternativas": {
+   "A": "Llegas a un acuerdo en la terapia del niño, respetando sus creencias",
+   "B": "Constatar con la policía y autoridad comunal",
+   "C": "Solicitar presidente de la comunidad que intervenga",
+   "D": "Discrepas con su decisión porque no es correcto"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El enfoque intercultural busca el diálogo: se llega a un acuerdo que asegure el tratamiento del niño respetando las creencias de la madre, sin imponer ni recurrir a la fuerza.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 6,
+  "enunciado": "La ética en la función pública no se queda en la teoría (reflexión), sino que debe llevarse a la práctica para tener un adecuado desempeño laboral. Como profesional de salud ante un caso de un diagnóstico que es confidencial, por el tipo de enfermedad. ¿Qué principios éticos debe cumplirse?",
+  "alternativas": {
+   "A": "Respeto y atención diferenciada",
+   "B": "Respeto, probidad y eficiencia",
+   "C": "Veracidad, lealtad, eficiencia",
+   "D": "Silencio, manejo de la información"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "El Código de Ética de la Función Pública (Ley 27815) enumera como principios el respeto, la probidad y la eficiencia, entre otros; «silencio» o «manejo de la información» no figuran como principios. Conviene confirmar con la clave oficial.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 7,
+  "enunciado": "La sala situacional de salud es una herramienta que ofrece evidencia sobre la eficacia de las intervenciones en salud y sobre la capacidad de los sistemas de salud para responder a las necesidades de salud de la población. ¿Quiénes la deben conocer y analizar prioritariamente?",
+  "alternativas": {
+   "A": "El responsable de epidemiologia y jefe de establecimiento",
+   "B": "Coordinadores de red y responsable de epidemiología",
+   "C": "Todo el personal de salud y autoridades locales",
+   "D": "Promotores de salud y responsable de promoción de la salud"
+  },
+  "area": "Salud pública",
+  "tema": "Vigilancia epidemiológica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "La sala situacional es una herramienta para la toma de decisiones compartida: debe ser conocida y analizada por todo el personal de salud y por las autoridades locales, no solo por epidemiología.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 8,
+  "enunciado": "¿A qué corresponde la siguiente definición?: “Es el conjunto de acciones que desarrolla un profesional de la salud mediante el uso de las TIC, para proporcionar a la persona usuaria de salud, consejería y asesoría con fines de promoción de la salud, prevención, recuperación o rehabilitación de las enfermedades”.",
+  "alternativas": {
+   "A": "Teleconsulta",
+   "B": "Teleorientación",
+   "C": "Teleinterconsulta",
+   "D": "Telemonitoreo"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Telesalud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La teleorientación es el conjunto de acciones que, mediante TIC, brindan consejería y asesoría con fines de promoción, prevención, recuperación o rehabilitación.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 9,
+  "enunciado": "Se desea reorganizar el servicio de admisión y para ello es necesario separar las historias clínicas. ¿Cuántos años se debe considerar para el archivo pasivo de historias clínicas que no han sido requeridas?",
+  "alternativas": {
+   "A": "Más de 5",
+   "B": "Más de 15",
+   "C": "Más de 10",
+   "D": "Más de 1"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Historia clínica y registros",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Según la norma técnica de gestión de la historia clínica, las historias que no han sido requeridas en más de 5 años pasan al archivo pasivo.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 10,
+  "enunciado": "Las acciones para mejorar la calidad de la atención orientados a mejorar la experiencia y la confianza de las personas, las familias y las comunidades en los servicios de salud, más allá de la optimización de los procesos, se enmarca dentro de las Funciones Esenciales de Salud Pública. ¿A qué función corresponde?",
+  "alternativas": {
+   "A": "Asegurar el acceso y el uso racional de medicamentos",
+   "B": "Financiamiento de la salud eficiente y equitativo",
+   "C": "Desarrollo de recursos humanos para la salud",
+   "D": "Acceso equitativo a servicios de salud integrales y de calidad"
+  },
+  "area": "Salud pública",
+  "tema": "Funciones esenciales de salud pública",
+  "dificultad": "avanzado",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Mejorar la calidad, la experiencia y la confianza de las personas en los servicios corresponde a la FESP «Acceso equitativo a servicios de salud integrales y de calidad».",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 11,
+  "enunciado": "Realizando visita domiciliaria, según el plan del cuidado integral de salud de las personas adultas mayores, se encuentra a un varón de 66 años de edad, vive solo; refiere tener “mal de ojo”, presenta “dolor de cabeza y dolor muscular”, llegará el curandero, realizará una limpia con cuy macho de color negro. Se le muestra interés e integración de los cuidados que requiere. ¿Éste enunciado se denomina?",
+  "alternativas": {
+   "A": "Cultura",
+   "B": "Interculturalidad en salud",
+   "C": "Salud pública",
+   "D": "Población indígena"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Mostrar interés por la cosmovisión del paciente («mal de ojo», limpia con cuy) e integrarla al cuidado es interculturalidad en salud.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 12,
+  "enunciado": "Niño de 2 años, acompañado de su madre, recibe atención transeúnte en el servicio de CRED, es derivado al servicio de psicología por tener: alteraciones en el desarrollo del lenguaje, le molestan los ruidos comunes, problemas para socializar con sus pares, aleteo, camina en puntas, entre otros. Al aplicar el M-CHAT-R, obtiene un puntaje de 10. ¿Cuál es su diagnóstico presuntivo y procedimiento a seguir?",
+  "alternativas": {
+   "A": "Trastorno de déficit de atención y tratamiento",
+   "B": "Anhedonia y referencia",
+   "C": "Retraso mental y seguimiento",
+   "D": "Trastorno del espectro autista y referencia"
+  },
+  "area": "Evaluación psicológica",
+  "tema": "Pruebas e instrumentos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Un M-CHAT-R de 8 a 20 puntos indica riesgo alto de trastorno del espectro autista; corresponde referir para evaluación diagnóstica.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 13,
+  "enunciado": "El C.S. Paz, ha sectorizado su jurisdicción para realizar intervenciones de promoción y prevención basados en el Modelo de Cuidado Integral de la Familia y Comunidad por Curso de Vida. En el marco de las Funciones Esenciales de la Salud Pública renovada, esta acción corresponde a la etapa de:",
+  "alternativas": {
+   "A": "Asignación de recursos",
+   "B": "Desarrollo de políticas",
+   "C": "Acceso",
+   "D": "Evaluación"
+  },
+  "area": "Salud pública",
+  "tema": "Funciones esenciales de salud pública",
+  "dificultad": "avanzado",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "La sectorización para llevar intervenciones de promoción y prevención a la población busca ampliar el acceso, una de las etapas del ciclo de las FESP renovadas (evaluación, desarrollo de políticas, asignación de recursos y acceso).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 14,
+  "enunciado": "Al hacer el diagnóstico situacional de la población o institución educativa, el nivel ...... es una determinante social de la salud que influye en la calidad de vida de las personas y el desarrollo económico y social del país.",
+  "alternativas": {
+   "A": "etiológico",
+   "B": "intercultural",
+   "C": "educativo",
+   "D": "epidemiológico"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El nivel educativo es un determinante social que influye en la calidad de vida y en el desarrollo económico y social.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 15,
+  "enunciado": "Usted va a realizar un estudio sobre la obesidad infantil en un colegio de la pequeña comunidad donde labora, pero el director le pide que los padres autoricen voluntariamente la participación de sus menores hijos. ¿Qué documento debe usar para este cometido?",
+  "alternativas": {
+   "A": "Consentimiento informado",
+   "B": "Asentimiento informado",
+   "C": "Carta de investigación",
+   "D": "Compromiso paterno"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La autorización voluntaria de los padres para que participen sus hijos menores se documenta con el consentimiento informado; el asentimiento es la aceptación del propio menor.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 16,
+  "enunciado": "Personal de serenazgo, lleva al centro de salud a un paciente adulto mayor con problemas de salud y sin familiares, presenta indigencia y sin documentos. ¿Qué derecho se le atribuye?",
+  "alternativas": {
+   "A": "Consentimiento informado",
+   "B": "Acceso a la información",
+   "C": "Acceso a servicios de salud",
+   "D": "Recuperación"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Derechos de los usuarios",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Toda persona tiene derecho a acceder a los servicios de salud, incluso en situación de indigencia y sin documentos.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 17,
+  "enunciado": "La identificación de factores de riesgo: edad, sexo, antecedentes familiares de diabetes, tabaquismo, dislipidemia, sedentarismo, entre otros; facilitará la …… y control de las enfermedades no transmisibles.",
+  "alternativas": {
+   "A": "verificación",
+   "B": "prevención",
+   "C": "disminución",
+   "D": "recuperación"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Identificar factores de riesgo de enfermedades no transmisibles permite su prevención y control.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 18,
+  "enunciado": "¿Cuáles son los principales ejes estratégicos que garantizan el éxito de la participación comunitaria en la planeación en salud?",
+  "alternativas": {
+   "A": "El abordaje territorial, espacios participativos y la familia como base",
+   "B": "La actitud política y el esfuerzo de la administración local",
+   "C": "La participación comunitaria y escuelas saludables",
+   "D": "Los cambios en la realidad económico-social y ordenanzas municipales"
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "La participación comunitaria en la planificación en salud se apoya en el abordaje territorial, los espacios participativos y la familia como unidad básica.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 19,
+  "enunciado": "Al Centro de Salud de Chuquibamba de la provincia de Condesuyos, acude una gestante añosa, en periodo expulsivo, con antecedentes de preeclampsia; el parto se complica y fallecen madre y niño. Ante este evento. ¿Qué Auditoría de la Calidad de la Atención en Salud corresponde seguir?",
+  "alternativas": {
+   "A": "Externa",
+   "B": "Dirimente",
+   "C": "De caso",
+   "D": "Regular"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Ante un evento centinela como una muerte materna y neonatal corresponde una auditoría de caso.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 20,
+  "enunciado": "El centro de salud ha enviado a un equipo multidisciplinario a evaluar las condiciones psicosociales y de salubridad de la comunidad como proceso de asistencia sanitaria. Esta atención es considerada prioridad en ...",
+  "alternativas": {
+   "A": "el cuidado integral.",
+   "B": "la atención primaria de salud.",
+   "C": "la reinserción de la familia.",
+   "D": "la responsabilidad social."
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Evaluar las condiciones psicosociales y de salubridad de la comunidad como parte de la asistencia sanitaria es propio de la atención primaria de salud.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 21,
+  "enunciado": "Después de brindar una atención por violencia sexual a una paciente de 13 años, se debe presentar un informe social, requerido por las autoridades del Poder Judicial. Si hay información que faltan a la verdad, está cometiendo actos en contra de:",
+  "alternativas": {
+   "A": "Beneficencia",
+   "B": "Responsabilidad",
+   "C": "Ética",
+   "D": "Justicia"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Ética en la función pública",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "Consignar información que falta a la verdad en un informe para el Poder Judicial atenta contra la ética profesional (veracidad). Pregunta ambigua: verificar con la clave oficial.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 22,
+  "enunciado": "Un paciente desea realizar un reclamo por un posible maltrato de un trabajador del establecimiento de salud contra él, al no respetarse el orden de llegada para la atención. ¿Qué procedimiento corresponde?",
+  "alternativas": {
+   "A": "Consulta",
+   "B": "Sugerencia",
+   "C": "Queja",
+   "D": "Consejería"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La expresión de insatisfacción del usuario por un maltrato o por no respetarse el orden de atención se canaliza como queja o reclamo.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 23,
+  "enunciado": "Gestante de 26 semanas, se está realizando la estimulación prenatal, técnicas de relajación y atención con su pareja para asegurar en el feto un ambiente uterino de desarrollo favorable. Estas actividades con la gestante aseguran un embarazo saludable que permita controlar y manejar las exposiciones que sufra el feto para que éste alcance un adecuado desarrollo psicomotor, ...... y social en el curso de vida.",
+  "alternativas": {
+   "A": "conductual",
+   "B": "emocional",
+   "C": "intelectual",
+   "D": "cognitivo"
+  },
+  "area": "Psicología del desarrollo",
+  "tema": "Desarrollo socioafectivo",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "La estimulación prenatal busca un desarrollo psicomotor, emocional y social adecuado del niño a lo largo del curso de vida.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 24,
+  "enunciado": "Mujer de 39 años, durante la entrevista en el proceso de sectorización; informa tener pareja estable actualmente. Antecedente de haber tenido 5 parejas; desde el inicio de la actividad sexual no ha recibido atención profesional, tampoco se hizo Papanicolaou. Ante ello se le invita a una campaña de despistaje de VPH, a través de pruebas moleculares. ¿Qué tipo de campaña es?",
+  "alternativas": {
+   "A": "Pronóstico",
+   "B": "Tratamiento",
+   "C": "Prevención",
+   "D": "Promoción"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El despistaje de VPH con pruebas moleculares es una campaña de prevención (detección temprana del cáncer de cuello uterino).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 25,
+  "enunciado": "El POI Multianual del Ministerio de Salud es ……, en el cual se establece la programación de metas físicas y de costeo que se espera alcanzar en los próximos tres años.",
+  "alternativas": {
+   "A": "herramienta de gestión",
+   "B": "instrumento de articulación",
+   "C": "instrumento de gestión",
+   "D": "herramienta de articulación"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El POI Multianual es un instrumento de gestión que programa metas físicas y costos para los próximos tres años.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 26,
+  "enunciado": "¿Qué se define como la forma característica de pensar y hacer las cosas en una entidad, en base a principios, valores, creencias, conductas y normas?",
+  "alternativas": {
+   "A": "Principios institucionales",
+   "B": "Valores institucionales",
+   "C": "Clima organizacional",
+   "D": "Cultura organizacional"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La cultura organizacional es la forma característica de pensar y hacer las cosas en una entidad, basada en principios, valores, creencias y normas compartidas.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 27,
+  "enunciado": "Dentro de las intervenciones de promoción de la salud. El programa “familia saludable” considera a la familia como la unidad de ...... de mayor eficacia.",
+  "alternativas": {
+   "A": "riesgo",
+   "B": "soporte",
+   "C": "intervención",
+   "D": "análisis"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El programa Familia Saludable considera a la familia como la unidad básica de intervención.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 28,
+  "enunciado": "La ética cultiva y promueve el ejercicio de la moral y los valores para que los actos estén encuadrados en el bien y en el derecho en beneficio de la sociedad. Como profesional de la salud. ¿Qué principios debe cumplir en la atención a la población objetivo?",
+  "alternativas": {
+   "A": "Solidaridad, orden, deber y derecho",
+   "B": "Orden, fraternidad, moral y derecho",
+   "C": "Fraternidad, moral, deber y orden",
+   "D": "Orden, moral, deber y derecho"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "avanzado",
+  "clave_propuesta": "D",
+  "certeza": "baja",
+  "explicacion": "Clave incierta: las alternativas combinan conceptos que no corresponden a un listado normativo claro. Contrastar con la clave oficial del MINSA.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 29,
+  "enunciado": "En el análisis FODA, los aspectos positivos de los recursos y actividades internas con que cuenta la institución, se les define como:",
+  "alternativas": {
+   "A": "Fortalezas",
+   "B": "Oportunidades",
+   "C": "Amenazas",
+   "D": "Estrategias"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "En el FODA, los aspectos positivos internos (recursos y actividades propias) son las fortalezas.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 30,
+  "enunciado": "Milena, una obstetra serumista coloca una ampolla intramuscular de metamizol a una gestante que viene con fiebre, minutos después siente mareos, nauseas y se observa en la zona de aplicación un rash; por tanto ella debe consignar en la historia clínica de manera obligatoria las sospechas de reacciones adversas, reportarlas en el formato correspondiente y remitirlo al comité de ...... y tecnovigilancia de la IPRESS en los plazos correspondientes.",
+  "alternativas": {
+   "A": "auditoría externa",
+   "B": "auditoría interna",
+   "C": "farmacovigilancia",
+   "D": "control interno"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Las sospechas de reacciones adversas a medicamentos se notifican al comité de farmacovigilancia y tecnovigilancia de la IPRESS.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 31,
+  "enunciado": "Dentro del petitorio nacional único de medicamentos esenciales para el sector salud existen consideraciones especiales de su uso, por lo cual requieren de un manejo especializado. ¿Qué tipo de medicamentos están en este rubro?",
+  "alternativas": {
+   "A": "Controlado para infecciones intrahospitalarias",
+   "B": "Para métodos de planificación familiar",
+   "C": "Exclusivo para dolor oncológico",
+   "D": "Específico para hepatitis A"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "avanzado",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "En el Petitorio Nacional Único, los medicamentos de manejo especializado incluyen los opioides de uso exclusivo para el dolor oncológico (por ejemplo, la morfina), que están sujetos a control especial.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 32,
+  "enunciado": "El personal de un establecimiento de salud desea saber lo que debe desarrollar prioritariamente. ¿Qué componente debe conocer para orientar sus objetivos estratégicos?",
+  "alternativas": {
+   "A": "Valores",
+   "B": "Misión",
+   "C": "FODA",
+   "D": "Visión"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "La misión define lo que la institución hace y debe desarrollar prioritariamente; orienta sus objetivos estratégicos.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 33,
+  "enunciado": "Un serumista está trabajando en un establecimiento de salud con población asignada, que cuenta con médico cirujano, profesionales de enfermería, obstetricia y personal técnico de enfermería. Según su cartera de servicios. ¿Cuál es el nivel de atención en el que se encuentra?",
+  "alternativas": {
+   "A": "I-3",
+   "B": "I-4",
+   "C": "I-1",
+   "D": "I-2"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Un establecimiento con médico cirujano, enfermería, obstetricia y técnico de enfermería corresponde a la categoría I-2.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 34,
+  "enunciado": "Todo establecimiento de salud que atiende a gestantes o madres con VIH, sífilis, hepatitis B u otras ITS, debe promover el respeto con enfoque de interculturalidad y género, a través de programas de promoción y prevención; de esta manera se estará eliminando el …… y la …… asociada a estas infecciones.",
+  "alternativas": {
+   "A": "maltrato / inclusión",
+   "B": "estigma / discriminación",
+   "C": "abuso / exclusión",
+   "D": "despotismo / separación"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La promoción con enfoque de interculturalidad y género busca eliminar el estigma y la discriminación asociados a VIH, sífilis, hepatitis B e ITS.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 35,
+  "enunciado": "En visita domiciliaria, se verifica a un adolescente de 12 años, en cuya historia clínica se observan atenciones desde recién nacido, controles CRED, inmunizaciones, atenciones por odontología y psicología y ahora empezará su primer control de adolescente. Dentro del Modelo de Cuidado Integral de Salud. ¿A qué enfoque pertenece dicho caso?",
+  "alternativas": {
+   "A": "Derechos",
+   "B": "Interculturalidad",
+   "C": "Género",
+   "D": "Curso de vida"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Una historia de atenciones continuas desde el nacimiento hasta la adolescencia ilustra el enfoque de curso de vida.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 36,
+  "enunciado": "Llega al centro materno una gestante proveniente del sur de nuestro país, quién solicita tener un parto vertical. Como profesional de la salud. ¿Cómo procedería para atender y responder al requerimiento de la paciente?",
+  "alternativas": {
+   "A": "Respetar su pedido",
+   "B": "Enviarla a otro establecimiento",
+   "C": "Denegarle la atención",
+   "D": "Persuadir su deseo"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El parto vertical es una práctica con pertinencia intercultural reconocida por el MINSA: se respeta el pedido de la gestante.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 37,
+  "enunciado": "Varón de 30 años, es diagnosticado con VIH en el establecimiento de salud I-3; al recibir su tratamiento antiretroviral, el personal de salud lo identifica triste y preocupado. ¿Qué factor de riesgo que afecta la adherencia al tratamiento se debe identificar?",
+  "alternativas": {
+   "A": "Malnutrición",
+   "B": "Consumo de alcohol y otras sustancias",
+   "C": "Vacunas incompletas",
+   "D": "Múltiples parejas sexuales"
+  },
+  "area": "Salud mental",
+  "tema": "Trastornos mentales prevalentes",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El consumo de alcohol y otras sustancias es un factor de riesgo que afecta la adherencia al tratamiento antirretroviral, sobre todo si hay malestar emocional.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 38,
+  "enunciado": "¿Cuál es la medida de tendencia central que se interpreta como el promedio de los datos, y se construye con la suma de todos los datos observados entre el total de observaciones?",
+  "alternativas": {
+   "A": "Mediana",
+   "B": "Moda",
+   "C": "Media",
+   "D": "Rango"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Estadística descriptiva",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La media es el promedio: la suma de todos los valores dividida entre el número de observaciones.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 39,
+  "enunciado": "Según la historia natural de la enfermedad, identificar una persona con diabetes en la fase subclínica corresponde al periodo ...... y el nivel de prevención es...",
+  "alternativas": {
+   "A": "pre patogénico / secundario.",
+   "B": "patogénico / secundario.",
+   "C": "patogénico / primario.",
+   "D": "patogénico / terciario."
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "La fase subclínica ya pertenece al periodo patogénico; detectarla corresponde a la prevención secundaria.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 40,
+  "enunciado": "Los medicamentos que han perdido su eficacia y que han llevado a diezmar la efectividad en la lucha contra la tuberculosis, las enfermedades diarreicas y la neumonía debido a la resistencia antimicrobiana, se debe a:",
+  "alternativas": {
+   "A": "Uso irracional de medicamentos",
+   "B": "Uso de medicamentos genéricos",
+   "C": "Petitorio de los mismos medicamentos",
+   "D": "Uso adecuado de medicamentos de marca"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La resistencia antimicrobiana se debe principalmente al uso irracional de medicamentos.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 41,
+  "enunciado": "En la metodología del análisis FODA, el comportamiento de la población, costumbre y hábitos negativos que son difíciles de cambiar, se identifican como:",
+  "alternativas": {
+   "A": "Debilidades",
+   "B": "Negatividad",
+   "C": "Amenazas",
+   "D": "Oportunidades"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "Las costumbres y hábitos negativos de la población son factores externos a la institución que dificultan sus objetivos: amenazas.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 42,
+  "enunciado": "Luego de la recolección y procesamiento de datos de su estudio para investigar si hay asociación entre el alcoholismo y la violencia familiar en adultos varones de su comunidad. ¿Qué análisis estadístico llevará a cabo?",
+  "alternativas": {
+   "A": "Inductivo",
+   "B": "Probabilístico",
+   "C": "Inferencial",
+   "D": "Descriptivo"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Estadística inferencial",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Para probar si existe asociación entre dos variables se usa la estadística inferencial (pruebas de hipótesis).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 43,
+  "enunciado": "Varón de 23 años, con sífilis confirmada, se empieza a trabajar en: evitar la promiscuidad sexual, educación sexual con métodos de anticoncepción, fortalecimiento de redes de apoyo, mejoramiento de clima familiar. Estos son factores de…",
+  "alternativas": {
+   "A": "riesgo.",
+   "B": "salud.",
+   "C": "protección.",
+   "D": "apego."
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Educación sexual, redes de apoyo y mejor clima familiar son factores de protección.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 44,
+  "enunciado": "Se labora en un establecimiento de salud donde no hay una visión definida sobre el trabajo que se realiza; y existen muchos problemas interpersonales. Si se desea cambiar esta situación. ¿Qué se debe mejorar?",
+  "alternativas": {
+   "A": "Proyecto de mejora",
+   "B": "Recursos humanos",
+   "C": "Clima organizacional",
+   "D": "Plan de acción"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Gestión de recursos humanos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La falta de una visión compartida y los problemas interpersonales reflejan un clima organizacional que debe mejorarse.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 45,
+  "enunciado": "Para medir el riesgo de una enfermedad en la comunidad, se utilizan medidas de morbilidad como la incidencia que mide la ……. y la prevalencia que mide la …… de la enfermedad.",
+  "alternativas": {
+   "A": "casos antiguos / casos nuevos",
+   "B": "virulencia / frecuencia",
+   "C": "velocidad / magnitud",
+   "D": "proporción / frecuencia"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La incidencia mide la velocidad de aparición de casos nuevos y la prevalencia mide la magnitud (casos existentes).",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 46,
+  "enunciado": "Los sistemas de vigilancia en salud (SVES) son la guía para la acción que el personal de salud utiliza para tomar decisiones prácticas frente a los problemas de salud. El tipo tradicional se caracteriza por que se...",
+  "alternativas": {
+   "A": "basan en los sistemas de declaración de enfermedades transmisibles y morbilidad.",
+   "B": "usan datos específicos de información adicional.",
+   "C": "incluye los procedimientos del proceso de la práctica «centinela».",
+   "D": "usa mediciones sistemáticas."
+  },
+  "area": "Salud pública",
+  "tema": "Vigilancia epidemiológica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La vigilancia tradicional (pasiva) se basa en los sistemas de notificación de enfermedades transmisibles y morbilidad.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 47,
+  "enunciado": "El análisis de la situación actual es una fase del planeamiento estratégico. ¿En qué fase del ciclo se encuentra?",
+  "alternativas": {
+   "A": "3",
+   "B": "2",
+   "C": "4",
+   "D": "1"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "En el ciclo de planeamiento estratégico (CEPLAN), la fase 1 es el conocimiento integral de la realidad, que incluye el análisis de la situación actual.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 48,
+  "enunciado": "En el servicio de psicología, al trabajar la técnica del ABC de Ellis con una mujer de 40 años, quien refiere golpear a su esposo cada vez que él usa su celular, pensando que “él puede estar viendo a otras mujeres” o “él puede estar hablando con otras mujeres”, puesto que anteriormente le había descubierto que estaba \"en coqueteos\" con otra mujer. ¿En qué parte del esquema de la técnica se encuentran dichos pensamientos?",
+  "alternativas": {
+   "A": "D",
+   "B": "C",
+   "C": "A",
+   "D": "B"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "En el ABC de Ellis, la B son las creencias o pensamientos sobre el hecho («él puede estar viendo a otras mujeres»); la alternativa D dice «B».",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 49,
+  "enunciado": "En el centro de salud, el serumista, atiende a varón de 20 años y le brinda consejería sobre salud bucal con la técnica del cepillado e hilo dental. ¿Qué desea implementar en la persona?",
+  "alternativas": {
+   "A": "Motivación",
+   "B": "Cambio de dieta",
+   "C": "Autocuidado",
+   "D": "Destreza"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Enseñar el cepillado y el hilo dental busca implementar el autocuidado.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 50,
+  "enunciado": "En un establecimiento de salud que tiene bajos indicadores de desempeño, se desea realizar un concepto compartido para un futuro mejor, pues cada quien tiene una idea diferente de lo que se quiere lograr. ¿Qué componente estratégico se debe plantear entre todos?",
+  "alternativas": {
+   "A": "Visión",
+   "B": "Misión",
+   "C": "Valores",
+   "D": "FODA"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "La visión es el concepto compartido del futuro que se quiere lograr.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 51,
+  "enunciado": "Mujer de 22 años víctima de violencia física, es derivada por la fiscalía para su atención integral en el establecimiento de salud. El área de psicología luego de la evaluación, inicia su plan de atención integral que constará de 10 sesiones. ¿Qué tipo de determinante social de la salud se está abordando?",
+  "alternativas": {
+   "A": "Comercial",
+   "B": "Económico",
+   "C": "Estructural",
+   "D": "Intermedio"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La clave oficial la considera un determinante estructural: la violencia contra la mujer nace de relaciones de poder y de la desigualdad de género, que son condiciones estructurales de la sociedad.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 52,
+  "enunciado": "En pro de la salud y el desarrollo social entre los diferentes actores, en los distintos niveles de gobierno y de la sociedad, lo primero que se debe fortalecer son las...",
+  "alternativas": {
+   "A": "capacidades de gestión.",
+   "B": "alianzas estratégicas.",
+   "C": "coordinaciones intersectoriales.",
+   "D": "decisiones multisectoriales."
+  },
+  "area": "Psicología comunitaria",
+  "tema": "Participación y empoderamiento",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "Para la salud y el desarrollo entre actores y niveles de gobierno, lo primero es fortalecer las alianzas estratégicas; sobre ellas se construye después la coordinación intersectorial.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 53,
+  "enunciado": "Sustancia química que al introducirse al organismo por vía oral, inhalación o entrar en contacto con la piel, produce vómitos, diarrea, dolor de cabeza, náuseas, dolor ocular y en casos crónicos trastorno del sistema nervioso central, hinchazón de las encías, pérdida de fijación de los dientes. ¿Cuál es el agente causal?",
+  "alternativas": {
+   "A": "Mercurio",
+   "B": "Zinc",
+   "C": "Benceno",
+   "D": "Litio"
+  },
+  "area": "Salud pública",
+  "tema": "Salud ambiental y ocupacional",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Inflamación de encías, pérdida de dientes y daño del sistema nervioso central por exposición oral, inhalatoria o cutánea son típicos de la intoxicación por mercurio.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 54,
+  "enunciado": "Usted desea motivar a su personal de salud para realizar una investigación científica sobe la anemia infantil en su comunidad, para ello les dice que el principal propósito de la investigación científica es...",
+  "alternativas": {
+   "A": "mejorar la gestión de la salud.",
+   "B": "generar conocimiento científico útil.",
+   "C": "captar inversiones en salud.",
+   "D": "consolidar el trabajo en equipo."
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El propósito principal de la investigación científica es generar conocimiento científico útil.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 55,
+  "enunciado": "En un estudio sobre la depresión en adolescentes en su comunidad, aplica un instrumento de detección de depresión en estudiantes de 5° año de secundaria de un colegio cercano al establecimiento. ¿Qué tipo de muestreo está realizando?",
+  "alternativas": {
+   "A": "No probabilístico",
+   "B": "Estadístico",
+   "C": "Censal",
+   "D": "Probabilístico"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "Elegir a los estudiantes de un colegio cercano, sin sorteo, es un muestreo no probabilístico (por conveniencia).",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 56,
+  "enunciado": "La salud pública está afectada por sobrepoblación mundial, grandes conflictos políticos-sociales y la pobreza creciente; como consecuencia inicial de estos fenómenos. ¿Qué ocurre principalmente?",
+  "alternativas": {
+   "A": "El aumento en la incidencia de enfermedades",
+   "B": "El surgimiento de nuevas enfermedades",
+   "C": "La aparición de enfermedades epidémicas",
+   "D": "Las crisis psicosociales"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "A",
+  "certeza": "baja",
+  "explicacion": "Pregunta ambigua; se propone el aumento en la incidencia de enfermedades como consecuencia inicial. Contrastar con la clave oficial.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 57,
+  "enunciado": "Usted se entera que en un EESS administraron una medicación que produjo un daño discapacitante en un paciente. ¿Qué medida inmediata hubiera tomado para manejar esta situación?",
+  "alternativas": {
+   "A": "Informar a los familiares",
+   "B": "Mejorar el proceso de atención sanitaria en EESS",
+   "C": "Notificarlo al nivel inmediato superior",
+   "D": "Medidas de mejora en el EESS"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Calidad y mejora continua",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Ante un evento adverso con daño, la medida inmediata es notificarlo al nivel inmediato superior.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 58,
+  "enunciado": "En una institución educativa primaria de 100 alumnos, se presenta un brote de varicela con 50 casos. ¿Cuál es el indicador y el valor que corresponde para caracterizar el riesgo?",
+  "alternativas": {
+   "A": "Tasa de incidencia, 50%",
+   "B": "Razón de prevalencia, 50%",
+   "C": "Tasa de ataque, 50%",
+   "D": "Tasa de prevalencia, 500 x 1000 hab"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La clave oficial pide la tasa de incidencia: 50 casos nuevos entre 100 alumnos en riesgo = 50 %. La «tasa de ataque» es una incidencia acumulada que se usa en brotes, así que expresa lo mismo, pero en este examen se aceptó «tasa de incidencia».",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 59,
+  "enunciado": "En relación al almacenamiento de medicamentos: “Las condiciones de almacenamiento deben ser las recomendadas por el …… y autorizadas en el rotulado del producto, pudiendo ser de congelación, temperatura de refrigeración, temperatura ambiente y temperatura ambiente controlada, lo cual debe estar indicado en su procedimiento …… de almacenamiento.”",
+  "alternativas": {
+   "A": "director / organizativo",
+   "B": "fabricante / operativo",
+   "C": "jefe / establecido",
+   "D": "farmacéutico / rutinario"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Las condiciones de almacenamiento son las recomendadas por el fabricante y deben figurar en el procedimiento operativo de almacenamiento.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 60,
+  "enunciado": "En el centro de salud de Lamas, reportan que un varón de 30 años, presenta fiebre, malestar general, sangrado y shock. Se informa que han aparecido muchos más casos en estos días y se sospecha de un brote de fiebre amarilla. Siendo Ro: el número promedio de casos nuevos que genera un caso dado a lo largo de un período infeccioso. ¿Cuál es el Ro que se espera tener en brote de fiebre amarilla?",
+  "alternativas": {
+   "A": "Ro < 1",
+   "B": "Ro = 0",
+   "C": "Ro > 0.5",
+   "D": "Ro > 1"
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Hay brote cuando cada caso genera en promedio más de un caso nuevo: Ro > 1.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 61,
+  "enunciado": "Paciente varón de 18 años con diagnóstico de depresión leve [F32.0], acude a psicología para tratamiento inicial, según la guía de práctica clínica para tratamiento en depresión leve. ¿Qué procedimiento se realiza?",
+  "alternativas": {
+   "A": "Realizar dos sesiones",
+   "B": "Consejería y psicoeducación",
+   "C": "Desensibilización sistemática",
+   "D": "Derivación a psiquiatría"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "En la depresión leve, la guía de práctica clínica recomienda iniciar con consejería y psicoeducación; la derivación a psiquiatría es para casos moderados o graves.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 62,
+  "enunciado": "En la atención psicológica se recibe a un niño de 9 años con trastorno por déficit de atención con hiperactividad (TDAH). Para hacer un tratamiento y control efectivo, es necesario clasificar su condición dentro de los trastornos del...",
+  "alternativas": {
+   "A": "crecimiento.",
+   "B": "neurodesarrollo.",
+   "C": "aprendizaje.",
+   "D": "comportamiento."
+  },
+  "area": "Psicología clínica",
+  "tema": "Psicopatología",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El TDAH se clasifica dentro de los trastornos del neurodesarrollo (DSM-5).",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 63,
+  "enunciado": "En el informe final de su investigación sobre ansiedad en estudiantes de secundaria, requiere compartir la descripción del instrumento de screening de ansiedad utilizado, su validez y confiabilidad. ¿En qué sección de su informe debe incluirla?",
+  "alternativas": {
+   "A": "Resultados",
+   "B": "Introducción",
+   "C": "Metodología",
+   "D": "Marco teórico"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La descripción del instrumento, su validez y su confiabilidad van en la sección de metodología.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 64,
+  "enunciado": "La ética sugiere aquello que es deseable y condena lo que no debe hacerse, mientras que la deontología cuenta con las herramientas administrativas para garantizar que la profesión se ejerza de manera ética. ¿Con qué debe contar un profesional de la salud para su ejercicio profesional?",
+  "alternativas": {
+   "A": "Diplomados",
+   "B": "Título profesional, colegiatura",
+   "C": "Currículo vitae documentado",
+   "D": "Estudios de posgrado"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Para ejercer, el profesional de salud necesita título profesional y colegiatura.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 65,
+  "enunciado": "En su comunidad observa con mucha frecuencia casos de alcoholismo en varones y también violencia física de ellos contra sus esposas, para investigar en el menor tiempo posible, si hay asociación entre el alcoholismo y la violencia familiar. ¿Qué diseño de estudio elegirá?",
+  "alternativas": {
+   "A": "Descriptivo",
+   "B": "Cohortes",
+   "C": "Analítico",
+   "D": "Cuasi experimental"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Para estudiar asociación en poco tiempo se elige un diseño analítico (por ejemplo, transversal analítico); un estudio de cohortes tarda mucho más.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 66,
+  "enunciado": "Se define como transición epidemiológica al proceso de paso del predominio de enfermedades …… a la preponderancia de las enfermedades...",
+  "alternativas": {
+   "A": "degenerativas / infecciosas.",
+   "B": "infecciosas / prevalentes.",
+   "C": "crónicas / infecciosas.",
+   "D": "infecciosas / crónicas."
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La transición epidemiológica es el paso del predominio de las enfermedades infecciosas al de las enfermedades crónicas.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 67,
+  "enunciado": "En el proceso de redacción del informe final de su estudio transversal analítico sobre la relación entre la ingesta de bebidas gaseosas y sobrepeso; usted desea que todas las secciones tengan coherencia entre sí. ¿Qué herramienta debe usar para verificarla?",
+  "alternativas": {
+   "A": "Revisión de Turnitin",
+   "B": "Matriz de operacionalización",
+   "C": "Lista de verificación",
+   "D": "Matriz de consistencia"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La matriz de consistencia verifica la coherencia entre problema, objetivos, hipótesis, variables y metodología.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 68,
+  "enunciado": "Un servidor público, brinda información de un diagnóstico médico, a personas de la comunidad. ¿Qué principio ético está vulnerando?",
+  "alternativas": {
+   "A": "Confidencialidad",
+   "B": "Individualidad",
+   "C": "Respeto",
+   "D": "Seguridad"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Difundir un diagnóstico vulnera la confidencialidad.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 69,
+  "enunciado": "La pertinencia cultural en los servicios de salud implica que durante todo el proceso de la atención se tome en cuenta las características de la población a la que se atiende, en función a su cultura y contexto social. Evaluando cuatro dimensiones: gestión para la calidad de la atención, revaloración del sistema de salud tradicional, recursos humanos que promueven la salud intercultural y la …",
+  "alternativas": {
+   "A": "interculturalidad en salud.",
+   "B": "inclusión social.",
+   "C": "atención intercultural.",
+   "D": "participación ciudadana."
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Enfoque intercultural en salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "D",
+  "certeza": "baja",
+  "explicacion": "Las dimensiones de la pertinencia cultural incluyen la gestión de la calidad, la revaloración del sistema tradicional, los recursos humanos que promueven la salud intercultural y la participación ciudadana.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 70,
+  "enunciado": "Mujer de 70 años, procedente de Loreto, hace 2 días presentó fiebre de 39°C, dolor de articulaciones y cefalea, el día de hoy acude al establecimiento con vómitos persistentes y sangrado de mucosas. Funciones vitales: T°: 36°C, PA: 100/70 mmHg, FR: 28X'. ¿Qué tipo de dengue es?",
+  "alternativas": {
+   "A": "Confirmado sin signos de alarma",
+   "B": "Probable con signos de alarma",
+   "C": "Hemorrágico con signos de alarma",
+   "D": "Grave"
+  },
+  "area": "Salud pública",
+  "tema": "Enfermedades transmisibles",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Vómitos persistentes y sangrado de mucosas son signos de alarma: dengue (probable) con signos de alarma.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 71,
+  "enunciado": "Son comportamientos que pueden o no ser saludables e influir de manera positiva o negativa en la salud del individuo, caracterizan el modo de vida de un individuo y suelen ser permanentes. Esta definición corresponde a:",
+  "alternativas": {
+   "A": "Estilo de vida",
+   "B": "Autocuidado",
+   "C": "Práctica",
+   "D": "Hábito saludable"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Los comportamientos relativamente permanentes que caracterizan el modo de vivir de una persona son su estilo de vida.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 72,
+  "enunciado": "Varón de 35 años, durante el censo anual del establecimiento de salud, en la entrevista, empieza a toser, llegando a escupir flema; refiere que esa tos la tiene hace más de dos semanas. Negó haber ido al médico para tratar el caso. ¿A qué corresponde este caso?",
+  "alternativas": {
+   "A": "Asma bronquial",
+   "B": "Caso postcovid",
+   "C": "Fibrosis pulmonar",
+   "D": "Sintomático respiratorio"
+  },
+  "area": "Salud pública",
+  "tema": "Enfermedades transmisibles",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Toda persona con tos y flema por más de 15 días es un sintomático respiratorio y debe ser evaluada para tuberculosis.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 73,
+  "enunciado": "Una familia en la cual, la enfermedad crónica de la abuela ha generado falta de atención de la madre a sus hijos por dedicarse a su propia madre, niños con problemas de conducta e inestabilidad en la relación con la pareja. Las acciones que están orientadas a la intervención a nivel personal, de pareja y familia para generar cambios de comportamiento y así adaptarse a las diferentes situaciones, promoviendo hábitos y conductas saludables. ¿A qué corresponden?",
+  "alternativas": {
+   "A": "Al curso de vida",
+   "B": "Al cuidado integral de la salud",
+   "C": "A la atención de la salud",
+   "D": "A la cartera de servicios"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Las intervenciones personales, de pareja y familiares para promover hábitos saludables forman parte del cuidado integral de la salud.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 74,
+  "enunciado": "La transmisión del dengue a un huésped susceptible se da a través de la picadura de un zancudo hembra infectado (Aedes aegypti), estos zancudos pican preferentemente ...... y transmiten la enfermedad a varias personas durante toda su vida.",
+  "alternativas": {
+   "A": "solo en época de lluvias",
+   "B": "al atardecer y durante la noche",
+   "C": "al amanecer y al atardecer",
+   "D": "a medio día y sin lluvia"
+  },
+  "area": "Salud pública",
+  "tema": "Enfermedades transmisibles",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "El Aedes aegypti pica preferentemente al amanecer y al atardecer.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 75,
+  "enunciado": "Cuenta con las herramientas administrativas para garantizar que la profesión se ejerza de manera ética. Este enunciado pertenece a la:",
+  "alternativas": {
+   "A": "Responsabilidad",
+   "B": "Moral",
+   "C": "Comisión de ética",
+   "D": "Deontología"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Código de ética profesional",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La deontología cuenta con las herramientas administrativas para garantizar el ejercicio ético de la profesión.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 76,
+  "enunciado": "Son funciones del psicólogo en las instituciones educativas: integrar el comité de gestión de bienestar, realizar acciones de prevención y promoción para fortalecer la convivencia escolar y la salud mental de los estudiantes; además de:",
+  "alternativas": {
+   "A": "Brindar tratamiento a los trastornos mental identificados",
+   "B": "Evaluar la psicopatología del personal administrativo",
+   "C": "Fortalecer las acciones dirigidas a las familias, en el marco del plan de TOECE",
+   "D": "Dirigir las reuniones del personal educativo"
+  },
+  "area": "Salud mental",
+  "tema": "Salud mental escolar",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Entre las funciones del psicólogo en instituciones educativas está fortalecer las acciones dirigidas a las familias en el marco de la tutoría y orientación educativa (TOECE); no le corresponde dar tratamiento en la escuela.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 77,
+  "enunciado": "Se atiende en un mes a 10 niños menores de 5 años, con desnutrición crónica, altas horas de exposición a los medios tecnológicos, nula actividad física y conducta disruptiva. Se realiza un programa de intervención multidisciplinario en el que se considera el control de niño sano, alimentación saludable, actividad física y desarrollo psicoemocional en este grupo. ¿Con qué criterio de prioridad se interviene a este grupo?",
+  "alternativas": {
+   "A": "Prevención de adicciones",
+   "B": "Riesgo cardiovascular futuro",
+   "C": "Políticas a nivel mundial y nacional",
+   "D": "Lucha contra la pobreza"
+  },
+  "area": "Salud pública",
+  "tema": "Determinantes sociales de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "La desnutrición crónica infantil es una prioridad de las políticas mundiales y nacionales, por eso se interviene a este grupo.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 78,
+  "enunciado": "Gestante de 26 semanas, durante el seguimiento de su estado emocional se encuentra estable con su pareja, asiste a control, psicoprofilaxis y estimulación prenatal; informa que tiene un lactario en su centro laboral, el mismo que es parte del cuidado...",
+  "alternativas": {
+   "A": "particular.",
+   "B": "familiar.",
+   "C": "comunitario.",
+   "D": "individual."
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "baja",
+  "explicacion": "El lactario del centro laboral es un recurso del entorno: forma parte del cuidado comunitario.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 79,
+  "enunciado": "La promoción de la salud se define como la acción de ofrecer a los pueblos las vías y los medios suficientes para …… los problemas de salud y autocontrolar el proceso de salud-enfermedad.",
+  "alternativas": {
+   "A": "diferir o mitigar",
+   "B": "atenuar o eliminar",
+   "C": "restringir o acortar",
+   "D": "controlar o mantener"
+  },
+  "area": "Salud pública",
+  "tema": "Promoción de la salud",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "La promoción de la salud da a las personas los medios para atenuar o eliminar sus problemas de salud y ejercer mayor control sobre ella.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 80,
+  "enunciado": "Si se orienta la formulación y actualización de las políticas y los planes en todos los niveles del gobierno, se refiere a ...…, a las cuales debe alinear sus objetivos operativos.",
+  "alternativas": {
+   "A": "organizaciones institucionales",
+   "B": "estrategias institucionales",
+   "C": "desarrollos institucionales",
+   "D": "acciones institucionales"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Planificación en salud",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "Las estrategias institucionales orientan la formulación de políticas y planes en todos los niveles de gobierno, que deben alinear sus objetivos operativos.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 81,
+  "enunciado": "El lunes 30 de marzo se apersonan a un puesto de salud de categoría I-3, 15 personas con vómitos y diarrea, quienes participaron en una pollada el día anterior. El caso es identificado como una Enfermedad Transmitida por Alimentos. ¿En qué momento se realiza la notificación epidemiológica del brote al nivel inmediato superior?",
+  "alternativas": {
+   "A": "Cuando se reporta el VEA de la semana",
+   "B": "Hasta las 48 horas",
+   "C": "De manera inmediata",
+   "D": "Al alta de los pacientes"
+  },
+  "area": "Salud pública",
+  "tema": "Vigilancia epidemiológica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Un brote de enfermedad transmitida por alimentos es de notificación inmediata.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 82,
+  "enunciado": "¿Cuáles son los medicamentos y productos biológicos que cubren la mayor parte de la morbilidad en el país, que luego de una evaluación técnica especializada multidisciplinaria han demostrado ser seguros, eficaces, costo-efectivos y deben estar disponibles en todo momento?",
+  "alternativas": {
+   "A": "Genéricos",
+   "B": "Comunes",
+   "C": "Básicos",
+   "D": "Esenciales"
+  },
+  "area": "Salud pública",
+  "tema": "Medicamentos",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Los medicamentos esenciales son los que cubren la mayor parte de la morbilidad, son seguros, eficaces y costo-efectivos, y deben estar siempre disponibles.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 83,
+  "enunciado": "Dentro del paquete de atención integral en el grupo poblacional adolescente, incluye: consejería en el fortalecimiento de la autoestima, habilidades sociales, habilidades para la vida, prevención del alcoholismo y uso de tabaco; así como...",
+  "alternativas": {
+   "A": "tareas educativas.",
+   "B": "prevención del embarazo.",
+   "C": "relaciones interpersonales.",
+   "D": "actividad física."
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El paquete de atención integral del adolescente incluye la prevención del embarazo adolescente.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 84,
+  "enunciado": "¿Cuál es procedimiento más importante y simple que se realiza antes y después de la atención a cada paciente, para prevenir infecciones en los establecimientos de salud?",
+  "alternativas": {
+   "A": "Uso de guantes",
+   "B": "Lavado de manos",
+   "C": "Uso de mascarilla",
+   "D": "Lentes de protección"
+  },
+  "area": "Salud pública",
+  "tema": "Bioseguridad",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El lavado de manos es la medida más importante y simple para prevenir infecciones en los establecimientos.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 85,
+  "enunciado": "Un serumista luego de haber diagnosticado y tratado un caso clínico muy interesante, ha hecho una revisión profunda de la literatura sobre el tema y desea compartirlo con la comunidad científica. ¿Qué tipo de informe de investigación debe preparar?",
+  "alternativas": {
+   "A": "Artículo original",
+   "B": "Carta al editor",
+   "C": "Reporte de caso",
+   "D": "Revisión sistemática"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "La clave oficial elige la revisión sistemática porque el enunciado destaca la «revisión profunda de la literatura». Ojo: si el foco fuera solo describir el caso, lo habitual sería un reporte de caso.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 86,
+  "enunciado": "Los 6 componentes para el cuidado integral en víctimas de violencia, según el esquema de la Norma Técnica de Salud N° 164 MINSA/2020/DGIESP son: acogida, valoración, intervención, seguimiento, acceso y...",
+  "alternativas": {
+   "A": "atención.",
+   "B": "referencia.",
+   "C": "seguridad.",
+   "D": "notificación."
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "Según la NTS 164-MINSA/2020/DGIESP, los seis componentes del cuidado integral a víctimas de violencia son acogida, valoración, intervención, seguimiento, acceso (a la justicia y a servicios) y seguridad.",
+  "clave_oficial": "C"
+ },
+ {
+  "n": 87,
+  "enunciado": "¿Cuáles son los problemas psicosociales y trastornos mentales que más se evidencian en jóvenes y adultos mayores en el siglo XXI?",
+  "alternativas": {
+   "A": "Impulsividad, agresividad y psicosis",
+   "B": "Personalidad, alcoholismo y suicidio",
+   "C": "Estrés, ansiedad y depresión",
+   "D": "Violencia, alcoholismo y depresión"
+  },
+  "area": "Salud mental",
+  "tema": "Trastornos mentales prevalentes",
+  "dificultad": "básico",
+  "clave_propuesta": "C",
+  "certeza": "media-alta",
+  "explicacion": "Según la clave oficial, la violencia, el alcoholismo y la depresión son los problemas psicosociales y trastornos que más se presentan en jóvenes y adultos mayores.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 88,
+  "enunciado": "¿Qué se debe realizar inicialmente para la contención del trauma en enfermedades crónicas?",
+  "alternativas": {
+   "A": "Test psicológico",
+   "B": "Técnica de relajación progresiva",
+   "C": "Registro de pensamiento",
+   "D": "Terapia familiar"
+  },
+  "area": "Psicología clínica",
+  "tema": "Enfoques psicoterapéuticos",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "Para la contención inicial se usan técnicas de regulación, como la relajación progresiva, antes de intervenciones más elaboradas.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 89,
+  "enunciado": "Debido a que se observaron muchos casos de suicidios en adolescentes en la comunidad donde usted labora, le encargan realizar un estudio descriptivo sobre la depresión en adolescentes en su comunidad ¿Cuál será la principal limitante del estudio?",
+  "alternativas": {
+   "A": "El análisis estadístico será muy complejo",
+   "B": "No permitirá hallar asociación de variables",
+   "C": "Demandará costos económicos muy elevados",
+   "D": "Sus resultados no serán extrapolables"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Un estudio descriptivo no permite establecer asociación entre variables.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 90,
+  "enunciado": "Una prueba de screening que tiene muy baja sensibilidad, tiene mayor probabilidad de clasificar a sujetos enfermos como sanos. ¿Qué tipo de resultado es?",
+  "alternativas": {
+   "A": "Valor predictivo positivo",
+   "B": "Falso negativo",
+   "C": "Sensibilidad ineficiente",
+   "D": "Falso positivo"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Pruebas diagnósticas",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Clasificar como sano a un enfermo es un falso negativo; ocurre más cuando la sensibilidad es baja.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 91,
+  "enunciado": "Al llegar a su comunidad de SERUMS observa que hay baja adherencia a la lactancia materna por lo cual plantea hacer una investigación sobre factores asociados a lactancia materna. ¿Qué debe realizar en primer lugar para su estudio?",
+  "alternativas": {
+   "A": "Elaborar su pregunta de investigación",
+   "B": "Revisar literatura científica sobre el tema",
+   "C": "Definir sus instrumentos de medición",
+   "D": "Elegir los objetivos de estudio"
+  },
+  "area": "Investigación y estadística",
+  "tema": "Metodología de la investigación",
+  "dificultad": "intermedio",
+  "clave_propuesta": "B",
+  "certeza": "baja",
+  "explicacion": "El primer paso para plantear la investigación es revisar la literatura sobre el tema, que permite formular bien la pregunta.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 92,
+  "enunciado": "Se reportan 2 casos de peste en el hospital y se ha restringido el ingreso. Los casos son de la comunidad y no se sabe si hay más casos. ¿Cuál es la medida inicial a tomar?",
+  "alternativas": {
+   "A": "Medidas de bioseguridad e identificar las casas de infectados",
+   "B": "Ordenamiento ambiental",
+   "C": "Medidas de control químico de pulgas",
+   "D": "Control de roedores"
+  },
+  "area": "Salud pública",
+  "tema": "Enfermedades transmisibles",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Ante casos de peste, lo inicial es aplicar medidas de bioseguridad e identificar las viviendas de los infectados para controlar el foco.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 93,
+  "enunciado": "¿Cuál es el tipo de prevención cuyo objetivo es disminuir el avance y las complicaciones de la enfermedad establecida, mediante acciones orientadas a disminuir las secuelas y la discapacidad?",
+  "alternativas": {
+   "A": "Primaria",
+   "B": "Cuaternaria",
+   "C": "Secundaria",
+   "D": "Terciaria"
+  },
+  "area": "Salud pública",
+  "tema": "Niveles de prevención",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "La prevención terciaria busca reducir las secuelas, la discapacidad y las complicaciones de una enfermedad establecida.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 94,
+  "enunciado": "Gestante de 25 años, víctima de violencia, derivada del CEM al centro de salud, espera una hora para su atención, la enfermera la entrevista sobre la violencia del cual fue víctima, la deriva con la obstetra, quien también la entrevista sobre los hechos de violencia, para luego enviarla al consultorio de psicología. Esta secuencia de acciones genera...",
+  "alternativas": {
+   "A": "revictimización.",
+   "B": "protección.",
+   "C": "erradicación.",
+   "D": "recuperación."
+  },
+  "area": "Salud mental",
+  "tema": "Violencia",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Hacer que la víctima relate los hechos varias veces genera revictimización.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 95,
+  "enunciado": "Comprende la sucesión de eventos que ocurren a lo largo de la existencia de las personas y la población, los cuales interactúan para influir en su salud desde la preconcepción hasta la muerte. ¿A qué definición se refiere?",
+  "alternativas": {
+   "A": "Determinante social",
+   "B": "Curso de vida",
+   "C": "Cuidado integral",
+   "D": "Vías de cuidados"
+  },
+  "area": "Interculturalidad y atención integral",
+  "tema": "Atención integral por curso de vida",
+  "dificultad": "básico",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "El curso de vida comprende la sucesión de eventos desde la preconcepción hasta la muerte que influyen en la salud.",
+  "clave_oficial": "B"
+ },
+ {
+  "n": 96,
+  "enunciado": "Un profesional de la salud desea realizar una ecografía, pero no cuenta en su centro con ese apoyo diagnóstico. Para realizar una referencia a otro establecimiento de salud. ¿Qué debe evaluar?",
+  "alternativas": {
+   "A": "Cartera de servicios",
+   "B": "Flujograma",
+   "C": "Organigrama",
+   "D": "Categorización"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "Para referir hay que conocer la cartera de servicios del establecimiento de destino.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 97,
+  "enunciado": "Salud Escolar lleva a cabo la vacunación masiva, descarte de anemia, cuidado de la salud bucal, desparasitación a los alumnos de las IE públicas. En cumplimiento al derecho de ......, se hace de conocimiento a los padres de familia quienes firman y el personal interviene atendiendo.",
+  "alternativas": {
+   "A": "justicia",
+   "B": "autorización",
+   "C": "beneficencia",
+   "D": "consentimiento informado"
+  },
+  "area": "Ética y ejercicio profesional",
+  "tema": "Confidencialidad y consentimiento informado",
+  "dificultad": "básico",
+  "clave_propuesta": "D",
+  "certeza": "media-alta",
+  "explicacion": "Informar a los padres y obtener su firma antes de intervenir es el consentimiento informado.",
+  "clave_oficial": "D"
+ },
+ {
+  "n": 98,
+  "enunciado": "El Ministerio de Salud a través de ...... es responsable de distribuir, difundir, dirigir, supervisar, monitorear, evaluar los medicamentos en los sectores públicos y privados.",
+  "alternativas": {
+   "A": "DIGEMID",
+   "B": "CENSOPAS",
+   "C": "DIGESA",
+   "D": "CENARES"
+  },
+  "area": "Gestión de servicios de salud",
+  "tema": "Organización del sistema de salud",
+  "dificultad": "básico",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "DIGEMID es la autoridad del MINSA en medicamentos, insumos y drogas.",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 99,
+  "enunciado": "En la enfermedad de la Tuberculosis, la presencia del agente infeccioso (Mycobacterium tuberculosis), corresponde a una causa...",
+  "alternativas": {
+   "A": "necesaria pero no suficiente.",
+   "B": "no necesaria pero suficiente.",
+   "C": "necesaria y suficiente.",
+   "D": "de tipo ambiental."
+  },
+  "area": "Salud pública",
+  "tema": "Epidemiología básica",
+  "dificultad": "intermedio",
+  "clave_propuesta": "A",
+  "certeza": "media-alta",
+  "explicacion": "El M. tuberculosis es causa necesaria (sin él no hay TB) pero no suficiente (no todo infectado enferma).",
+  "clave_oficial": "A"
+ },
+ {
+  "n": 100,
+  "enunciado": "Ante la presencia de un caso probable de Tos Ferina. ¿Cuáles son las medidas a implementar?",
+  "alternativas": {
+   "A": "Búsqueda de casos secundarios, barrido vacunal, inamovilidad del caso",
+   "B": "Seguimiento de contactos, búsqueda activa comunitaria e institucional, bloqueo vacunal",
+   "C": "Jornada de vacunación, quimioprofilaxis, búsqueda de contactos indirectos",
+   "D": "Censo de contactos, barrido vacunal, investigación del caso índice"
+  },
+  "area": "Salud pública",
+  "tema": "Vigilancia epidemiológica",
+  "dificultad": "avanzado",
+  "clave_propuesta": "B",
+  "certeza": "media-alta",
+  "explicacion": "Ante un caso probable de tos ferina: seguimiento de contactos, búsqueda activa comunitaria e institucional y bloqueo vacunal.",
+  "clave_oficial": "B"
+ }
+]
