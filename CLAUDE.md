@@ -3,7 +3,7 @@
 Este archivo resume el estado del proyecto para quien lo continúe (una persona o Claude).
 **Actualízalo cada vez que se agregue o cambie algo importante.**
 
-Última actualización: 5 de diciembre de 2026.
+Última actualización: 6 de diciembre de 2026.
 
 ---
 
@@ -16,7 +16,9 @@ Plataforma web para preparar el examen **SERUMS de Psicología (Perú)**. Es un 
   - **Él:** el administrador, con rol `admin`. Carga el contenido y escribe las notas, cartas y vales.
 - **No es un producto comercial.** Se descartó la fase de planes gratuito y premium y de pagos que proponía el documento de inicio. **No la reintroduzcas** salvo que el usuario lo pida.
 - **Documento de inicio:** el documento original de requisitos (fases 1 a 5) guió las fases 1 a 4. La fase 5 se reemplazó por el espacio «Para ti».
-- **Identidad visual:** azul oscuro (`navy-*`) y turquesa (`turq-*`), elegante y académica. Los toques románticos (rosado `rose-*`, corazones, letra manuscrita Caveat) se usan **solo** en las partes de amor.
+- **Identidad visual:** diseño «Cozy Editorial Study» (ver §5). Los toques románticos (rosado `rose-*`, corazones, letra manuscrita Caveat) se usan **solo** en las partes de amor.
+- **Logo (6/12/2026):** lo trajo el usuario (botella verde con Ψ). Está en `public/img/`: `logo-psico-serums.webp` (completo, en la pantalla de ingreso), `logo-icono.webp` (botella, en la cabecera), `favicon.png` y `apple-touch-icon.png`. Se usa con `<x-logo />` y `<x-logo full />`.
+- **Publicada (6/12/2026)** en https://psico-serums.onrender.com (Render + Supabase), con despliegue automático desde GitHub `RENZX26/psico-serums` (rama main).
 - **Idioma de la interfaz:** español (Perú), con trato de «tú».
 
 ## 2. Stack y entorno
@@ -172,9 +174,8 @@ tests/Feature/      Una prueba por módulo; tests/TestCase.php trae makeCatalog(
 - Contrastar el catálogo con el temario oficial vigente y ajustar las reglas de puntuación de los simulacros si se confirman las oficiales.
 - **Ideas:**
   - biblioteca de materiales;
-  - fotos o notas de voz en las cartas;
-  - aviso por correo o WhatsApp cuando ella pida ánimos (requiere configurar un servicio);
-  - modo oscuro.
+  - notas de voz en las cartas;
+  - aviso por correo o WhatsApp cuando ella pida ánimos (requiere configurar un servicio).
 - **Si se publica en un servidor:**
   - HTTPS y `APP_DEBUG=false`;
   - un cron para `php artisan schedule:run`;
