@@ -13,5 +13,6 @@
     } catch (e) {}
 </script>
 <title>{{ isset($title) && $title ? $title.' · ' : '' }}{{ config('app.name') }}</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c86d51'/%3E%3Cpath d='M10 22V10h6.5a4 4 0 0 1 0 8H10' fill='none' stroke='%23ffffff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="{{ asset('img/favicon.png') }}">
+<link rel="apple-touch-icon" href="{{ asset('img/apple-touch-icon.png') }}">
 @vite(['resources/css/app.css', 'resources/js/app.js'])

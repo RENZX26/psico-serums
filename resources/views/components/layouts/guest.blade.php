@@ -8,7 +8,7 @@
 <body class="min-h-full">
     <div class="grid min-h-screen lg:grid-cols-2">
         <aside class="relative hidden overflow-hidden border-r border-slate-200 bg-slate-100 p-12 transition-colors duration-300 lg:flex lg:flex-col lg:justify-between">
-            <a href="{{ route('home') }}" class="relative self-start rounded-xl"><x-logo /></a>
+            <a href="{{ route('home') }}" class="relative self-start rounded-xl"><x-logo full class="w-64" /></a>
 
             <div class="relative max-w-md">
                 <h2 class="text-[2.6rem] leading-[1.08] font-semibold text-slate-900">Un lugar tranquilo para prepararte, una pregunta a la vez.</h2>
@@ -25,7 +25,7 @@
         <main class="relative flex items-center justify-center px-4 py-12 sm:px-8">
             <x-theme-toggle class="absolute top-4 right-4 text-slate-500 hover:bg-slate-100 hover:text-slate-900" />
             <div class="w-full max-w-md">
-                <a href="{{ route('home') }}" class="mb-10 inline-block lg:hidden"><x-logo /></a>
+                <a href="{{ route('home') }}" class="mb-8 inline-block lg:hidden"><x-logo full class="w-40" /></a>
                 @if ($heading)
                     <h1 class="text-[1.9rem] leading-tight font-semibold text-slate-900">{{ $heading }}</h1>
                 @endif
