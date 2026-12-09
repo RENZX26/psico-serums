@@ -18,7 +18,7 @@ Plataforma web para preparar el examen **SERUMS de Psicología (Perú)**. Es un 
 - **Documento de inicio:** el documento original de requisitos (fases 1 a 5) guió las fases 1 a 4. La fase 5 se reemplazó por el espacio «Para ti».
 - **Identidad visual:** diseño «Cozy Editorial Study» (ver §5). Los toques románticos (rosado `rose-*`, corazones, letra manuscrita Caveat) se usan **solo** en las partes de amor.
 - **Logo (6/12/2026):** lo trajo el usuario (botella verde con Ψ). Está en `public/img/`: `logo-psico-serums.webp` (completo, en la pantalla de ingreso), `logo-icono.webp` (botella, en la cabecera), `favicon.png` y `apple-touch-icon.png`. Se usa con `<x-logo />` y `<x-logo full />`.
-- **Publicada (6/12/2026)** en https://psico-serums.onrender.com (Render + Supabase), con despliegue automático desde GitHub `RENZX26/psico-serums` (rama main).
+- **Publicada (6/12/2026)** en https://psico-serums.onrender.com (Render + Supabase), con despliegue automático desde GitHub `RENZX26/psico-serums` (rama main). Latidos (8/12/2026): cron-job.org visita `/latido` cada 10 min (cuenta del usuario; evita el sueño de Render) y `.github/workflows/latido.yml` cada 6 h (respaldo contra la pausa de Supabase).
 - **Idioma de la interfaz:** español (Perú), con trato de «tú».
 
 ## 2. Stack y entorno
